@@ -45,7 +45,7 @@ img{max-width:100%;display:block}
 .hero{position:relative;min-height:clamp(440px,62vh,640px);display:grid;align-items:end;color:#fff;background:#333 center/cover no-repeat}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 20%,rgba(0,0,0,.78))}
 .hero .in{position:relative;padding:0 max(5vw,16px) clamp(32px,5vw,64px);max-width:1280px;width:100%;margin:0 auto}
-.hero h1{font-size:clamp(38px,7vw,82px);max-width:13ch}
+.hero h1{font-size:clamp(38px,6.4vw,80px);max-width:17ch}
 .hero h1 span{color:var(--red)}
 .hero p{font-size:19px;max-width:52ch;margin:14px 0 20px;color:#eee}
 .ctas{display:flex;flex-wrap:wrap;gap:10px}
@@ -312,16 +312,16 @@ document.getElementById('hero').style.backgroundImage=`url("${G('IMG_4692.JPG',2
 
 const svc=[
  ['Dacharbeiten aller Art','Neueindeckung und Umdeckung mit Biberschwanz, Schiefer und mehr, im Neubau wie im Bestand.','IMG_3522.JPG'],
- ['Flachdach','Neubau und Sanierung von Flachdächern auf Wohnhaus, Garage, Anbau und Gewerbe.','IMG_3357.jpeg'],
- ['Abdichtungen','Bituminös, Kunststoff und Flüssigkunststoff, für dauerhaft dichte Flächen und Anschlüsse.','DSC00845-1.JPG'],
- ['Gerüstbau','Das passende Gerüst stellen wir selbst. Ein Ansprechpartner, ein Termin.','IMG_0178.JPG'],
- ['Reparatur und Wartung','Sturmschaden, undichte Stelle, defekter Anschluss: Reparaturen und Wartung aller Art.','IMG_1177.JPG'],
+ ['Flachdach','Neubau und Sanierung von Flachdächern auf Wohnhaus, Garage, Anbau und Gewerbe.','IMG_3961.jpeg'],
+ ['Abdichtungen','Bituminös, Kunststoff und Flüssigkunststoff, für dauerhaft dichte Flächen und Anschlüsse.','IMG_0178.JPG'],
+ ['Gerüstbau','Das passende Gerüst stellen wir selbst. Ein Ansprechpartner, ein Termin.','DSC00845-1.JPG'],
+ ['Reparatur und Wartung','Sturmschaden, undichte Stelle, defekter Anschluss: Reparaturen und Wartung aller Art.','DSC00846-1.JPG'],
  ['Schornsteinkopferneuerung','Neue Schornsteinköpfe und saubere Anschlüsse ans Dach, damit nichts mehr durchkommt.',null]];
 document.getElementById('svc').innerHTML=svc.map(([t,d,im])=>im?`<article><img loading="lazy" src="${G(im,800)}" alt="${esc(t)}"><div><h3>${t}</h3><p>${d}</p></div></article>`:`<article class="txt"><div><h3>${t}</h3><p>${d}</p></div></article>`).join('');
 
 document.getElementById('strip').innerHTML=['B1','B2','B5','B3','B6','B10'].map(n=>`<img loading="lazy" src="${H(n)}" alt="Historisches Foto aus dem Familienarchiv">`).join('')+'<figcaption>Aus dem Familienarchiv</figcaption>';
 
-const gal=[['IMG_4720.jpeg','Schieferfassade','t'],['IMG_3045.JPG','Stehfalzdach','w'],['IMG_0844.JPEG','Dachgaube mit Austritt',''],['IMG_3961.jpeg','Zinkgaube',''],['4B3C7131-94F4-4B0D-9EC4-8A62987AD314.jpg','Dachterrasse','t'],['s2.PNG','Großbaustelle in Dresden','w'],['Bilder%202023/IMG_1675.jpg','Vordach mit Biberschwanz',''],['IMG_0182.JPG','Neuer Dachstuhl','']];
+const gal=[['IMG_4720.jpeg','Schieferfassade','t'],['IMG_1177.JPG','Stehfalzdach','w'],['IMG_0844.JPEG','Dachgaube mit Austritt',''],['IMG_3045.JPG','Zinkgaube',''],['IMG_0182.JPG','Dachterrasse','t'],['s2.PNG','Großbaustelle in Dresden','w'],['Bilder%202023/IMG_1675.jpg','Vordach mit Biberschwanz',''],['4B3C7131-94F4-4B0D-9EC4-8A62987AD314.jpg','Neuer Dachstuhl','']];
 document.getElementById('gal').innerHTML=gal.map(([n,c,k])=>{const src=n.includes('/')?SITE+'Bildergalerie%20Lotzmann/'+n.replace('/','/.')+'/picture-1200':G(n,1200);return `<figure class="${k}"><img loading="lazy" src="${src}" alt="${esc(c)}"><figcaption>${c}</figcaption></figure>`}).join('');
 
 const revs=[
