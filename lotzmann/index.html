@@ -293,7 +293,9 @@ document.querySelectorAll('.tiles').forEach(t=>t.addEventListener('click',e=>{co
 document.getElementById('fwd').addEventListener('click',()=>{if(step<N){step++;upd()}else{document.getElementById('sent').hidden=false;document.getElementById('fwd').disabled=true}});
 document.getElementById('back').addEventListener('click',()=>{if(step>1){step--;upd()}});
 upd();
-const fl=document.getElementById('float');setTimeout(()=>fl.classList.add('show'),4000);document.getElementById('fx').addEventListener('click',()=>fl.remove());
+const fl=document.getElementById('float');let flOk=true,inKontakt=false;const flSet=()=>fl.classList.toggle('show',flOk&&!inKontakt);setTimeout(flSet,4000);flOk=false;setTimeout(()=>{flOk=true;flSet()},4000);
+const flObs=new IntersectionObserver(es=>{inKontakt=es[0].isIntersecting;flSet()},{threshold:.15});flObs.observe(document.getElementById('kontakt'));
+document.getElementById('fx').addEventListener('click',()=>fl.remove());
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.go)?.scrollIntoView({behavior:'smooth'})));
 document.getElementById('form').addEventListener('submit',e=>e.preventDefault());
 }
