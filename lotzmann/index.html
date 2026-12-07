@@ -28,14 +28,17 @@ img{max-width:100%;display:block}
 .red{background:var(--red);color:#fff}
 .out{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
-.view{display:none}.view.on{display:block}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 .agency{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;font-size:14px}
 .agency p{margin:0;color:var(--soft)}.agency b{color:var(--ink)}
-.tabs{display:flex;gap:4px;flex-wrap:wrap}
-.tabs button{font:600 14px Barlow,sans-serif;background:var(--panel);color:var(--ink);border:0;border-radius:4px;padding:8px 12px;min-height:38px;cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--bk);color:#fff}
+.kfcta{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;background:#7ccfff;color:#000;text-decoration:none;border-radius:999px;padding:8px 16px;font:700 15px Barlow,sans-serif}
+.kfcta b{font-weight:500;font-size:14px}
+.float{position:fixed;right:18px;bottom:18px;z-index:40;width:min(340px,calc(100vw - 36px));background:#0b0b0c;color:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .5s ease}
+.float.show{transform:none}
+.float p{margin:4px 0 12px;color:#cfd3d8;font-size:15px}
+.float a{display:inline-flex;background:#7ccfff;color:#000;font-weight:700;border-radius:999px;padding:10px 16px;text-decoration:none}
+.float button{position:absolute;top:6px;right:8px;background:none;border:0;color:#999;font-size:22px;cursor:pointer;min-height:36px;min-width:36px}
 
 .hdr{background:var(--bk);color:#fff;padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between}
 .hdr img{height:84px;width:auto}
@@ -61,15 +64,11 @@ img{max-width:100%;display:block}
 
 <div class="agency">
   <p><b>Entwurf für Dachdeckermeister Lotzmann</b> · von Klass &amp; Fischer · nicht öffentlich</p>
-  <nav class="tabs" role="tablist">
-    <button role="tab" data-v="entwurf" aria-selected="true">Website-Entwurf</button>
-    <button role="tab" data-v="check" aria-selected="false">Ihr Sichtbarkeits-Check</button>
-    <button role="tab" data-v="angebot" aria-selected="false">Angebot</button>
-  </nav>
+  <a class="kfcta" href="check/"><span>Ihr Sichtbarkeits-Check &amp; Angebot</span> <b>Platz 10 bei Google · 0 von 2 KI-Empfehlungen</b> →</a>
 </div>
 
 <main>
-<section class="view on" id="v-entwurf">
+<section id="v-entwurf">
 <header class="hdr">
   <img id="logo" alt="Innungsbetrieb Lotzmann, Dachdeckermeister seit 1922">
   <nav><button data-go="leistungen">Leistungen</button><button data-go="geschichte">Seit 1922</button><button data-go="referenzen">Referenzen</button><button data-go="stimmen">Bewertungen</button><button data-go="kontakt">Kontakt</button></nav>
@@ -142,16 +141,27 @@ img{max-width:100%;display:block}
 </div></section>
 
 <style>
-.revs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.revs blockquote{margin:0;padding:22px;border-radius:6px;background:var(--panel);font-size:17px;border-left:4px solid var(--red)}
-.revs .st{color:var(--red);letter-spacing:2px}
-.revs cite{display:block;font-style:normal;color:var(--soft);font-size:14px;margin-top:8px}
-@media(max-width:700px){.revs{grid-template-columns:minmax(0,1fr)}}
+.revhead{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:end;justify-content:space-between;margin-bottom:24px}
+.gscore{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px}
+.gscore b{font:700 28px/1 "Barlow Condensed",Barlow,sans-serif}
+.gscore .st{color:#f5b301;letter-spacing:2px}
+.marq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.track{display:flex;gap:16px;width:max-content;animation:run 38s linear infinite}
+.marq:hover .track{animation-play-state:paused}
+@keyframes run{to{transform:translateX(calc(-50% - 8px))}}
+.rv{width:340px;flex:none;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.rv .who{display:flex;align-items:center;gap:10px}
+.rv .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;flex:none}
+.rv .who b{display:block;line-height:1.2}.rv .who small{color:var(--soft)}
+.rv .st{color:#f5b301;letter-spacing:2px;margin:10px 0 6px}
+.rv p{margin:0;color:var(--ink);font-size:15px;display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden}
+@media(prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto}}
 </style>
-<section class="band" id="stimmen" style="padding-top:0"><div class="wrap">
-  <div class="head"><h2>Das sagen unsere Kunden</h2><p>Echte Bewertungen von Google.</p></div>
-  <div class="revs" id="revs"></div>
-</div></section>
+<section class="band" id="stimmen" style="background:var(--panel)"><div class="wrap">
+  <div class="revhead"><div><h2>Das sagen unsere Kunden</h2><p style="color:var(--soft);margin:8px 0 0">Echte Bewertungen von Google</p></div><div class="gscore"><b>4,3</b><span class="st">★★★★☆</span><span style="color:var(--soft);font-size:14px">6 Bewertungen<br>auf Google</span></div></div>
+</div>
+<div class="marq"><div class="track" id="revs"></div></div>
+</section>
 
 <style>
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0;margin:0;counter-reset:s}
@@ -181,15 +191,24 @@ img{max-width:100%;display:block}
 .contact dl{margin:20px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
 .contact dt{font-weight:600}.contact dd{margin:0}
 .contact a{color:#fff}
-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;background:#fff;color:var(--ink);padding:24px;border-radius:6px}
+form{display:grid;gap:12px;background:#fff;color:var(--ink);padding:24px;border-radius:6px}
+.prog{height:6px;background:#eee;border-radius:99px;overflow:hidden}.prog i{display:block;height:100%;width:25%;background:var(--red);transition:width .3s}
+.stepno{margin:0;font-size:14px;color:var(--soft)}
+fieldset{border:0;padding:0;margin:0;display:none;gap:12px}fieldset.on{display:grid}
+legend{font:700 24px "Barlow Condensed",Barlow,sans-serif;margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tiles button{font:600 15px Barlow,sans-serif;text-align:left;padding:14px;border:1.5px solid #ddd;border-radius:6px;background:#fff;color:var(--ink);cursor:pointer;min-height:48px}
+.tiles button[aria-pressed=true]{border-color:var(--red);background:#fdecea}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.back{background:#eee;color:var(--ink)}
 form label{display:grid;gap:4px;font-size:14px;font-weight:600}
-form .full{grid-column:1/-1}
 input,textarea{font:16px Barlow,sans-serif;padding:10px 12px;border:1px solid #ccc;border-radius:4px;width:100%}
 textarea{min-height:110px}
 #sent{grid-column:1/-1;margin:0;font-weight:600;color:var(--red)}
 footer{background:#000;color:#999;font-size:14px;padding:18px max(5vw,16px)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-@media(max-width:800px){.contact .cols{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.contact .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.tiles{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band contact" id="kontakt"><div class="wrap cols">
   <div>
@@ -203,103 +222,30 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     </dl>
   </div>
   <form id="form" novalidate>
-    <label>Name<input id="f-name" autocomplete="name"></label>
-    <label>Telefon<input id="f-tel" type="tel" autocomplete="tel"></label>
-    <label class="full">Worum geht es?<input id="f-topic" placeholder="z. B. Dach undicht, Flachdach sanieren"></label>
-    <label class="full">Nachricht<textarea id="f-msg"></textarea></label>
-    <button class="btn red full" type="submit">Anfrage senden</button>
-    <p id="sent" hidden>Demo-Entwurf: In dieser Vorschau wird keine Anfrage verschickt.</p>
+    <div class="prog"><i id="bar"></i></div>
+    <p class="stepno" id="stepno">Schritt 1 von 4</p>
+    <fieldset class="st on" data-s="1"><legend>Was steht an?</legend><div class="tiles" data-name="art">
+      <button type="button">Dach neu decken</button><button type="button">Dachsanierung</button><button type="button">Flachdach</button><button type="button">Reparatur</button><button type="button">Abdichtung</button><button type="button">Schornstein</button></div></fieldset>
+    <fieldset class="st" data-s="2"><legend>Um welches Gebäude geht es?</legend><div class="tiles" data-name="haus">
+      <button type="button">Einfamilienhaus</button><button type="button">Mehrfamilienhaus</button><button type="button">Garage oder Anbau</button><button type="button">Gewerbe oder öffentlich</button></div>
+      <label>Ungefähre Dachfläche<input id="f-qm" inputmode="numeric" placeholder="z. B. 120 m²"></label></fieldset>
+    <fieldset class="st" data-s="3"><legend>Wo und wann?</legend>
+      <label>Postleitzahl oder Ort<input id="f-ort" placeholder="z. B. 01445 Radebeul"></label>
+      <div class="tiles" data-name="wann"><button type="button">So schnell wie möglich</button><button type="button">In 1 bis 3 Monaten</button><button type="button">Später, nur Angebot</button></div></fieldset>
+    <fieldset class="st" data-s="4"><legend>Wie erreichen wir Sie?</legend>
+      <label>Name<input id="f-name" autocomplete="name"></label>
+      <label>Telefon<input id="f-tel" type="tel" autocomplete="tel"></label>
+      <label>E-Mail<input id="f-mail" type="email" autocomplete="email"></label>
+      <label>Foto vom Dach (optional)<input id="f-foto" type="file" accept="image/*"></label></fieldset>
+    <div class="nav"><button type="button" class="btn back" id="back" hidden>Zurück</button><button type="button" class="btn red" id="fwd">Weiter</button></div>
+    <p id="sent" hidden>Demo-Entwurf: In dieser Vorschau wird keine Anfrage verschickt. In der fertigen Website landet sie direkt bei Ihnen im Postfach.</p>
   </form>
 </div></section>
 <footer><div class="wrap"><span>© Innungsbetrieb Lotzmann · Dachdeckermeister seit 1922 · Radebeul</span><span>Impressum · Datenschutz</span><span>Demo-Entwurf von Klass &amp; Fischer</span></div></footer>
 </section>
 
-<section class="view" id="v-check">
-<style>
-.chk h1{font-size:clamp(36px,5vw,54px);max-width:22ch}
-.lead{font-size:18px;color:var(--soft);max-width:62ch;margin-top:12px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:2px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-top:28px}
-.kpis div{background:#fff;padding:18px 20px}
-.kpis b{display:block;font:700 clamp(38px,5vw,54px)/1 "Barlow Condensed",Barlow,sans-serif;color:var(--red);white-space:nowrap}
-.kpis span{font-size:15px;color:var(--soft)}
-.duo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 48px;margin-top:44px}
-.bars{display:flex;align-items:flex-end;gap:4px;height:200px;border-bottom:2px solid var(--ink);margin-top:16px}
-.bars i{flex:1;background:#3a3a3a;border-radius:2px 2px 0 0}
-.bars i.z{background:var(--red);height:3px!important}
-.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin-top:6px}
-.cmp div{display:grid;grid-template-columns:11em minmax(0,1fr) 5.5em;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
-.cmp em{display:block;height:14px;background:#3a3a3a;border-radius:2px}
-.cmp .me em{background:var(--red)}
-.cmp span:last-child{text-align:right;white-space:nowrap}
-.ai{background:var(--panel);border-radius:6px;padding:22px}
-.ai ol{margin:10px 0 0;padding-left:22px}
-.find ul{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
-.find li{background:#fff;padding:16px 18px}
-.find li b{display:block}.find li span{color:var(--soft);font-size:15px}
-.note{font-size:13px;color:var(--soft);margin-top:10px}
-@media(max-width:760px){.duo,.find ul{grid-template-columns:minmax(0,1fr)}.cmp div{grid-template-columns:8em minmax(0,1fr) 5em}}
-</style>
-<div class="band chk"><div class="wrap">
-  <h1>Über 100 Jahre Erfahrung. Online findet Sie kaum jemand.</h1>
-  <p class="lead">Wir haben am 7. Dezember 2026 geprüft, wo Ihr Betrieb bei Google, in Google Maps und in KI-Assistenten wie ChatGPT auftaucht. Ihre Kunden sind sehr zufrieden, Ihre Geschichte reicht bis 1922 zurück. Im Netz sieht das kaum jemand.</p>
-  <div class="kpis">
-    <div><b>Platz 10</b><span>bei Google für „Dachdecker Radebeul“, ganz unten auf Seite 1</span></div>
-    <div><b>Seite 2</b><span>für „Dachsanierung Radebeul“ (Platz 15)</span></div>
-    <div><b>Platz 9</b><span>von 14 in Google Maps, nicht unter den drei Kartentreffern</span></div>
-    <div><b>0 von 2</b><span>KI-Assistenten empfehlen Ihren Betrieb</span></div>
-  </div>
-  <div class="duo">
-    <div>
-      <h2>Ihre Website hat ihre Google-Treffer verloren</h2>
-      <p style="color:var(--soft)">Anzahl der Suchbegriffe, für die Google Ihre Website zeigt, Dezember 2024 bis November 2026</p>
-      <div class="bars" id="bars" role="img" aria-label="2 bis 4 Suchbegriffe bis März 2026, seit April 2026 keiner"></div>
-      <div class="axis"><span>Dez 2024</span><span>Dez 2025</span><span>Nov 2026</span></div>
-      <h3 style="margin-top:28px">Im Vergleich, November 2026</h3>
-      <div class="cmp" id="cmp"></div>
-    </div>
-    <div class="ai">
-      <h3>Wir haben ChatGPT und Perplexity gefragt</h3>
-      <p style="margin-top:8px">„Ich suche einen guten Dachdecker in Radebeul für eine Dachsanierung. Welche Betriebe kannst du empfehlen?“</p>
-      <p><b>Empfohlen wurden unter anderem:</b></p>
-      <ol><li>Gebrüder Slawick</li><li>Radebeuler Dachdecker GmbH</li><li>Dachdeckermeister Jörg Linke GmbH</li><li>Dachdeckerei Sven Schulze</li><li>Dachdeckermeister Jan Kirsten</li></ol>
-      <p style="margin-top:12px"><b>Ihr Betrieb: in keiner der beiden Antworten.</b> KI-Assistenten empfehlen, wer im Netz klare, aktuelle und übereinstimmende Angaben hat. „Seit 1922“ und „Innungsbetrieb“ stehen bei Ihnen nur im Logo-Bild und sind für Google und KI unsichtbar.</p>
-    </div>
-  </div>
-  <div class="find" style="margin-top:44px">
-    <h2>Was wir auf Ihrer Website gefunden haben</h2>
-    <ul id="find"></ul>
-  </div>
-  <p class="note">Quellen: Semrush, Datenbank Deutschland, Stand November 2026 · Google-Suche und Google Maps vom 07.12.2026 · ChatGPT und Perplexity mit Websuche, 07.12.2026 · Google-Bewertungen Ihres Profils.</p>
-</div></div>
-</section>
-
-<section class="view" id="v-angebot">
-<style>
-.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px}
-.plan{border:1px solid var(--line);border-radius:8px;padding:26px;display:flex;flex-direction:column}
-.plan.rec{border:2px solid var(--red)}
-.tag{align-self:flex-start;background:var(--red);color:#fff;border-radius:3px;padding:2px 10px;font-size:14px;font-weight:600;margin-bottom:10px}
-.price{font:700 clamp(42px,6vw,58px)/1 "Barlow Condensed",Barlow,sans-serif;margin:14px 0 4px;white-space:nowrap}
-.price small{font:500 17px Barlow,sans-serif}
-.plan ul{padding-left:20px;margin:14px 0 0;flex:1}.plan li{margin-bottom:6px}
-.next{margin-top:32px;background:var(--bk);color:#fff;border-radius:8px;padding:26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:center}
-.next p{color:#ccc;margin:6px 0 0}
-@media(max-width:760px){.plans,.next{grid-template-columns:minmax(0,1fr)}}
-</style>
-<div class="band"><div class="wrap">
-  <h1 style="font-size:clamp(36px,5vw,54px);max-width:24ch">Die neue Website, und dazu die Sichtbarkeit, die Ihnen Anfragen bringt</h1>
-  <p class="lead">Der Entwurf ist ein Startpunkt. Auf Wunsch bauen wir ihn mit allen Fotos, Texten und Unterseiten zur fertigen Website aus und sorgen dafür, dass Google und KI-Assistenten Sie finden.</p>
-  <div class="plans">
-    <div class="plan"><h3>Website einmalig</h3><div class="price">1.790 €<small> einmalig</small></div>
-      <ul><li>Fertige Website auf Basis dieses Entwurfs</li><li>Bis zu 10 Unterseiten, z. B. je Leistung</li><li>Ihre Fotos, Texte und Bewertungen eingepflegt</li><li>Technische Grundoptimierung für Google</li><li>Impressum und Datenschutz eingebunden</li></ul></div>
-    <div class="plan rec"><span class="tag">Empfehlung</span><h3>Website + SEO und KI-Sichtbarkeit</h3><div class="price">270 €<small> im Monat</small></div>
-      <ul><li>Alles aus dem einmaligen Paket, ohne Einmalkosten</li><li>Hosting, Pflege und Änderungen inklusive</li><li>Google-Profil optimiert und gepflegt</li><li>Laufende Optimierung für „Dachdecker Radebeul“ und Ihre Leistungen</li><li>Monatlicher Check: Google, Maps, ChatGPT und Perplexity</li><li>24 Monate Mindestlaufzeit</li></ul></div>
-  </div>
-  <p class="note">Alle Preise zzgl. MwSt.</p>
-  <div class="next"><div><h3>Nächster Schritt: 20 Minuten am Telefon</h3><p>Antworten Sie einfach auf unsere E-Mail mit einem Terminwunsch. Wir gehen Entwurf und Sichtbarkeits-Check gemeinsam durch, unverbindlich.</p></div><span style="font-weight:600">Klass &amp; Fischer</span></div>
-</div></div>
-</section>
 </main>
+<aside class="float" id="float" aria-label="Hinweis"><button type="button" id="fx" aria-label="Schließen">×</button><b>Ihr persönlicher Sichtbarkeits-Check</b><p>Google: Platz 10 für „Dachdecker Radebeul“. ChatGPT und Perplexity empfehlen fünf Mitbewerber, aber nicht Sie.</p><a href="check/">Check und Angebot ansehen →</a></aside>
 
 <script>
 {
@@ -325,11 +271,14 @@ const gal=[['IMG_4720.jpeg','Schieferfassade','t'],['IMG_1177.JPG','Stehfalzdach
 document.getElementById('gal').innerHTML=gal.map(([n,c,k])=>{const src=n.includes('/')?SITE+'Bildergalerie%20Lotzmann/'+n.replace('/','/.')+'/picture-1200':G(n,1200);return `<figure class="${k}"><img loading="lazy" src="${src}" alt="${esc(c)}"><figcaption>${c}</figcaption></figure>`}).join('');
 
 const revs=[
- ['Markus H.','Meine Garage musste neu gedeckt werden, weil es noch ein altes DDR-Dach war und dieses langsam undicht wurde. Sehr schnelle Kontaktaufnahme, professionelle Beratung und faires Angebot. Der vereinbarte Termin wurde eingehalten und ich war begeistert, wie schnell und ordentlich gearbeitet wurde!'],
- ['Die Unfallexperten Kfz-Sachverständigenbüro GmbH','Qualität und Kundenzufriedenheit wird hier GROß geschrieben. Mein neu gedecktes Dach und Kleinreparaturen wurden zur vollsten Zufriedenheit durchgeführt. Familärgeführtes Unternehmen welches stets zu empfehlen ist.'],
- ['André Wenzel Multimedia Express Radebeul','Ich bin ausnahmslos zufrieden mit sämtlichen gemachten Dacharbeiten. Kann ich nur jedem mit bestem Gewissen weiterempfehlen! TOP'],
- ['Katinka J.','Gute und Gewissenhafte Arbeit. Sehr zu empfehlen.']];
-document.getElementById('revs').innerHTML=revs.map(([a,t])=>`<blockquote><div class="st" aria-label="5 von 5 Sternen">★★★★★</div>${esc(t)}<cite>${esc(a)} · Google</cite></blockquote>`).join('');
+ ['Markus H.','vor 4 Jahren','Meine Garage musste neu gedeckt werden, weil es noch ein altes DDR-Dach war und dieses langsam undicht wurde. Sehr schnelle Kontaktaufnahme, professionelle Beratung und faires Angebot. Der vereinbarte Termin wurde eingehalten und ich war begeistert, wie schnell und ordentlich gearbeitet wurde!'],
+ ['Die Unfallexperten Kfz-Sachverständigenbüro GmbH','vor 4 Jahren','Qualität und Kundenzufriedenheit wird hier GROß geschrieben. Mein neu gedecktes Dach und Kleinreparaturen wurden zur vollsten Zufriedenheit durchgeführt. Familärgeführtes Unternehmen welches stets zu empfehlen ist.'],
+ ['Katinka J.','vor 2 Jahren','Gute und Gewissenhafte Arbeit. Sehr zu empfehlen.'],
+ ['André Wenzel Multimedia Express Radebeul','vor 6 Jahren','Ich bin ausnahmslos zufrieden mit sämtlichen gemachten Dacharbeiten. Kann ich nur jedem mit bestem Gewissen weiterempfehlen! TOP']];
+const cols=['#e2271d','#3a3a3a','#7a7a7a','#b33a2b'];
+const card=([n,w,t],i)=>`<article class="rv"><div class="who"><span class="av" style="background:${cols[i%4]}">${esc(n[0])}</span><span><b>${esc(n)}</b><small>${w} · Google</small></span></div><div class="st" aria-label="5 von 5 Sternen">★★★★★</div><p>${esc(t)}</p></article>`;
+const once=revs.map(card).join('');
+document.getElementById('revs').innerHTML=once+once.replace(/<article class="rv"/g,'<article class="rv" aria-hidden="true"');
 
 const faq=[
  ['Welche Abdichtungen bieten Sie an?','Bituminöse Abdichtungen sowie Kunststoff- und Flüssigkunststoffabdichtungen. Welche passt, hängt von Untergrund, Nutzung und Anschlüssen ab. Das klären wir bei der Besichtigung.'],
@@ -338,25 +287,15 @@ const faq=[
  ['In welchem Gebiet sind Sie unterwegs?','In Radebeul und Umgebung, für private Kunden, öffentliche Auftraggeber, Architekten und Bauzeichner.']];
 document.getElementById('faq').innerHTML=faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
 
-const kw=[3,2,2,2,2,2,2,3,4,4,4,2,2,2,2,0,0,0,0,0,0,0,0,0];
-document.getElementById('bars').innerHTML=kw.map(v=>`<i class="${v?'':'z'}" style="height:${v/4*100}%" title="${v} Suchbegriffe"></i>`).join('');
-document.getElementById('cmp').innerHTML=[['Radebeuler Dachdecker GmbH',93],['Ihr Betrieb',0]].map(([n,v],i)=>`<div class="${i?'me':''}"><span>${n}</span><em style="width:${Math.max(v/93*100,1.5)}%"></em><span>${v} Besuche</span></div>`).join('')+'<p class="note">Geschätzte Besucher pro Monat über Google (Semrush). Der Wettbewerber wird für 11 Suchbegriffe gefunden, Ihre Website aktuell für keinen.</p>';
-const find=[
- ['„Seit 1922“ steht nur im Logo','Gründungsjahr und Innungsbetrieb sind ein Bild. Google und KI-Assistenten können das nicht lesen.'],
- ['Platzhaltertext in der Fußzeile','Auf jeder Seite steht „Hier können Sie Ihre Fußzeile editieren“ aus der Baukasten-Vorlage.'],
- ['Kontaktseite ohne Adresse und Telefon','Die Karte ist ein unausgefüllter Platzhalter. Wer anrufen will, muss die Nummer suchen.'],
- ['Zwei verschiedene Adressen','Impressum: Schildenstraße 35. Google-Profil: Vorwerkstraße 9b. Das verwirrt Kunden und schwächt Ihr Google-Ranking.'],
- ['Google zeigt „- Startseite“ und den 28.06.2020','Ihre Seite hat keinen richtigen Titel. In der Suche erscheint stattdessen das Datum des Gästebuch-Eintrags.'],
- ['Eine 1-Stern-Bewertung ohne Antwort','„Antwortet leider nicht auf Angebotsanfragen“ steht unbeantwortet im Profil. Eine kurze Antwort wirkt Wunder.']];
-document.getElementById('find').innerHTML=find.map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join('');
-
-const views=['entwurf','check','angebot'];
-const show=v=>{if(!views.includes(v))v='entwurf';views.forEach(x=>document.getElementById('v-'+x).classList.toggle('on',x===v));document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));};
-document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{history.replaceState(null,'','#'+b.dataset.v);show(b.dataset.v);scrollTo(0,0)}));
-addEventListener('hashchange',()=>show(location.hash.slice(1)));
-show(location.hash.slice(1));
+let step=1;const N=4;
+const upd=()=>{document.querySelectorAll('fieldset.st').forEach(f=>f.classList.toggle('on',+f.dataset.s===step));document.getElementById('bar').style.width=(step/N*100)+'%';document.getElementById('stepno').textContent='Schritt '+step+' von '+N;document.getElementById('back').hidden=step===1;document.getElementById('fwd').textContent=step===N?'Anfrage senden':'Weiter'};
+document.querySelectorAll('.tiles').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(step<3&&t.closest('fieldset').dataset.s<3)setTimeout(()=>{step++;upd()},250)}));
+document.getElementById('fwd').addEventListener('click',()=>{if(step<N){step++;upd()}else{document.getElementById('sent').hidden=false;document.getElementById('fwd').disabled=true}});
+document.getElementById('back').addEventListener('click',()=>{if(step>1){step--;upd()}});
+upd();
+const fl=document.getElementById('float');setTimeout(()=>fl.classList.add('show'),4000);document.getElementById('fx').addEventListener('click',()=>fl.remove());
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.go)?.scrollIntoView({behavior:'smooth'})));
-document.getElementById('form').addEventListener('submit',e=>{e.preventDefault();document.getElementById('sent').hidden=false});
+document.getElementById('form').addEventListener('submit',e=>e.preventDefault());
 }
 </script>
 </body>
