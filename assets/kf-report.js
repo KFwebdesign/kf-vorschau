@@ -93,12 +93,12 @@ document.body.innerHTML=`
   <div class="kicker" style="color:var(--blue)">${I.doc} Ihr Angebot</div>
   <h2>Neue Website und laufende Sichtbarkeit, aus einer Hand</h2>
   <p class="muted" style="margin-top:12px;max-width:66ch">Der Entwurf ist der Startpunkt. Wir bauen ihn mit Ihren Fotos, Texten und Unterseiten zur fertigen Website aus und sorgen dafür, dass Google und KI-Assistenten Sie finden.</p>
-  <div class="deal">${I.star.replace('<svg','<svg width="18" height="18"')} Aktionspreis bei Zusage bis ${esc(R.deadline)}</div>
+  <div class="deal">${I.star.replace('<svg','<svg width="18" height="18"')} ${esc(R.dealText)}</div>
   <div class="plans">
-    ${R.plans.map(p=>`<div class="plan ${p.rec?'rec':''}">${p.rec?'<span class="tag">Empfehlung</span>':''}<h3>${esc(p.name)}</h3><div class="was">regulär <s>${esc(p.reg)}</s></div><div class="price">${esc(p.now)}<small> ${esc(p.unit)}</small></div><span class="save">Sie sparen ${esc(p.save)}</span><ul>${p.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}
+    ${R.plans.map(p=>`<div class="plan ${p.rec?'rec':''}">${p.rec?'<span class="tag">Empfehlung</span>':''}<h3>${esc(p.name)}</h3><div class="price" style="margin-top:14px">${esc(p.now)}<small> ${esc(p.unit)}</small></div><div class="was">${esc(p.sub||'')}</div>${p.setup?`<div class="was">Einrichtung <s>${esc(p.setup.reg)}</s> <b style="color:var(--ink)">${esc(p.setup.now)}</b></div><span class="save">Sie sparen ${esc(p.setup.reg)}</span>`:''}<ul>${p.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}
   </div>
   <div class="next"><div><h3>Nächster Schritt: 20 Minuten am Telefon</h3><p class="muted" style="margin:6px 0 0">Antworten Sie einfach auf unsere E-Mail mit einem Terminwunsch. Wir gehen Entwurf und Check gemeinsam durch, unverbindlich.</p></div><a class="btn blue" href="${esc(R.websiteUrl)}">Website-Entwurf ansehen</a></div>
-  <p class="small">Alle Preise zzgl. MwSt. Aktionspreis gültig bei Auftragserteilung bis ${esc(R.deadline)}.</p>
+  <p class="small">Alle Preise zzgl. MwSt. ${esc(R.smallPrint||'')}</p>
 </div></section>
 <footer><div class="wrap"><span>© Klass &amp; Fischer · Agentur für Bau, Handwerk &amp; Industrie</span><span>Vertraulich erstellt für ${esc(R.firma)}</span></div></footer>`;
 }
