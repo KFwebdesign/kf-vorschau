@@ -159,6 +159,6 @@ document.querySelectorAll('.cs-video').forEach(box=>box.querySelector('.cs-start
   io.unobserve(pv);pv.pause();pv.remove();bt.remove();
   const f=document.createElement('iframe');
   f.src='https://www.loom.com/embed/'+box.dataset.loom+'?autoplay=1&hide_owner=true&hide_share=true&hide_title=true&hideEmbedTopBar=true';
-  f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;f.title='Kundeninterview';
+  f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;f.title='Kundeninterview';f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';
   box.appendChild(f);
 }));
