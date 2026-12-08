@@ -20,8 +20,8 @@ const botIc=m=>m.logo?`<img class="bl" src="${IMG+m.logo}" alt="">`:`<i>${I.chat
 const k=R.kpis,S=R.semrush,P=Object.assign({title:"M.Eng."},R.person);
 const KFA='https://klass-fischer.site/assets/';
 const TM=R.testimonials||[
- {firma:"Sachsen-Kälte GmbH",sub:"Sachsen-Kälte GmbH · Kundeninterview",title:"Ein Auftritt, der Kunden<br>und Fachkräfte anspricht.",text:"Komplexe Leistungen verständlich präsentiert, mit einer Website, die auch als Arbeitgeber überzeugt.",kpi:"5+",kpiText:"Bewerbungen<br>pro Monat",logo:KFA+"sachsen-kaelte-logo.png",preview:KFA+"sachsen-preview.mp4",loom:"94bff0074d6746b48c58c45182384491",poster:KFA+"sachsen-testimonial-poster.jpg"},
- {firma:"W. Vogt Vertriebs GmbH",sub:"PALFINGER Vertriebspartner",title:"Sechsmal mehr Klicks<br>und Anfragen.",text:"Christopher Vogt berichtet im Kundeninterview, wie die Zusammenarbeit für sechsmal mehr Klicks und Anfragen sorgt.",kpi:"6×",kpiText:"mehr Klicks<br>und Anfragen",logo:KFA+"37.png",preview:KFA+"vogt-preview.mp4",loom:"d4b54e27793c4e2c951d7ec762f60e4d",poster:KFA+"vogt-testimonial-poster.jpg"}];
+ {firma:"Sachsen-Kälte GmbH",sub:"Sachsen-Kälte GmbH · Kundeninterview",title:"Ein Auftritt, der Kunden und Fachkräfte anspricht.",text:"Komplexe Leistungen verständlich präsentiert, mit einer Website, die auch als Arbeitgeber überzeugt.",kpi:"5+",kpiText:"Bewerbungen<br>pro Monat",logo:KFA+"sachsen-kaelte-logo.png",preview:KFA+"sachsen-preview.mp4",loom:"94bff0074d6746b48c58c45182384491",poster:KFA+"sachsen-testimonial-poster.jpg"},
+ {firma:"W. Vogt Vertriebs GmbH",sub:"PALFINGER Vertriebspartner",title:"Sechsmal mehr Klicks und Anfragen.",text:"Christopher Vogt berichtet im Kundeninterview, wie die Zusammenarbeit für sechsmal mehr Klicks und Anfragen sorgt.",kpi:"6×",kpiText:"mehr Klicks<br>und Anfragen",logo:KFA+"37.png",preview:KFA+"vogt-preview.mp4",loom:"d4b54e27793c4e2c951d7ec762f60e4d",poster:KFA+"vogt-testimonial-poster.jpg"}];
 const pill=(t,c)=>`<span class="pill ${c}">${esc(t)}</span>`;
 const KF='https://static.wixstatic.com/media/3418e5_bd8de2f675d0457e9129f0dd20935f04~mv2.png';
 
