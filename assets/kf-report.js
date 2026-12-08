@@ -18,6 +18,10 @@ const I={
 const lg=(n,c='')=>`<img class="lg ${c}" src="${IMG+n}" alt="" width="22" height="22">`;
 const botIc=m=>m.logo?`<img class="bl" src="${IMG+m.logo}" alt="">`:`<i>${I.chat}</i>`;
 const k=R.kpis,S=R.semrush,P=R.person;
+const KFA='https://klass-fischer.site/assets/';
+const TM=R.testimonials||[
+ {firma:"Sachsen-Kälte GmbH",title:"Ein Auftritt, der Kunden und Fachkräfte anspricht.",kpi:"5+",kpiText:"Bewerbungen pro Monat",video:KFA+"sachsen-testimonial.mp4",poster:KFA+"sachsen-testimonial-poster.jpg"},
+ {firma:"PALFINGER Vertriebspartner",title:"Sechsmal mehr Klicks und Anfragen.",kpi:"6×",kpiText:"mehr Klicks und Anfragen",video:KFA+"vogt-testimonial.mp4",poster:KFA+"vogt-testimonial-poster.jpg"}];
 const pill=(t,c)=>`<span class="pill ${c}">${esc(t)}</span>`;
 const KF='https://static.wixstatic.com/media/3418e5_bd8de2f675d0457e9129f0dd20935f04~mv2.png';
 
@@ -107,12 +111,18 @@ document.body.innerHTML=`
   <div class="plan3">${R.steps.map(s=>`<div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('')}</div>
 </div></section>
 
+<section class="sec" id="stimmen"><div class="wrap">
+  <div class="kicker">${I.star} Kundenstimmen</div>
+  <h2>Das sagen Betriebe, mit denen wir arbeiten</h2>
+  <div class="tm">${TM.map((t,i)=>`<div class="tmc"><div class="tmv"><video id="tmv${i}" preload="none" playsinline poster="${t.poster}"><source src="${t.video}" type="video/mp4"></video><button class="play" data-v="tmv${i}" aria-label="Interview mit ${esc(t.firma)} abspielen"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button></div><div class="tmb"><small>${esc(t.firma)} · Kundeninterview</small><h3>${esc(t.title)}</h3><div class="tmk"><b>${esc(t.kpi)}</b><span>${esc(t.kpiText)}</span></div></div></div>`).join('')}</div>
+</div></section>
+
 <section class="sec offer" id="angebot"><div class="wrap">
   <div class="offer-top">
     <div>
       <div class="kicker" style="color:var(--blue)">${I.doc} Ihr Angebot</div>
       <h2>Neue Website und laufende Sichtbarkeit, aus einer Hand</h2>
-      <p class="muted" style="margin-top:12px;max-width:60ch">Der Entwurf ist der Startpunkt. Wir bauen ihn mit Ihren Fotos, Texten und Unterseiten zur fertigen Website aus und sorgen dafür, dass Google und KI-Assistenten Sie finden. Online 14 Tage nach Ihrem Go.</p>
+      <p class="muted" style="margin-top:12px;max-width:60ch">Wir bauen den Entwurf zur fertigen Website aus und sorgen dafür, dass Google und KI Sie finden. Online 14 Tage nach Ihrem Go.</p>
       <div class="deal">${I.star.replace('<svg','<svg width="18" height="18"')} ${esc(R.dealText)}</div>
     </div>
     <figure class="mefig"><img src="${IMG+P.photoWide}" alt="${esc(P.name)} im Büro von Klass &amp; Fischer"><figcaption><b>${esc(P.name)}</b><span>${esc(P.role)}</span><q>${esc(P.quote)}</q></figcaption></figure>
@@ -141,3 +151,8 @@ const draw=()=>{const W=fig.clientWidth,H=fig.clientHeight;if(!W)return;const ml
  svg.innerHTML=g+`<path d="${area}" fill="rgba(143,145,245,.2)"/><path d="${line(tot)}" fill="none" stroke="#8f91f5" stroke-width="2.5" stroke-linejoin="round"/>`+(t10.length?`<path d="${line(t10)}" fill="none" stroke="#2b2fb5" stroke-width="2.5" stroke-linejoin="round"/>`:'')+(t3.length?`<path d="${line(t3)}" fill="none" stroke="#ffb300" stroke-width="2.5"/>`:'')+mk+xl;};
 const semObs=new ResizeObserver(draw);semObs.observe(fig);draw();
 }
+
+document.querySelectorAll('.tmv .play').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tmv video').forEach(o=>{if(o.id!==b.dataset.v){o.pause();}});
+  const v=document.getElementById(b.dataset.v);v.controls=true;b.hidden=true;v.play();
+}));
