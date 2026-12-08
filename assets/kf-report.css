@@ -119,3 +119,56 @@ p{margin:0 0 10px}
 @media(max-width:760px){.plans,.next{grid-template-columns:minmax(0,1fr)}}
 footer{background:#0e171f;color:#8d949c;font-size:14px;padding:18px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+/* logos, Semrush-style overview, people */
+.lg{width:22px;height:22px;object-fit:contain;display:inline-block;vertical-align:middle}
+.lg.r{border-radius:6px}.lg.sm{width:18px;height:18px}
+.lg.wide{width:auto;height:18px}
+.lg.ic2{width:34px;height:34px;padding:7px;border-radius:10px;background:#fff;border:1px solid var(--line)}
+.pair{display:flex;gap:4px}.pair .lg{width:30px;height:30px}
+.srcs{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px;font-size:14px;color:#9aa1a9}
+.chips{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:10px;padding:6px 12px}
+.sem{margin-top:26px;background:#f4f5fa;border:1px solid var(--line);border-radius:20px;padding:18px}
+.sem-hd{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;font-size:clamp(18px,2.2vw,22px);margin:2px 4px 14px}
+.sem-hd b span{color:#6c6fd6}
+.sem-src{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--soft)}
+.sem-src img{height:22px;width:auto}
+.sem-panels{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:14px}
+.sem-p{background:#fff;border-radius:14px;padding:0 18px 16px;position:relative;overflow:hidden}
+.tagp{display:inline-block;font-size:14px;font-weight:700;padding:6px 14px;border-radius:0 0 12px 0;margin:0 0 12px -18px}
+.tagp.ki{background:#f1e1fb;color:#9b3fd6}.tagp.seo{background:#e6e8fb;color:#4b4fc4}
+.sem-row{display:flex;gap:28px}
+.sem-row small,.sem-grid small{display:block;font-size:13px;color:var(--soft)}
+.sem-row b,.sem-grid b{font-size:28px;font-weight:800;color:#4b4fc4;line-height:1.2}
+.sem-ai{list-style:none;padding:0;margin:12px 0 0}
+.sem-ai li{display:flex;align-items:center;gap:10px;padding:6px 0;font-size:15px;border-top:1px solid #f0f1f6}
+.sem-ai img,.sem-ai i{width:20px;height:20px;border-radius:5px;object-fit:contain;display:grid;place-items:center;flex:none}
+.sem-ai i svg{width:16px;height:16px}
+.sem-ai span{flex:1}.sem-ai b{color:#4b4fc4}
+.sem-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 18px}
+.sem-grid em{display:inline-block;font-style:normal;font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px;margin-top:2px}
+.sem-grid em.bad{background:#fde8e8;color:#b4232a}.sem-grid em.ok{background:#e2f6ea;color:#127a3e}
+.sem-chart{background:#fff;border-radius:14px;padding:16px 18px;margin-top:14px}
+.sem-leg{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px}
+.sem-leg b{font-size:16px;margin-right:6px}
+.sem-leg i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-2px}
+.fig{position:relative;height:240px;margin-top:10px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:860px){.sem-panels{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.sem-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sbar .lg{width:20px;height:20px}.sbar span{flex:1}
+.qbig{max-width:760px;font-size:17px;margin:22px 0 0;padding:14px 18px}
+.qbig small{display:block;font-size:13px;color:var(--soft);margin-bottom:2px}
+.ai{grid-template-columns:repeat(3,minmax(0,1fr))}
+.bot .bl{width:34px;height:34px;border-radius:9px;object-fit:contain}
+.bot ul{margin-top:12px}
+@media(max-width:900px){.ai{grid-template-columns:minmax(0,1fr)}}
+.offer-top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 44px;align-items:center}
+.mefig{margin:0;position:relative;border-radius:20px;overflow:hidden;aspect-ratio:3/2;background:#223}
+.mefig img{width:100%;height:100%;object-fit:cover}
+.mefig figcaption{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(16,45,68,.82);backdrop-filter:blur(6px);color:#fff;border-radius:14px;padding:12px 14px;font-size:14px}
+.mefig figcaption b{display:block;font-size:16px}
+.mefig figcaption span{color:#bfe6f8}
+.mefig q{display:block;margin-top:6px;color:#e6edf2}
+.next{grid-template-columns:auto minmax(0,1fr) auto}
+.next .av{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--blue)}
+@media(max-width:860px){.offer-top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.next{grid-template-columns:minmax(0,1fr)}}
