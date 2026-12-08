@@ -129,7 +129,7 @@ document.body.innerHTML=`
 </div></section>
 <section class="sec" id="stimmen"><div class="wrap">
   <div class="cs-head"><div><span class="cs-eye">Aus der Praxis. Für die Praxis.</span><h2>Starke Unternehmen.<br><span>Sichtbare Fortschritte.</span></h2></div><p>Von Hebetechnik bis Kältetechnik: Hören Sie selbst, was unsere Kunden über die Zusammenarbeit sagen.</p></div>
-  <div class="cs-grid">${TM.map((t,i)=>`<article class="cs-card"><div class="cs-video" data-loom="${t.loom}"><video class="cs-prev" muted loop playsinline preload="none" poster="${t.poster}" data-src="${t.preview}" aria-hidden="true" tabindex="-1"></video><button class="cs-start" aria-label="Kundeninterview mit ${esc(t.firma)} mit Ton abspielen"><span class="cs-play"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7Z" fill="currentColor"/></svg></span><span>Interview ansehen</span></button></div><div class="cs-body"><img class="cs-logo" src="${t.logo}" alt="${esc(t.firma)}" loading="lazy"><p class="cs-sub">${esc(t.sub)}</p><h3>${t.title}</h3><p class="cs-txt">${esc(t.text)}</p><div class="cs-res"><strong>${esc(t.kpi)}</strong><span>${t.kpiText}</span></div></div></article>`).join('')}</div>
+  <div class="cs-grid">${TM.map((t,i)=>`<article class="cs-card"><div class="cs-video"><iframe src="https://www.loom.com/embed/${t.loom}?hide_owner=true&hide_share=true&hide_title=true&hideEmbedTopBar=true" title="Kundeninterview ${esc(t.firma)}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><div class="cs-body"><div class="cs-main"><img class="cs-logo" src="${t.logo}" alt="${esc(t.firma)}" loading="lazy"><p class="cs-sub">${esc(t.sub)}</p><h3>${t.title}</h3><p class="cs-txt">${esc(t.text)}</p></div><div class="cs-res"><strong>${esc(t.kpi)}</strong><span>${t.kpiText}</span></div></div></article>`).join('')}</div>
 </div></section>
 <footer><div class="wrap"><span>© Klass &amp; Fischer · Agentur für Bau, Handwerk &amp; Industrie</span><span>Vertraulich erstellt für ${esc(R.firma)}</span></div></footer>`;
 
@@ -150,15 +150,3 @@ const draw=()=>{const W=fig.clientWidth,H=fig.clientHeight;if(!W)return;const ml
 const semObs=new ResizeObserver(draw);semObs.observe(fig);draw();
 }
 
-/* Kundeninterviews: stumme Vorschau im Sichtbereich, Klick startet Interview mit Ton */
-const prevs=[...document.querySelectorAll('.cs-prev')];
-const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{});}else v.pause();}),{threshold:.35});
-prevs.forEach(v=>io.observe(v));
-document.querySelectorAll('.cs-video').forEach(box=>box.querySelector('.cs-start').addEventListener('click',()=>{
-  const pv=box.querySelector('.cs-prev'),bt=box.querySelector('.cs-start');
-  io.unobserve(pv);pv.pause();pv.remove();bt.remove();
-  const f=document.createElement('iframe');
-  f.src='https://www.loom.com/embed/'+box.dataset.loom+'?autoplay=1&hide_owner=true&hide_share=true&hide_title=true&hideEmbedTopBar=true';
-  f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;f.title='Kundeninterview';f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';
-  box.appendChild(f);
-}));
