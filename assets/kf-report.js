@@ -119,7 +119,7 @@ document.body.innerHTML=`
       <p class="muted" style="margin-top:12px;max-width:60ch">Wir bauen den Entwurf zur fertigen Website aus und sorgen dafür, dass Google und KI Sie finden. Online 14 Tage nach Ihrem Go.</p>
       <div class="deal">${I.star.replace('<svg','<svg width="18" height="18"')} ${esc(R.dealText)}</div>
     </div>
-    <figure class="mefig"><img src="${IMG+P.photoWide}" alt="${esc(P.name)} im Büro von Klass &amp; Fischer"><figcaption><b>${esc(P.name)}${P.title?', '+esc(P.title):''}</b><span>${esc(P.role)}</span><q>${esc(P.quote)}</q></figcaption></figure>
+    <figure class="mefig"><img src="${IMG+P.photoWide}" alt="${esc(P.name)} im Büro von Klass &amp; Fischer"><figcaption><b>${esc(P.name)}${P.title?', '+esc(P.title):''}</b><span>${esc(P.role)}</span>${P.quote?`<q>${esc(P.quote)}</q>`:''}</figcaption></figure>
   </div>
   <div class="plans">
     ${R.plans.map(p=>`<div class="plan ${p.rec?'rec':''}">${p.rec?'<span class="tag">Empfehlung</span>':''}<h3>${esc(p.name)}</h3><div class="price" style="margin-top:14px">${esc(p.now)}<small> ${esc(p.unit)}</small></div><div class="was">${esc(p.sub||'')}</div>${p.setup?`<div class="was">Einrichtung <s>${esc(p.setup.reg)}</s> <b style="color:var(--ink)">${esc(p.setup.now)}</b></div><span class="save">Sie sparen ${esc(p.setup.reg)}</span>`:''}<ul>${p.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}
