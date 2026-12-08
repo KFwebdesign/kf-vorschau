@@ -189,3 +189,4 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 .tmk b{font-size:32px;color:var(--blue);line-height:1}
 .tmk span{color:#c9d6e0;font-size:14px}
 @media(max-width:760px){.tm{grid-template-columns:1fr}}
+.tmv .play[hidden]{display:none}
