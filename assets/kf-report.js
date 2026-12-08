@@ -17,11 +17,11 @@ const I={
 };
 const lg=(n,c='')=>`<img class="lg ${c}" src="${IMG+n}" alt="" width="22" height="22">`;
 const botIc=m=>m.logo?`<img class="bl" src="${IMG+m.logo}" alt="">`:`<i>${I.chat}</i>`;
-const k=R.kpis,S=R.semrush,P=R.person;
+const k=R.kpis,S=R.semrush,P=Object.assign({title:"M.Eng."},R.person);
 const KFA='https://klass-fischer.site/assets/';
 const TM=R.testimonials||[
- {firma:"Sachsen-Kälte GmbH",title:"Ein Auftritt, der Kunden und Fachkräfte anspricht.",kpi:"5+",kpiText:"Bewerbungen pro Monat",video:KFA+"sachsen-testimonial.mp4",poster:KFA+"sachsen-testimonial-poster.jpg"},
- {firma:"PALFINGER Vertriebspartner",title:"Sechsmal mehr Klicks und Anfragen.",kpi:"6×",kpiText:"mehr Klicks und Anfragen",video:KFA+"vogt-testimonial.mp4",poster:KFA+"vogt-testimonial-poster.jpg"}];
+ {firma:"Sachsen-Kälte GmbH",sub:"Sachsen-Kälte GmbH · Kundeninterview",title:"Ein Auftritt, der Kunden<br>und Fachkräfte anspricht.",text:"Komplexe Leistungen verständlich präsentiert, mit einer Website, die auch als Arbeitgeber überzeugt.",kpi:"5+",kpiText:"Bewerbungen<br>pro Monat",logo:KFA+"sachsen-kaelte-logo.png",preview:KFA+"sachsen-preview.mp4",video:KFA+"sachsen-testimonial.mp4",poster:KFA+"sachsen-testimonial-poster.jpg"},
+ {firma:"W. Vogt Vertriebs GmbH",sub:"PALFINGER Vertriebspartner",title:"Sechsmal mehr Klicks<br>und Anfragen.",text:"Christopher Vogt berichtet im Kundeninterview, wie die Zusammenarbeit für sechsmal mehr Klicks und Anfragen sorgt.",kpi:"6×",kpiText:"mehr Klicks<br>und Anfragen",logo:KFA+"37.png",preview:KFA+"vogt-preview.mp4",video:KFA+"vogt-testimonial.mp4",poster:KFA+"vogt-testimonial-poster.jpg"}];
 const pill=(t,c)=>`<span class="pill ${c}">${esc(t)}</span>`;
 const KF='https://static.wixstatic.com/media/3418e5_bd8de2f675d0457e9129f0dd20935f04~mv2.png';
 
@@ -111,12 +111,6 @@ document.body.innerHTML=`
   <div class="plan3">${R.steps.map(s=>`<div><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('')}</div>
 </div></section>
 
-<section class="sec" id="stimmen"><div class="wrap">
-  <div class="kicker">${I.star} Kundenstimmen</div>
-  <h2>Das sagen Betriebe, mit denen wir arbeiten</h2>
-  <div class="tm">${TM.map((t,i)=>`<div class="tmc"><div class="tmv"><video id="tmv${i}" preload="none" playsinline poster="${t.poster}"><source src="${t.video}" type="video/mp4"></video><button class="play" data-v="tmv${i}" aria-label="Interview mit ${esc(t.firma)} abspielen"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button></div><div class="tmb"><small>${esc(t.firma)} · Kundeninterview</small><h3>${esc(t.title)}</h3><div class="tmk"><b>${esc(t.kpi)}</b><span>${esc(t.kpiText)}</span></div></div></div>`).join('')}</div>
-</div></section>
-
 <section class="sec offer" id="angebot"><div class="wrap">
   <div class="offer-top">
     <div>
@@ -125,13 +119,17 @@ document.body.innerHTML=`
       <p class="muted" style="margin-top:12px;max-width:60ch">Wir bauen den Entwurf zur fertigen Website aus und sorgen dafür, dass Google und KI Sie finden. Online 14 Tage nach Ihrem Go.</p>
       <div class="deal">${I.star.replace('<svg','<svg width="18" height="18"')} ${esc(R.dealText)}</div>
     </div>
-    <figure class="mefig"><img src="${IMG+P.photoWide}" alt="${esc(P.name)} im Büro von Klass &amp; Fischer"><figcaption><b>${esc(P.name)}</b><span>${esc(P.role)}</span><q>${esc(P.quote)}</q></figcaption></figure>
+    <figure class="mefig"><img src="${IMG+P.photoWide}" alt="${esc(P.name)} im Büro von Klass &amp; Fischer"><figcaption><b>${esc(P.name)}${P.title?', '+esc(P.title):''}</b><span>${esc(P.role)}</span><q>${esc(P.quote)}</q></figcaption></figure>
   </div>
   <div class="plans">
     ${R.plans.map(p=>`<div class="plan ${p.rec?'rec':''}">${p.rec?'<span class="tag">Empfehlung</span>':''}<h3>${esc(p.name)}</h3><div class="price" style="margin-top:14px">${esc(p.now)}<small> ${esc(p.unit)}</small></div><div class="was">${esc(p.sub||'')}</div>${p.setup?`<div class="was">Einrichtung <s>${esc(p.setup.reg)}</s> <b style="color:var(--ink)">${esc(p.setup.now)}</b></div><span class="save">Sie sparen ${esc(p.setup.reg)}</span>`:''}<ul>${p.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}
   </div>
   <div class="next"><img class="av" src="${IMG+P.photo}" alt=""><div><h3>Antworten Sie einfach mit einer Zahl</h3><p class="muted" style="margin:6px 0 0">1 = Passt, legen Sie los · 2 = Ja, aber erst in ein paar Monaten · 3 = Kein Bedarf. Oder wir gehen alles in 15 Minuten am Telefon durch.</p></div><a class="btn blue" href="${esc(R.websiteUrl)}">Website-Entwurf ansehen</a></div>
   <p class="small">Alle Preise zzgl. MwSt. ${esc(R.smallPrint||'')}</p>
+</div></section>
+<section class="sec" id="stimmen"><div class="wrap">
+  <div class="cs-head"><div><span class="cs-eye">Aus der Praxis. Für die Praxis.</span><h2>Starke Unternehmen.<br><span>Sichtbare Fortschritte.</span></h2></div><p>Von Hebetechnik bis Kältetechnik: Hören Sie selbst, was unsere Kunden über die Zusammenarbeit sagen.</p></div>
+  <div class="cs-grid">${TM.map((t,i)=>`<article class="cs-card"><div class="cs-video" data-i="${i}"><video class="cs-prev" muted loop playsinline preload="none" poster="${t.poster}" data-src="${t.preview}" aria-hidden="true" tabindex="-1"></video><button class="cs-start" aria-label="Kundeninterview mit ${esc(t.firma)} mit Ton abspielen"><span class="cs-play"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5v14l11-7Z" fill="currentColor"/></svg></span><span>Interview ansehen</span></button><video class="cs-full" controls playsinline preload="none" poster="${t.poster}" hidden><source src="${t.video}" type="video/mp4"></video></div><div class="cs-body"><img class="cs-logo" src="${t.logo}" alt="${esc(t.firma)}" loading="lazy"><p class="cs-sub">${esc(t.sub)}</p><h3>${t.title}</h3><p class="cs-txt">${esc(t.text)}</p><div class="cs-res"><strong>${esc(t.kpi)}</strong><span>${t.kpiText}</span></div></div></article>`).join('')}</div>
 </div></section>
 <footer><div class="wrap"><span>© Klass &amp; Fischer · Agentur für Bau, Handwerk &amp; Industrie</span><span>Vertraulich erstellt für ${esc(R.firma)}</span></div></footer>`;
 
@@ -152,7 +150,12 @@ const draw=()=>{const W=fig.clientWidth,H=fig.clientHeight;if(!W)return;const ml
 const semObs=new ResizeObserver(draw);semObs.observe(fig);draw();
 }
 
-document.querySelectorAll('.tmv .play').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.tmv video').forEach(o=>{if(o.id!==b.dataset.v){o.pause();}});
-  const v=document.getElementById(b.dataset.v);v.controls=true;b.hidden=true;v.play();
+/* Kundeninterviews: stumme Vorschau im Sichtbereich, Klick startet Interview mit Ton */
+const prevs=[...document.querySelectorAll('.cs-prev')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;v.play().catch(()=>{});}else v.pause();}),{threshold:.35});
+prevs.forEach(v=>io.observe(v));
+document.querySelectorAll('.cs-video').forEach(box=>box.querySelector('.cs-start').addEventListener('click',()=>{
+  document.querySelectorAll('.cs-full').forEach(f=>{if(!box.contains(f))f.pause();});
+  const pv=box.querySelector('.cs-prev'),fv=box.querySelector('.cs-full'),bt=box.querySelector('.cs-start');
+  io.unobserve(pv);pv.pause();pv.style.display='none';bt.style.display='none';fv.hidden=false;fv.play().catch(()=>{});
 }));
