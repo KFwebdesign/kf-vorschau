@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dachdeckermeister Thomas Porstendorfer · Entwurf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE a family roofer in the third generation, rooted in Langebrück, quietly proud of church towers and slate
+   IDEA their own logo: red church silhouette on Dresden-blue; the spire as the recurring motif
+   PICTURE their own reference photos: biberschwanz dormers, slate, the Langebrück church tower
+   COLOUR Dresden blue #1d4f73, logo red #e30613, warm white #faf8f5
+   TYPE Zilla Slab (sturdy, traditional) + Nunito Sans
+   LAYOUT blue header with their red logo, full-bleed photo hero, generation timeline; stacks on phone */
+:root{--bl:#1d4f73;--bl2:#153a55;--red:#e30613;--ink:#1c2329;--soft:#59636c;--line:#e3e1dc;--paper:#faf8f5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zilla Slab",Georgia,serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance;hyphens:auto;overflow-wrap:break-word}
+h2{font-size:clamp(30px,3.8vw,44px)}h3{font-size:22px}
+p{margin:0 0 12px}
+img{max-width:100%;display:block}
+.band{padding:clamp(40px,5.5vw,88px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{font:700 16px "Nunito Sans",sans-serif;border:0;border-radius:3px;padding:12px 22px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.red{background:var(--red);color:#fff}
+.out{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.75)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.agency{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;font-size:14px}
+.agency p{margin:0;color:var(--soft)}.agency b{color:var(--ink)}
+.kfcta{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;background:#80d0f3;color:#082b41;text-decoration:none;border-radius:10px;padding:8px 16px;font:700 15px "Nunito Sans",sans-serif}
+.kfcta b{font-weight:400;font-size:14px}
+.float{position:fixed;right:18px;bottom:18px;z-index:40;width:min(340px,calc(100vw - 36px));background:#17232d;color:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .5s ease}
+.float.show{transform:none}
+.float p{margin:10px 0 12px;color:#cfd3d8;font-size:15px}
+.fhd{display:flex;align-items:center;gap:12px}
+.fhd img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid #80d0f3}
+.fhd b{display:block;font-size:16px}.fhd small{color:#9fb3c2}
+.float a{display:inline-flex;background:#80d0f3;color:#082b41;font-weight:700;border-radius:10px;padding:10px 16px;text-decoration:none}
+.float button{position:absolute;top:6px;right:8px;background:none;border:0;color:#999;font-size:22px;cursor:pointer;min-height:36px;min-width:36px}
+
+.hdr{background:var(--bl);color:#fff;padding:12px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;border-bottom:6px solid var(--red)}
+.hdr img{height:70px;width:auto}
+.hdr nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.hdr nav button{background:none;border:0;color:#dbe6ee;font:700 15px "Nunito Sans",sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:6px 0;cursor:pointer;min-height:36px}
+.hdr nav button:hover{color:#fff}
+.hero{position:relative;min-height:clamp(460px,64vh,660px);display:grid;align-items:end;color:#fff;background:#2b3a46 center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,58,85,.15) 25%,rgba(21,58,85,.88))}
+.hero .in{position:relative;padding:0 max(5vw,16px) clamp(32px,5vw,64px);max-width:1280px;width:100%;margin:0 auto}
+.hero .kick{color:#ffd2d4}
+.hero h1{font-size:clamp(38px,6vw,76px);max-width:16ch}
+.hero p{font-size:19px;max-width:52ch;margin:14px 0 22px;color:#e9eef2}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.facts{background:var(--bl2);color:#fff}
+.facts ul{max-width:1180px;margin:0 auto;padding:22px max(5vw,16px);list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px 28px}
+.facts b{display:block;font:700 26px/1.15 "Zilla Slab",serif}
+.facts b i{font-style:normal;color:#ff7a80}
+.facts span{color:#b7c8d5;font-size:15px}
+.kick{font:700 13px "Nunito Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+@media(max-width:760px){.hdr img{height:54px}.hdr nav{display:none}}
+</style>
+</head>
+<body>
+
+<div class="agency">
+  <p><b>Entwurf für Dachdeckermeister Thomas Porstendorfer</b> · von Klass &amp; Fischer · nicht öffentlich</p>
+  <a class="kfcta" href="check/"><span>Ihr Sichtbarkeits-Check &amp; Angebot</span> <b>Nicht in den Top 50 bei Google · 0 von 3 KI-Empfehlungen</b> →</a>
+</div>
+
+<main>
+<header class="hdr">
+  <img id="logo" alt="Dachdeckermeister Thomas Porstendorfer">
+  <nav><button data-go="leistungen">Leistungen</button><button data-go="familie">Familie</button><button data-go="referenzen">Referenzen</button><button data-go="stimmen">Bewertungen</button><button data-go="kontakt">Kontakt</button></nav>
+  <a class="btn red" href="tel:+493520171398">035201 71398</a>
+</header>
+<section class="hero" id="hero">
+  <div class="in">
+    <div class="kick">Dresden-Langebrück · Meisterbetrieb seit 1989</div>
+    <h1>Das erste Haus war ein Dach.</h1>
+    <p>Vom Carport bis zum denkmalgeschützten Dach, vom Ziegel bis zum Kirchturm in Schiefer: alle Arbeiten rund ums Dach in Dresden, Langebrück und Umgebung.</p>
+    <div class="ctas"><button class="btn red" data-go="kontakt">Kostenlose Beratung anfragen</button><a class="btn out" href="tel:+491715131115">0171 5131115</a></div>
+  </div>
+</section>
+<div class="facts"><ul>
+  <li><b>seit <i>1989</i></b><span>eigener Meisterbetrieb, Mitglied der Dachdeckerinnung Dresden</span></li>
+  <li><b><i>3.</i> Generation</b><span>zwei Söhne arbeiten bereits im Betrieb</span></li>
+  <li><b>Eigener Gerüstbau</b><span>und gerüstlose Reparaturen mit Leiter, Seil und Haken</span></li>
+  <li><b>5,0 <i>★</i> Google</b><span>„So geht Handwerk!“</span></li>
+</ul></div>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 48px;align-items:end;margin-bottom:28px}
+.head p{color:var(--soft);margin:0}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.svc article{background:var(--paper);display:flex;flex-direction:column;border-bottom:4px solid var(--bl)}
+.svc img{aspect-ratio:4/3;object-fit:cover;width:100%;background:#dde3e8}
+.svc div{padding:16px 18px 20px}
+.svc p{color:var(--soft);margin:6px 0 0;font-size:16px}
+.more{margin-top:22px;color:var(--soft);font-size:16px}
+.more b{color:var(--ink)}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="leistungen"><div class="wrap">
+  <div class="head"><div><div class="kick">Leistungen</div><h2>Eingerichtet für Dächer aller Größenordnungen</h2></div><p>Ziegel, Schiefer und Bahnen, Klempnerarbeiten, Gründach und Dachfenster. Dazu der eigene Gerüstbau, damit alles aus einer Hand kommt.</p></div>
+  <div class="svc" id="svc"></div>
+  <p class="more"><b>Außerdem:</b> Dachentwässerung, Dachinspektion und Rinnenreinigung, Asbestsanierung, Terrassen- und Balkonabdichtung, Holzarbeiten am Dach, Schornsteinbau, Solartechnik, PREFA-Dächer, Wärmedämmung an Dach und Fassade, Dachbodendämmung.</p>
+</div></section>
+
+<style>
+.fam{background:var(--bl);color:#fff}
+.fam .cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:32px 64px;align-items:center}
+.fam p{color:#d6e2eb}
+.tl{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:18px}
+.tl li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;align-items:baseline;border-top:1px solid rgba(255,255,255,.18);padding-top:14px}
+.tl b{font:700 24px "Zilla Slab",serif;color:#ff8a8f}
+.tl p{margin:0}
+.spire{position:relative}
+.spire img{width:100%;aspect-ratio:3/5;object-fit:cover;background:#2e5878;border:8px solid #fff}
+.spire figcaption{margin-top:10px;color:#b7c8d5;font-size:14px}
+@media(max-width:860px){.fam .cols{grid-template-columns:minmax(0,1fr)}.spire{max-width:320px}.tl li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="band fam" id="familie"><div class="wrap cols">
+  <div>
+    <div class="kick" style="color:#ffb3b6">Familienbetrieb</div>
+    <h2>Ein Gespür für die Dresdner Dachlandschaft, über Generationen</h2>
+    <ol class="tl">
+      <li><b>Vater</b><p>Dachdeckermeister Wolfgang Porstendorfer gründet unter schwierigsten Bedingungen einen Dachdeckerbetrieb. Schon früh ist der Sohn mit auf den Dächern.</p></li>
+      <li><b>70er Jahre</b><p>Der Betrieb ist bekannt für traditionelle Techniken: Kirchtürme mit Thüringer Schiefer, Dächer in den Dresdner Villengebieten, die Betreuung zahlreicher Industriebauten.</p></li>
+      <li><b>1989</b><p>Thomas Porstendorfer legt die Meisterprüfung ab und gründet seinen eigenen Betrieb.</p></li>
+      <li><b>Heute</b><p>Neben dem Meister arbeiten drei Gesellen und ein Lehrling, im Büro die Frau des Inhabers. Zwei Söhne führen den Betrieb in dritter Generation fort.</p></li>
+    </ol>
+  </div>
+  <figure class="spire" style="margin:0"><img id="spire" alt="Turmspitze in Schiefer"></figure>
+</div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px;grid-auto-flow:dense;gap:10px}
+.gal figure{margin:0;position:relative;overflow:hidden;background:#dde3e8}
+.gal figure.w{grid-column:span 2}.gal figure.t{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 8px;background:linear-gradient(transparent,rgba(21,58,85,.85));color:#fff;font-size:14px;font-weight:700}
+@media(max-width:800px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}}
+</style>
+<section class="band" id="referenzen" style="background:var(--paper)"><div class="wrap">
+  <div class="head"><div><div class="kick">Referenzen</div><h2>Vom Ochsenauge bis zum Kirchturm</h2></div><p>Eine Auswahl unserer Arbeiten in Langebrück, Hellerau, Weixdorf und Dresden.</p></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<style>
+.eco .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:start}
+.eco ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.eco li{background:var(--paper);border-left:4px solid var(--red);padding:14px 16px;font-size:16px}
+.eco li b{display:block;font:700 18px "Zilla Slab",serif}
+@media(max-width:800px){.eco .cols,.eco ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band eco"><div class="wrap cols">
+  <div>
+    <div class="kick">Umwelt und Engagement</div>
+    <h2>Möglichst klimaschonend arbeiten</h2>
+    <p style="margin-top:16px;color:var(--soft)">Dazu gehört möglichst folienfreies Bauen, der Einbau ökologischer Dämmstoffe, langlebige Dachbaustoffe und kurze Anfahrtswege. Außerdem unterstützen wir den Radeberger Tschernobylkinder-Verein.</p>
+  </div>
+  <ul>
+    <li><b>Pelletheizung</b>Am Betriebssitz heizen wir mit Holz.</li>
+    <li><b>Eigener Solarstrom</b>Für Werkstatt, Werkzeugakkus und Elektrofahrzeuge.</li>
+    <li><b>Elektrische Fahrzeuge</b>Ein Teil der Betriebsfahrzeuge fährt elektrisch.</li>
+    <li><b>Solar-Pioniere</b>Vor über 20 Jahren haben wir Dresdens erste Anlage eingebaut.</li>
+  </ul>
+</div></section>
+
+<style>
+.revhead{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:end;justify-content:space-between;margin-bottom:24px}
+.gscore{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px}
+.gscore b{font:700 28px/1 "Zilla Slab",serif}
+.gscore .st{color:#f5b301;letter-spacing:2px}
+.marq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.track{display:flex;gap:16px;width:max-content;animation:run 46s linear infinite}
+.marq:hover .track{animation-play-state:paused}
+@keyframes run{to{transform:translateX(calc(-50% - 8px))}}
+.rv{width:350px;flex:none;background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px}
+.rv .who{display:flex;align-items:center;gap:10px}
+.rv .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;flex:none}
+.rv .who b{display:block;line-height:1.2}.rv .who small{color:var(--soft)}
+.rv .st{color:#f5b301;letter-spacing:2px;margin:10px 0 6px}
+.rv p{margin:0;font-size:15px;display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}
+@media(prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto}}
+</style>
+<section class="band" id="stimmen" style="background:var(--paper)"><div class="wrap">
+  <div class="revhead"><div><div class="kick">Bewertungen</div><h2>Das sagen unsere Kunden</h2><p style="color:var(--soft);margin:8px 0 0">Echte Bewertungen von Google</p></div><div class="gscore"><b>5,0</b><span class="st">★★★★★</span><span style="color:var(--soft);font-size:14px">8 Bewertungen<br>auf Google</span></div></div>
+</div>
+<div class="marq"><div class="track" id="revs"></div></div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0;margin:0;counter-reset:s}
+.steps li{list-style:none;position:relative;padding:22px 20px 22px 70px;background:#fff;border:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:36px;height:36px;background:var(--bl);color:#fff;font:700 19px/36px "Zilla Slab",serif;text-align:center}
+.steps p{color:var(--soft);margin:4px 0 0}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:700;cursor:pointer;font-size:18px}
+.faq details p{color:var(--soft);margin:8px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 48px;margin-top:56px}
+@media(max-width:800px){.steps,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap">
+  <div class="kick">Ablauf</div><h2 style="margin-bottom:24px">So läuft es ab</h2>
+  <ol class="steps">
+    <li><h3>Anruf oder E-Mail</h3><p>Sie schildern uns Ihr Anliegen. Wir melden uns schnellstmöglich zurück.</p></li>
+    <li><h3>Kostenlose Beratung</h3><p>Wir sehen uns das Dach an und erstellen ein faires Angebot.</p></li>
+    <li><h3>Ausführung</h3><p>Durch Meister, Gesellen und den eigenen Gerüstbau, alles aus einer Hand.</p></li>
+  </ol>
+  <div class="two faq"><h2>Häufige Fragen</h2><div id="faq"></div></div>
+</div></section>
+
+<style>
+.contact{background:var(--bl2);color:#fff}
+.contact .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 56px}
+.contact p,.contact dd{color:#cbd8e2}
+.contact dl{margin:20px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
+.contact dt{font-weight:700}.contact dd{margin:0}
+.contact a{color:#fff}
+form{display:grid;gap:12px;background:#fff;color:var(--ink);padding:24px}
+.prog{height:6px;background:#eee;overflow:hidden}.prog i{display:block;height:100%;width:25%;background:var(--red);transition:width .3s}
+.stepno{margin:0;font-size:14px;color:var(--soft)}
+fieldset{border:0;padding:0;margin:0;display:none;gap:12px}fieldset.on{display:grid}
+legend{font:700 23px "Zilla Slab",serif;margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tiles button{font:700 15px "Nunito Sans",sans-serif;text-align:left;padding:14px;border:1.5px solid #d6dbe0;background:#fff;color:var(--ink);cursor:pointer;min-height:48px}
+.tiles button[aria-pressed=true]{border-color:var(--red);background:#fdeced}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.back{background:#eee;color:var(--ink)}
+form label{display:grid;gap:4px;font-size:14px;font-weight:700}
+input{font:16px "Nunito Sans",sans-serif;padding:10px 12px;border:1px solid #ccc;border-radius:3px;width:100%}
+#sent{grid-column:1/-1;margin:0;font-weight:700;color:var(--red)}
+footer{background:var(--red);color:#fff;font-size:14px;padding:18px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:800px){.contact .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.tiles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="kontakt"><div class="wrap cols">
+  <div>
+    <div class="kick" style="color:#ffb3b6">Kontakt</div>
+    <h2>Schildern Sie uns Ihr Anliegen</h2>
+    <p style="margin-top:14px">Rufen Sie an oder schreiben Sie uns. Wir vereinbaren einen Termin für eine kostenlose Beratung.</p>
+    <dl>
+      <dt>Telefon/Fax</dt><dd><a href="tel:+493520171398">035201 71398</a></dd>
+      <dt>Mobil</dt><dd><a href="tel:+491715131115">0171 5131115</a></dd>
+      <dt>E-Mail</dt><dd>porstendorfer@t-online.de</dd>
+      <dt>Adresse</dt><dd>Lessingstraße 31, 01465 Dresden-Langebrück</dd>
+      <dt>Inhaber</dt><dd>Dachdeckermeister Thomas Porstendorfer</dd>
+    </dl>
+  </div>
+  <form id="form" novalidate>
+    <div class="prog"><i id="bar"></i></div>
+    <p class="stepno" id="stepno">Schritt 1 von 4</p>
+    <fieldset class="st on" data-s="1"><legend>Was steht an?</legend><div class="tiles">
+      <button type="button">Dach neu decken</button><button type="button">Reparatur</button><button type="button">Denkmalschutz</button><button type="button">Dachfenster</button><button type="button">Klempnerarbeiten</button><button type="button">Dämmung</button></div></fieldset>
+    <fieldset class="st" data-s="2"><legend>Um welches Gebäude geht es?</legend><div class="tiles">
+      <button type="button">Einfamilienhaus</button><button type="button">Villa oder Altbau</button><button type="button">Garage, Carport, Schuppen</button><button type="button">Gewerbe, Kirche, öffentlich</button></div>
+      <label>Ungefähre Dachfläche<input id="f-qm" inputmode="numeric" placeholder="z. B. 120 m²"></label></fieldset>
+    <fieldset class="st" data-s="3"><legend>Wo und wann?</legend>
+      <label>Postleitzahl oder Ort<input id="f-ort" placeholder="z. B. 01465 Langebrück"></label>
+      <div class="tiles"><button type="button">So schnell wie möglich</button><button type="button">In 1 bis 3 Monaten</button><button type="button">Später, nur Angebot</button></div></fieldset>
+    <fieldset class="st" data-s="4"><legend>Wie erreichen wir Sie?</legend>
+      <label>Name<input id="f-name" autocomplete="name"></label>
+      <label>Telefon<input id="f-tel" type="tel" autocomplete="tel"></label>
+      <label>E-Mail<input id="f-mail" type="email" autocomplete="email"></label>
+      <label>Foto vom Dach (optional)<input id="f-foto" type="file" accept="image/*"></label></fieldset>
+    <div class="nav"><button type="button" class="btn back" id="back" hidden>Zurück</button><button type="button" class="btn red" id="fwd">Weiter</button></div>
+    <p id="sent" hidden>Demo-Entwurf: In dieser Vorschau wird keine Anfrage verschickt. In der fertigen Website landet sie direkt bei Ihnen im Postfach.</p>
+  </form>
+</div></section>
+<footer><div class="wrap"><span>© Dachdeckermeister Thomas Porstendorfer · Lessingstraße 31 · 01465 Dresden-Langebrück</span><span>Impressum · Datenschutz</span><span>Demo-Entwurf von Klass &amp; Fischer</span></div></footer>
+</main>
+<aside class="float" id="float" aria-label="Hinweis"><button type="button" id="fx" aria-label="Schließen">×</button><div class="fhd"><img src="../assets/img/soeren-portrait.webp" alt=""><span><b>Sören Fischer</b><small>Klass &amp; Fischer</small></span></div><p>Hallo Herr Porstendorfer, ich habe Ihnen ein Angebot und einen kurzen Sichtbarkeits-Check vorbereitet: Bei Google tauchen Sie für „Dachdecker Dresden“ nicht in den Top 50 auf, ChatGPT, Perplexity und Claude empfehlen Sie noch nicht.</p><a href="check/">Check und Angebot ansehen →</a></aside>
+
+<script>
+{
+const S='https://www.porstendorfer-online.de/';
+const P=n=>S+'/cms/temp/pics/'+n+'.jpg';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('logo').src=S+'pic/logo.png';
+document.getElementById('hero').style.backgroundImage=`url("${P('start_5_3264x2448_1441783298')}")`;
+document.getElementById('spire').src=P('start_4_1024x1819_1362418006');
+
+const svc=[
+ ['Dächer in Ziegel','Biberschwanzdeckungen mit Kehlen, auch denkmalgeschützt, wie hier im Villengebiet in Langebrück.','referenzengruppen_1_350x263_1362412754'],
+ ['Naturschiefer','Aufgelegte Ortgänge geben dem Dach eine klare Kontur, wie beim Eigenheim in Dresden-Weixdorf.','referenzengruppen_7_350x197_1363957329'],
+ ['Klempnerarbeiten','Dachrinnen, Zinkabdeckungen und Metallverwahrungen aller Art.','referenzengruppen_25_350x263_1437294556'],
+ ['Reparatur ohne Gerüst','Dachreparaturservice mit Leiter, Seil und Haken, Dachinspektion und Rinnenreinigung.','referenzengruppen_13_350x263_1492667947'],
+ ['Gründächer','Das langlebige Ökodach schützt die Dachdichtung und kühlt den Raum darunter.','referenzengruppen_10_350x263_1362410421'],
+ ['Dachfenster','Velux und Roto: Maßrenovierungsfenster, an einem Tag eingebaut, ohne Dreck.','referenzengruppen_15_350x263_1362418497']];
+document.getElementById('svc').innerHTML=svc.map(([t,d,im])=>`<article><img loading="lazy" src="${P(im)}" alt="${esc(t)}"><div><h3>${t}</h3><p>${d}</p></div></article>`).join('');
+
+const gal=[['referenzengruppen_3_350x200_1469714103','Kirche zu Langebrück','t'],['referenzengruppen_5_350x197_1362412863','Denkmalgeschützte Biberschwanzdeckung, Langebrück','w'],['referenzengruppen_6_350x319_1469714029','Ochsenauge, Gartenstadt Hellerau',''],['referenzengruppen_20_350x245_1469714227','Schieferwand, Dresden-Hellerau',''],['referenzengruppen_26_350x263_1469714464','Weixdorfer Kirchturm, Höhenarbeiten mit Kran','t'],['referenzengruppen_12_350x197_1362410800','Energetische Sanierung eines DDR-Eigenheims','w'],['referenzengruppen_14_350x200_1469714398','Dachschmuck',''],['referenzengruppen_18_350x241_1469714297','Backhaus, Lehrlingsprojekt Kleinwachau','']];
+document.getElementById('gal').innerHTML=gal.map(([n,c,k])=>`<figure class="${k}"><img loading="lazy" src="${P(n)}" alt="${esc(c)}"><figcaption>${esc(c)}</figcaption></figure>`).join('');
+
+const revs=[
+ ['Silke Rydl','vor 5 Tagen','Top-Arbeit, freundlich und absolut zuverlässig! Die Thomas Porstendorfer Dachdeckerei hat bei mir die Dachfenster getauscht und ich bin rundum zufrieden. Schon die Beratung vorab war sehr kompetent und das Preis-Leistungs-Verhältnis absolut fair. (…) Klare Weiterempfehlung!'],
+ ['Heike Rambow','vor 3 Monaten','Zuverlässig, Absprachen klappen sehr gut, sehr gute Arbeit, können wir nur weiterempfehlen.'],
+ ['Harald Graf','vor einem Jahr','Wir sind schon seit vielen Jahren mit den Leistungen der Dachdeckerfirma Thomas Porstendorfer sehr zufrieden. Die Arbeiten wurden stets kompetent durchgeführt. Besonders hervorzuheben ist die fachliche Beratung und die zeitnahe Ausführung.'],
+ ['Thomas Berthold','vor einem Jahr','Ich bin seit über 20 Jahren Kunde von Dachdeckermeister Thomas Porstendorfer und sehr zufrieden (…) Für diese beispielgebenden Leistungen Dank und Anerkennung an ihn und seine Mitarbeiter!'],
+ ['Frauke T.','vor einem Jahr','Großen Dank an diesen Dachdecker-Handwerksmeisterbetrieb, deren Chef sich zeitnah meldet, bei der Planung kreativ mitdenkt, dann auch pünktlich die Termine für Besprechungen und Ausführung einhält und sehr gute und professionelle Arbeit mit seinen Mitarbeitern ausführt.'],
+ ['MedPlus Medizintechnik GmbH','vor 5 Jahren','Wir möchten die Gelegenheit nutzen, um Danke zu sagen. Über viele Jahre sehr gute Beratung, faire Preise, absolut professionell, zuverlässig und wirklich schnell. So geht Handwerk!']];
+const cols=['#1d4f73','#e30613','#153a55','#7a8c99'];
+const card=([n,w,t],i)=>`<article class="rv"><div class="who"><span class="av" style="background:${cols[i%4]}">${esc(n[0])}</span><span><b>${esc(n)}</b><small>${w} · Google</small></span></div><div class="st" aria-label="5 von 5 Sternen">★★★★★</div><p>${esc(t)}</p></article>`;
+const once=revs.map(card).join('');
+document.getElementById('revs').innerHTML=once+once.replace(/<article class="rv"/g,'<article class="rv" aria-hidden="true"');
+
+const faq=[
+ ['Brauche ich für eine Reparatur ein Gerüst?','Nicht immer. Viele Reparaturen erledigen wir gerüstlos mit Leiter, Seil und Haken. Wenn ein Gerüst nötig ist, kommt es aus unserem eigenen Gerüstbau.'],
+ ['Arbeiten Sie an denkmalgeschützten Dächern?','Ja. Denkmalschutzgerechte Arbeiten gehören zu unseren Leistungen, von der Biberschwanzdeckung bis zum Kirchturm, etwa der Kirche zu Langebrück.'],
+ ['Wie läuft ein Dachfenstertausch ab?','Wir tauschen alte Fenster gegen nach Maß gefertigte Renovierungsfenster von Velux und Roto, an einem Tag und ohne Schmutz und Malerarbeiten.'],
+ ['Kostet die Beratung etwas?','Nein. Vereinbaren Sie einen Termin für eine kostenlose Beratung und die Erstellung eines fairen Angebots.']];
+document.getElementById('faq').innerHTML=faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+let step=1;const N=4;
+const upd=()=>{document.querySelectorAll('fieldset.st').forEach(f=>f.classList.toggle('on',+f.dataset.s===step));document.getElementById('bar').style.width=(step/N*100)+'%';document.getElementById('stepno').textContent='Schritt '+step+' von '+N;document.getElementById('back').hidden=step===1;document.getElementById('fwd').textContent=step===N?'Anfrage senden':'Weiter'};
+document.querySelectorAll('.tiles').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(step<3&&t.closest('fieldset').dataset.s<3)setTimeout(()=>{step++;upd()},250)}));
+document.getElementById('fwd').addEventListener('click',()=>{if(step<N){step++;upd()}else{document.getElementById('sent').hidden=false;document.getElementById('fwd').disabled=true}});
+document.getElementById('back').addEventListener('click',()=>{if(step>1){step--;upd()}});
+upd();
+const fl=document.getElementById('float');let flOk=false,inKontakt=false;const flSet=()=>fl.classList.toggle('show',flOk&&!inKontakt);setTimeout(()=>{flOk=true;flSet()},4000);
+new IntersectionObserver(es=>{inKontakt=es[0].isIntersecting;flSet()},{threshold:.15}).observe(document.getElementById('kontakt'));
+document.getElementById('fx').addEventListener('click',()=>fl.remove());
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.go)?.scrollIntoView({behavior:'smooth'})));
+document.getElementById('form').addEventListener('submit',e=>e.preventDefault());
+}
+</script>
+</body>
+</html>

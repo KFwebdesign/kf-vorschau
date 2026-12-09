@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dachdeckermeister Jan Lindemann · Entwurf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE a solid Dresden master roofer since 2002, proud of a long reference list
+   IDEA their own look: signal red on black slate; the reference list is the hero
+   PICTURE their real reference photos from Pirna to Frankreich
+   COLOUR signal red #cc0000, slate black #16181a, warm grey #f3f2f0
+   TYPE Exo 2 (as on their site) + Source Sans 3
+   LAYOUT red header, slate hero with photo mosaic, project index; stacks on phone */
+:root{--red:#cc0000;--red2:#a30000;--sl:#16181a;--sl2:#24272a;--ink:#1c1d1f;--soft:#5e6266;--line:#e3e1dd;--pa:#f3f2f0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Exo 2",system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance;hyphens:auto;overflow-wrap:break-word}
+h2{font-size:clamp(30px,3.8vw,44px)}h3{font-size:21px;font-weight:700}
+p{margin:0 0 12px}
+img{max-width:100%;display:block}
+.band{padding:clamp(40px,5.5vw,88px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{font:700 16px "Exo 2",sans-serif;border:0;border-radius:4px;padding:12px 22px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.red{background:var(--red);color:#fff}
+.out{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.agency{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;font-size:14px}
+.agency p{margin:0;color:var(--soft)}.agency b{color:var(--ink)}
+.kfcta{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;background:#80d0f3;color:#082b41;text-decoration:none;border-radius:10px;padding:8px 16px;font:700 15px "Source Sans 3",sans-serif}
+.kfcta b{font-weight:400;font-size:14px}
+.float{position:fixed;right:18px;bottom:18px;z-index:40;width:min(340px,calc(100vw - 36px));background:#17232d;color:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .5s ease}
+.float.show{transform:none}
+.float p{margin:10px 0 12px;color:#cfd3d8;font-size:15px}
+.fhd{display:flex;align-items:center;gap:12px}
+.fhd img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid #80d0f3}
+.fhd b{display:block;font-size:16px}.fhd small{color:#9fb3c2}
+.float a{display:inline-flex;background:#80d0f3;color:#082b41;font-weight:700;border-radius:10px;padding:10px 16px;text-decoration:none}
+.float button{position:absolute;top:6px;right:8px;background:none;border:0;color:#999;font-size:22px;cursor:pointer;min-height:36px;min-width:36px}
+
+.hdr{background:var(--red);color:#fff;padding:12px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between}
+.wm{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.wm i{display:block;width:46px;height:30px;background:#fff;clip-path:polygon(18% 0,82% 0,100% 100%,0 100%)}
+.wm b{display:block;font:800 22px/1 "Exo 2",sans-serif;letter-spacing:.06em}.wm small{font-size:13px;opacity:.85;letter-spacing:.04em}
+.hdr nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.hdr nav button{background:none;border:0;color:#fff;font:700 16px "Exo 2",sans-serif;padding:6px 0;cursor:pointer;min-height:36px;opacity:.9}
+.hdr nav button:hover{opacity:1;text-decoration:underline}
+.hdr .tel{color:#fff;font:800 19px "Exo 2",sans-serif;text-decoration:none;background:var(--sl);padding:10px 16px;border-radius:4px}
+.hero{background:var(--sl);color:#fff}
+.hero .in{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px 48px;align-items:center;padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.hero .k{font:700 14px "Exo 2",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ff6b6b}
+.hero h1{font-size:clamp(36px,5vw,62px);margin-top:12px}
+.hero h1 span{color:var(--red)}
+.hero p{font-size:19px;max-width:46ch;margin:16px 0 24px;color:#cfd2d5}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.mos{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:200px 200px;gap:8px}
+.mos figure{margin:0;position:relative;overflow:hidden;background:#2b2e31}
+.mos figure:first-child{grid-row:span 2}
+.mos img{width:100%;height:100%;object-fit:cover}
+.mos figcaption{position:absolute;left:0;bottom:0;background:rgba(0,0,0,.6);color:#fff;font-size:13px;padding:4px 10px}
+.facts{background:var(--sl2);color:#fff;border-top:4px solid var(--red)}
+.facts ul{max-width:1180px;margin:0 auto;padding:22px max(5vw,16px);list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px 28px}
+.facts b{display:block;font:800 26px/1.15 "Exo 2",sans-serif}
+.facts b i{font-style:normal;color:#ff6b6b}
+.facts span{color:#b4b8bc;font-size:15px}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.mos{grid-template-rows:150px 150px}}
+@media(max-width:700px){.hdr nav{display:none}}
+</style>
+</head>
+<body>
+
+<div class="agency">
+  <p><b>Entwurf für Dachdeckermeister Jan Lindemann</b> · von Klass &amp; Fischer · nicht öffentlich</p>
+  <a class="kfcta" href="check/"><span>Ihr Sichtbarkeits-Check &amp; Angebot</span> <b>Platz 15 bei Google · 0 von 3 KI-Empfehlungen</b> →</a>
+</div>
+
+<main>
+<header class="hdr">
+  <a class="wm" href="#"><i aria-hidden="true"></i><span><b>LINDEMANN</b><small>Dachdeckermeister · Dresden</small></span></a>
+  <nav><button data-go="leistungen">Leistungen</button><button data-go="referenzen">Referenzen</button><button data-go="partner">Über uns</button><button data-go="kontakt">Kontakt</button></nav>
+  <a class="tel" href="tel:+493514179295">0351 417 92 95</a>
+</header>
+<section class="hero"><div class="in">
+  <div>
+    <div class="k">Meisterbetrieb seit 2002</div>
+    <h1>Dächer aller Art. <span>Termin- und fachgerecht.</span></h1>
+    <p>Schiefer, Biberschwanz, Abdichtung und Dachklempnerei in Titanzink: Dachdeckermeister Jan Lindemann deckt und saniert in Dresden und Umgebung, mit gründlicher Beratung und Planung vorab.</p>
+    <div class="ctas"><button class="btn red" data-go="kontakt">Beratung anfragen</button><button class="btn out" data-go="referenzen">Referenzen ansehen</button></div>
+  </div>
+  <div class="mos" id="mos"></div>
+</div></section>
+<div class="facts"><ul>
+  <li><b>seit <i>2002</i></b><span>Meisterbetrieb in Dresden</span></li>
+  <li><b><i>30+</i> Referenzen</b><span>von Pirna bis Leipzig, sogar in Frankreich</span></li>
+  <li><b>Titanzink</b><span>Dachklempnerei, Fensterbänke, Simsabdeckungen</span></li>
+  <li><b>5,0 <i>★</i> Google</b><span>1 Bewertung auf Google</span></li>
+</ul></div>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 48px;align-items:end;margin-bottom:28px}
+.head p{color:var(--soft);margin:0}
+.kick{font:700 13px "Exo 2",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.svc article{background:var(--pa);display:flex;flex-direction:column;border-radius:4px;overflow:hidden}
+.svc img{aspect-ratio:4/3;object-fit:cover;width:100%;background:#ddd}
+.svc div{padding:16px 18px 20px}
+.svc ul{margin:8px 0 0;padding-left:18px;color:var(--soft);font-size:16px}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="leistungen"><div class="wrap">
+  <div class="head"><div><div class="kick">Leistungen</div><h2>Rund ums Dach, aus Meisterhand</h2></div><p>Hohe Qualität bei vernünftigen Preisen. Bei jedem Auftrag steht eine gründliche Beratung und Planung an erster Stelle.</p></div>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+.refs{background:var(--sl);color:#fff}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:210px;grid-auto-flow:dense;gap:10px}
+.gal figure{margin:0;position:relative;overflow:hidden;background:#2b2e31}
+.gal figure.w{grid-column:span 2}.gal figure.t{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 9px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-size:14px;line-height:1.35}
+.gal figcaption b{display:block;font:700 15px "Exo 2",sans-serif}
+.gal figcaption span{color:#d0d3d6;font-size:13px}
+.idx{columns:3 220px;column-gap:28px;margin:34px 0 0;padding:0;list-style:none;color:#c9ccd0;font-size:15px}
+.idx li{break-inside:avoid;padding:4px 0;border-bottom:1px solid #2f3337}
+.idx li::before{content:"";display:inline-block;width:8px;height:8px;background:var(--red);margin-right:10px}
+@media(max-width:800px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}}
+</style>
+<section class="band refs" id="referenzen"><div class="wrap">
+  <div class="head"><div><div class="kick" style="color:#ff6b6b">Referenzen</div><h2>Eine kleine Auswahl unserer Arbeit</h2></div><p style="color:#b4b8bc">Vom Altstadthaus über den Gasthof bis zum Pavillon. Jedes Projekt mit dem, was wir dort gemacht haben.</p></div>
+  <div class="gal" id="gal"></div>
+  <ul class="idx" id="idx"></ul>
+</div></section>
+
+<style>
+.part{background:var(--pa)}
+.part .cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 56px;align-items:center}
+.part p{color:var(--soft)}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.brands span{background:#fff;border:1px solid var(--line);border-radius:4px;padding:8px 14px;font:700 15px "Exo 2",sans-serif}
+.gbox{background:#fff;border:1px solid var(--line);border-radius:8px;padding:clamp(18px,4vw,28px);display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.gbox b{font:800 56px/1 "Exo 2",sans-serif}
+.gbox .st{color:#f5b301;letter-spacing:2px;font-size:18px}
+.gbox p{margin:4px 0 0}
+</style>
+<section class="band part" id="partner"><div class="wrap cols">
+  <div>
+    <div class="kick">Über uns</div>
+    <h2>Kundennähe und Flexibilität seit über 20 Jahren</h2>
+    <p style="margin-top:14px">Seit der Gründung im Jahr 2002 haben wir uns durch Kundennähe und Flexibilität unseren Platz im regionalen Handwerk erarbeitet. Mit meisterlichen Kenntnissen und Fertigkeiten setzen wir Ihre individuellen Bauvorhaben termin- und fachgerecht um.</p>
+    <div class="brands" aria-label="Marken, mit denen wir arbeiten"><span>VELUX</span><span>CREATON</span><span>Rathscheck Schiefer</span><span>Solatube</span></div>
+  </div>
+  <div class="gbox" id="stimmen"><b>5,0</b><div><span class="st" aria-label="5 von 5 Sternen">★★★★★</span><p>1 Bewertung auf Google</p></div></div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0;margin:0;counter-reset:s}
+.steps li{list-style:none;position:relative;padding:22px 20px 22px 70px;background:#fff;border:1px solid var(--line);border-radius:4px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:36px;height:36px;background:var(--red);color:#fff;font:800 19px/36px "Exo 2",sans-serif;text-align:center;border-radius:4px}
+.steps p{color:var(--soft);margin:4px 0 0}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:600;cursor:pointer;font-size:18px}
+.faq details p{color:var(--soft);margin:8px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 48px;margin-top:56px}
+@media(max-width:800px){.steps,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="wrap">
+  <div class="kick">Ablauf</div><h2 style="margin-bottom:24px">So läuft es ab</h2>
+  <ol class="steps">
+    <li><h3>Anfrage</h3><p>Sie rufen an oder schreiben uns, worum es geht. Gern mit Fotos vom Dach.</p></li>
+    <li><h3>Beratung und Planung</h3><p>Gründliche Beratung vor Ort, danach ein klares Angebot.</p></li>
+    <li><h3>Ausführung</h3><p>Termin- und fachgerecht, vom Meisterbetrieb selbst.</p></li>
+  </ol>
+  <div class="two faq"><h2>Häufige Fragen</h2><div id="faq"></div></div>
+</div></section>
+
+<style>
+.contact{background:var(--red);color:#fff}
+.contact .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 56px}
+.contact p,.contact dd{color:#ffe1e1}
+.contact dl{margin:20px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
+.contact dt{font-weight:600}.contact dd{margin:0}
+.contact a{color:#fff}
+form{display:grid;gap:12px;background:#fff;color:var(--ink);padding:24px;border-radius:4px}
+.prog{height:6px;background:#eee;overflow:hidden}.prog i{display:block;height:100%;width:25%;background:var(--red);transition:width .3s}
+.stepno{margin:0;font-size:14px;color:var(--soft)}
+fieldset{border:0;padding:0;margin:0;display:none;gap:12px}fieldset.on{display:grid}
+legend{font:800 23px "Exo 2",sans-serif;margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tiles button{font:600 15px "Source Sans 3",sans-serif;text-align:left;padding:14px;border:1.5px solid #ddd;border-radius:4px;background:#fff;color:var(--ink);cursor:pointer;min-height:48px}
+.tiles button[aria-pressed=true]{border-color:var(--red);background:#fdecec}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.back{background:#eee;color:var(--ink)}
+form label{display:grid;gap:4px;font-size:14px;font-weight:600}
+input{font:16px "Source Sans 3",sans-serif;padding:10px 12px;border:1px solid #ccc;border-radius:4px;width:100%}
+#sent{grid-column:1/-1;margin:0;font-weight:600;color:var(--red2)}
+footer{background:var(--sl);color:#9a9ea2;font-size:14px;padding:18px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:800px){.contact .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.tiles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="kontakt"><div class="wrap cols">
+  <div>
+    <div class="kick" style="color:#fff">Kontakt</div>
+    <h2>Lassen Sie uns über Ihr Dach sprechen</h2>
+    <p style="margin-top:14px">Rufen Sie an oder schreiben Sie uns. Wir melden uns zeitnah und vereinbaren einen Termin.</p>
+    <dl>
+      <dt>Telefon</dt><dd><a href="tel:+493514179295">0351 417 92 95</a></dd>
+      <dt>Mobil</dt><dd><a href="tel:+491772806877">0177 280 68 77</a></dd>
+      <dt>E-Mail</dt><dd>info@dach-lindemann.de</dd>
+      <dt>Adresse</dt><dd>Wilhelm-Weitling-Str. 43, 01259 Dresden</dd>
+      <dt>Inhaber</dt><dd>Dachdeckermeister Jan Lindemann</dd>
+    </dl>
+  </div>
+  <form id="form" novalidate>
+    <div class="prog"><i id="bar"></i></div>
+    <p class="stepno" id="stepno">Schritt 1 von 4</p>
+    <fieldset class="st on" data-s="1"><legend>Was steht an?</legend><div class="tiles">
+      <button type="button">Dach neu decken</button><button type="button">Abdichtung</button><button type="button">Dachklempnerei</button><button type="button">Reparatur</button><button type="button">Dachfenster</button><button type="button">Fassade</button></div></fieldset>
+    <fieldset class="st" data-s="2"><legend>Um welches Gebäude geht es?</legend><div class="tiles">
+      <button type="button">Einfamilienhaus</button><button type="button">Mehrfamilienhaus</button><button type="button">Altbau oder Denkmal</button><button type="button">Carport, Pavillon, Gartenhaus</button></div>
+      <label>Ungefähre Dachfläche<input id="f-qm" inputmode="numeric" placeholder="z. B. 120 m²"></label></fieldset>
+    <fieldset class="st" data-s="3"><legend>Wo und wann?</legend>
+      <label>Postleitzahl oder Ort<input id="f-ort" placeholder="z. B. 01259 Dresden"></label>
+      <div class="tiles"><button type="button">So schnell wie möglich</button><button type="button">In 1 bis 3 Monaten</button><button type="button">Später, nur Angebot</button></div></fieldset>
+    <fieldset class="st" data-s="4"><legend>Wie erreichen wir Sie?</legend>
+      <label>Name<input id="f-name" autocomplete="name"></label>
+      <label>Telefon<input id="f-tel" type="tel" autocomplete="tel"></label>
+      <label>E-Mail<input id="f-mail" type="email" autocomplete="email"></label>
+      <label>Foto vom Dach (optional)<input id="f-foto" type="file" accept="image/*"></label></fieldset>
+    <div class="nav"><button type="button" class="btn back" id="back" hidden>Zurück</button><button type="button" class="btn red" id="fwd" style="background:var(--sl)">Weiter</button></div>
+    <p id="sent" hidden>Demo-Entwurf: In dieser Vorschau wird keine Anfrage verschickt. In der fertigen Website landet sie direkt bei Ihnen im Postfach.</p>
+  </form>
+</div></section>
+<footer><div class="wrap"><span>© Dachdeckermeister Jan Lindemann · Wilhelm-Weitling-Str. 43 · 01259 Dresden</span><span>Impressum · Datenschutz</span><span>Demo-Entwurf von Klass &amp; Fischer</span></div></footer>
+</main>
+<aside class="float" id="float" aria-label="Hinweis"><button type="button" id="fx" aria-label="Schließen">×</button><div class="fhd"><img src="../assets/img/soeren-portrait.webp" alt=""><span><b>Sören Fischer</b><small>Klass &amp; Fischer</small></span></div><p>Hallo Herr Lindemann, ich habe Ihnen ein Angebot und einen kurzen Sichtbarkeits-Check vorbereitet: Bei Google stehen Sie auf Platz 15, ChatGPT, Perplexity und Claude empfehlen Sie noch nicht.</p><a href="check/">Check und Angebot ansehen →</a></aside>
+
+<script>
+{
+const C='https://cdn.website-editor.net/915239a63bb64514a233c9c0d5cbde6c/dms3rep/multi/';
+const I=n=>C+n+'.jpg';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('mos').innerHTML=[['01-08f12f54','Altstadthaus in Pirna'],['10','Bauernhaus in Falkenhain'],['40-22b30439','Hommels Gasthaus']].map(([n,c])=>`<figure><img src="${I(n)}" alt="${esc(c)}"><figcaption>${esc(c)}</figcaption></figure>`).join('');
+
+const svc=[
+ ['Dacheindeckungen aller Art','08-48fb2435',['Schiefer und Faserzement','Biberschwanz, Tonpfanne, Betondachstein','Bitumenschindeln']],
+ ['Abdichtungen','48-1f71954f',['Bitumen- und Kunststoffbahnen','Bauwerks- und Terrassenabdichtung','Gründächer']],
+ ['Dachklempnerarbeiten','74-95c41f06',['Dachentwässerung','Anschlüsse, Abdeckungen, Verwahrungen','Falzdeckungen']],
+ ['Wandbekleidungen','32-8b191cbc',['Holzfassaden','Schieferbekleidung','Blecheindeckung']],
+ ['Holzbau','20-0cde62a4',['Carports und Dachgauben','Terrassenüberdachungen','Plattenbeläge auf Terrassen und Balkonen']],
+ ['Reparatur und Service','14-ba21f420',['Dachreparaturen und Rinnenreinigung','Einbau von Dachwohnfenstern','Schornsteinbau, Wärmeschutz, Solaranlagen']]];
+document.getElementById('svc').innerHTML=svc.map(([t,im,l])=>`<article><img loading="lazy" src="${I(im)}" alt="${esc(t)}"><div><h3>${t}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></article>`).join('');
+
+const gal=[['39-ff73953f','Gutshofgebäude in Pratzschwitz','Biberschwanz, Titanzink','t'],['58-879c532f','Mehrfamilienhaus Weißer Hirsch','Kunststoffbahn, Titanzink, Terrasse','w'],['46-c8871733','Mehrfamilienhaus in Heidenau','Biberschwanz, Titanzink',''],['17-d84ad727','Bürohaus Fröbelstraße','Biberschwanz, Titanzink',''],['11-61dd4c6e','Bauernhof in Weitzschen','Biberschwanz, Titanzink','t'],['27-7d2046a7','Einfamilienhaus Elbhangblick','Glattziegel, Carport mit Gründach','w'],['05-aab72456','Backofenüberdachung','Holzschindeln',''],['22-2f712d05','Einfamilienhaus in Frankreich','Tonpfanne, Titanzink','']];
+document.getElementById('gal').innerHTML=gal.map(([n,c,d,k])=>`<figure class="${k}"><img loading="lazy" src="${I(n)}" alt="${esc(c)}"><figcaption><b>${esc(c)}</b><span>${esc(d)}</span></figcaption></figure>`).join('');
+const idx=['Altstadthaus in Pirna','Bauernhaus in Falkenhain','Einfamilienhaus Lotzestraße','Hommels Gasthaus','Mehrfamilienhaus Karlsruher Straße','Zeitenströmung, Königsbrücker Straße','Carport in Coschütz','Einfamilienhaus Birkigter Hang','Blechabdeckung Rehefelder Straße','Paraboliddach, BIP Kreativschule Leipzig','Mehrfamilienhaus Pirnaer Landstraße','Pavillon Coschütz','Pavillon Dornblüthstraße','Terrasse an der Elbe','Weinberghäuschen, Veilchenweg','Kapelle in Radeburg','Fassadenklempnerei, Glashütter Straße','Gompitzer Spatzennest','Biberschwanzkehle, An der Prießnitz','Einfamilienhaus Am Galgenberg'];
+document.getElementById('idx').innerHTML=idx.map(x=>`<li>${esc(x)}</li>`).join('');
+
+const faq=[
+ ['Welche Dachdeckungen bieten Sie an?','Schiefer, Faserzementplatten, Biberschwanzziegel, Betondachsteine, Tonpfannen und Bitumenschindeln.'],
+ ['Machen Sie auch Klempnerarbeiten?','Ja. Dachentwässerung, Anschlüsse und Abdeckungen, Verwahrungen und Falzdeckungen, bei vielen Projekten in Titanzink.'],
+ ['Übernehmen Sie auch kleinere Arbeiten?','Ja. Rinnenreinigung, Dachreparaturen, Dachwohnfenster, aber auch Carports, Dachgauben und Terrassenüberdachungen.'],
+ ['Wo sind Sie im Einsatz?','In Dresden und Umgebung. In unseren Referenzen finden Sie Projekte von Pirna und Heidenau bis Radeburg und Leipzig.']];
+document.getElementById('faq').innerHTML=faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+let step=1;const N=4;
+const upd=()=>{document.querySelectorAll('fieldset.st').forEach(f=>f.classList.toggle('on',+f.dataset.s===step));document.getElementById('bar').style.width=(step/N*100)+'%';document.getElementById('stepno').textContent='Schritt '+step+' von '+N;document.getElementById('back').hidden=step===1;document.getElementById('fwd').textContent=step===N?'Anfrage senden':'Weiter'};
+document.querySelectorAll('.tiles').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(step<3&&t.closest('fieldset').dataset.s<3)setTimeout(()=>{step++;upd()},250)}));
+document.getElementById('fwd').addEventListener('click',()=>{if(step<N){step++;upd()}else{document.getElementById('sent').hidden=false;document.getElementById('fwd').disabled=true}});
+document.getElementById('back').addEventListener('click',()=>{if(step>1){step--;upd()}});
+upd();
+const fl=document.getElementById('float');let flOk=false,inKontakt=false;const flSet=()=>fl.classList.toggle('show',flOk&&!inKontakt);setTimeout(()=>{flOk=true;flSet()},4000);
+new IntersectionObserver(es=>{inKontakt=es[0].isIntersecting;flSet()},{threshold:.15}).observe(document.getElementById('kontakt'));
+document.getElementById('fx').addEventListener('click',()=>fl.remove());
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.go)?.scrollIntoView({behavior:'smooth'})));
+document.getElementById('form').addEventListener('submit',e=>e.preventDefault());
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dachdeckermeister Klaus Schäfer · Entwurf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu+Condensed&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE a friendly one-man master roofer in Leubnitz-Neuostra: no job too small
+   IDEA "auch für einen einzigen Dachziegel": a single tile as the emblem
+   PICTURE no stock photos; type, a tile motif and his customer's own words
+   COLOUR his site's green #5f9f3e, tile orange #e2571e, cream #fbf7ef, charcoal #262b27
+   TYPE Ubuntu Condensed (as on his site) + Ubuntu
+   LAYOUT cream hero with big headline and tile, cards, tip column; stacks on phone */
+:root{--g:#5f9f3e;--g2:#3f7426;--o:#e2571e;--cr:#fbf7ef;--ch:#262b27;--ink:#232724;--soft:#5d645e;--line:#e6e0d4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 Ubuntu,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Ubuntu Condensed",Ubuntu,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance;hyphens:auto;overflow-wrap:break-word;text-transform:uppercase;letter-spacing:.01em}
+h2{font-size:clamp(32px,4vw,48px);color:var(--g2)}h3{font-size:25px;color:var(--g2)}
+p{margin:0 0 12px}
+img{max-width:100%;display:block}
+.band{padding:clamp(40px,5.5vw,88px) max(5vw,16px)}
+.wrap{max-width:1140px;margin:0 auto}
+.btn{font:500 16px Ubuntu,sans-serif;border:0;border-radius:6px;padding:12px 22px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.grn{background:var(--g);color:#fff}
+.out{background:transparent;color:var(--g2);border:2px solid var(--g)}
+:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.agency{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;font-size:14px}
+.agency p{margin:0;color:var(--soft)}.agency b{color:var(--ink)}
+.kfcta{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;background:#80d0f3;color:#082b41;text-decoration:none;border-radius:10px;padding:8px 16px;font:700 15px Ubuntu,sans-serif}
+.kfcta b{font-weight:400;font-size:14px}
+.float{position:fixed;right:18px;bottom:18px;z-index:40;width:min(340px,calc(100vw - 36px));background:#17232d;color:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .5s ease}
+.float.show{transform:none}
+.float p{margin:10px 0 12px;color:#cfd3d8;font-size:15px}
+.fhd{display:flex;align-items:center;gap:12px}
+.fhd img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid #80d0f3}
+.fhd b{display:block;font-size:16px}.fhd small{color:#9fb3c2}
+.float a{display:inline-flex;background:#80d0f3;color:#082b41;font-weight:700;border-radius:10px;padding:10px 16px;text-decoration:none}
+.float button{position:absolute;top:6px;right:8px;background:none;border:0;color:#999;font-size:22px;cursor:pointer;min-height:36px;min-width:36px}
+
+.hdr{background:#fff;padding:12px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand i{display:block;width:22px;height:34px;background:var(--o);border-radius:0 0 11px 11px}
+.brand b{display:block;font:400 24px/1 "Ubuntu Condensed",sans-serif;text-transform:uppercase}
+.brand small{color:var(--soft);font-size:13px}
+.hdr nav{display:flex;flex-wrap:wrap;gap:4px 8px}
+.hdr nav button{background:none;border:0;color:var(--g2);font:400 19px "Ubuntu Condensed",sans-serif;text-transform:uppercase;padding:8px 12px;cursor:pointer;border-radius:6px;min-height:40px}
+.hdr nav button:hover{background:var(--g);color:#fff}
+.hdr .tel{font:500 17px Ubuntu,sans-serif;color:#fff;background:var(--o);text-decoration:none;padding:10px 16px;border-radius:6px}
+.hero{background:var(--cr)}
+.hero .in{max-width:1140px;margin:0 auto;padding:clamp(40px,6vw,96px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr);gap:32px 56px;align-items:center}
+.hero .k{font:500 15px Ubuntu,sans-serif;color:var(--o);letter-spacing:.04em}
+.hero h1{font-size:clamp(42px,6.2vw,82px);color:var(--ch);margin-top:10px}
+.hero h1 span{color:var(--g)}
+.hero p{font-size:19px;max-width:50ch;margin:18px 0 26px;color:var(--soft)}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.tile{justify-self:center;display:grid;justify-items:center;gap:14px;text-align:center}
+.tile i{display:block;width:150px;height:230px;background:linear-gradient(160deg,#ef7b44,var(--o) 55%,#b9420f);border-radius:0 0 75px 75px;box-shadow:0 30px 40px -22px rgba(120,40,0,.6);transform:rotate(-6deg)}
+.tile small{color:var(--soft);font-size:14px;max-width:22ch}
+.facts{background:var(--g);color:#fff}
+.facts ul{max-width:1140px;margin:0 auto;padding:22px max(5vw,16px);list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px 28px}
+.facts b{display:block;font:400 30px/1.1 "Ubuntu Condensed",sans-serif;text-transform:uppercase}
+.facts span{color:#e5f1de;font-size:15px}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.tile i{width:110px;height:170px}}
+@media(max-width:760px){.hdr nav{display:none}}
+</style>
+</head>
+<body>
+
+<div class="agency">
+  <p><b>Entwurf für Dachdeckermeister Klaus Schäfer</b> · von Klass &amp; Fischer · nicht öffentlich</p>
+  <a class="kfcta" href="check/"><span>Ihr Sichtbarkeits-Check &amp; Angebot</span> <b>Platz 38 bei Google · 0 von 3 KI-Empfehlungen</b> →</a>
+</div>
+
+<main>
+<header class="hdr">
+  <a class="brand" href="#"><i aria-hidden="true"></i><span><b>Klaus Schäfer</b><small>Dachdeckermeister · Dresden / Leubnitz-Neuostra</small></span></a>
+  <nav><button data-go="leistungen">Leistungen</button><button data-go="rat">Expertenrat</button><button data-go="stimmen">Meinungen</button><button data-go="kontakt">Kontakt</button></nav>
+  <a class="tel" href="tel:+493514764306">0351 476 43 06</a>
+</header>
+<section class="hero"><div class="in">
+  <div>
+    <div class="k">Dachdeckermeister für Dresden, seit 1994</div>
+    <h1>Ob ein Ziegel <span>oder ein ganzes Dach.</span></h1>
+    <p>Wir bieten alles rund ums Dach und kümmern uns auch bei Klein- und Kleinstreparaturen zügig und zuverlässig um die Lösung Ihrer Probleme.</p>
+    <div class="ctas"><button class="btn grn" data-go="kontakt">Termin vereinbaren</button><a class="btn out" href="tel:+491727914229">Mobil: 0172 791 42 29</a></div>
+  </div>
+  <div class="tile" aria-hidden="true"><i></i><small>Auch für den Wechsel eines einzigen Dachziegels</small></div>
+</div></section>
+<div class="facts"><ul>
+  <li><b>Seit 1994</b><span>Dachdeckermeister in Dresden</span></li>
+  <li><b>Über 20 Jahre</b><span>Erfahrung rund ums Dach</span></li>
+  <li><b>Klein &amp; Kleinst</b><span>Reparaturen ohne Mindestgröße</span></li>
+  <li><b>Wartungsvertrag</b><span>regelmäßiger Blick aufs Dach</span></li>
+</ul></div>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 48px;align-items:end;margin-bottom:30px}
+.head p{color:var(--soft);margin:0}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.svc article{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px 22px 26px;border-top:6px solid var(--g)}
+.svc article:nth-child(3n+2){border-top-color:var(--o)}
+.svc p{color:var(--soft);margin:10px 0 0;font-size:16px}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="leistungen"><div class="wrap">
+  <div class="head"><h2>Leistungen</h2><p>Neben Reparaturarbeiten aller Art auch die Neudeckung von Flach- und Steildächern, Dachfenster und Wartung bis zum Wartungsvertrag.</p></div>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+.rat{background:var(--cr)}
+.rat .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:28px 56px;align-items:start}
+.rat article{background:#fff;border-radius:10px;padding:clamp(22px,3vw,36px);border-left:6px solid var(--o)}
+.rat article p{color:var(--ink)}
+.rat .lead{color:var(--soft)}
+@media(max-width:820px){.rat .cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band rat" id="rat"><div class="wrap cols">
+  <div>
+    <h2>Expertenrat</h2>
+    <p class="lead" style="margin-top:14px">Hier beantworten wir Ihre Fragen rund ums Dach und geben Tipps zur Wartung im Frühling, Sommer, Herbst und Winter. Schreiben Sie uns Ihre Frage.</p>
+  </div>
+  <article>
+    <h3>Frühjahrsputz fürs Dach?</h3>
+    <p style="margin-top:12px">Sobald der Frühling da ist, gilt es, das Hausdach von einem Fachmann überprüfen zu lassen, und zwar von innen und von außen. Nur so können undichte und schadhafte Stellen gefunden und Folgeschäden wie Feuchtigkeit und Schimmel vorgebeugt werden.</p>
+    <p>Je regelmäßiger dies geschieht, umso kleiner fallen notwendige Arbeiten aus. Ein schadhafter Dachziegel ist schnell ausgewechselt.</p>
+  </article>
+</div></section>
+
+<style>
+.quote{max-width:900px;margin:0 auto;text-align:center}
+.quote blockquote{margin:22px 0 0;font:400 clamp(22px,2.6vw,30px)/1.4 "Ubuntu Condensed",sans-serif;color:var(--ch)}
+.quote blockquote::before{content:"„";color:var(--o)}
+.quote blockquote::after{content:"“";color:var(--o)}
+.quote cite{display:block;margin-top:16px;font-style:normal;color:var(--soft)}
+</style>
+<section class="band" id="stimmen"><div class="wrap quote">
+  <h2>Meinungen</h2>
+  <blockquote>Eigentlich traut man sich ja kaum, wegen solcher Lapalien bei einem Dackdeckermeister anzurufen, aber Herr Schäfer gab mir gleich das Gefühl, dass auch das eine Aufgabe ist, die er sehr ernst nimmt. (…) Ich bin sehr zufrieden, vielen Dank!</blockquote>
+  <cite>Ernst Müller, nach Reinigung und Reparatur seiner Dachrinne · Kundenstimme von Ihrer Website</cite>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0;margin:0;counter-reset:s}
+.steps li{list-style:none;position:relative;padding:22px 20px 22px 70px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:36px;height:36px;border-radius:50%;background:var(--g);color:#fff;font:400 22px/36px "Ubuntu Condensed",sans-serif;text-align:center}
+.steps p{color:var(--soft);margin:4px 0 0}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:500;cursor:pointer;font-size:18px}
+.faq details p{color:var(--soft);margin:8px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 48px;margin-top:56px}
+@media(max-width:800px){.steps,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--cr)"><div class="wrap">
+  <h2 style="margin-bottom:24px">So läuft es ab</h2>
+  <ol class="steps">
+    <li><h3>Anruf</h3><p>Rufen Sie an, schreiben Sie ein Fax oder eine Nachricht. Auch bei Kleinstanfragen.</p></li>
+    <li><h3>Termin</h3><p>Wir finden schnell einen Termin und sehen uns das Dach an.</p></li>
+    <li><h3>Erledigt</h3><p>Zügig und zuverlässig, vom Dachziegel bis zum ganzen Dach.</p></li>
+  </ol>
+  <div class="two faq"><h2>Fragen</h2><div id="faq"></div></div>
+</div></section>
+
+<style>
+.contact{background:var(--ch);color:#fff}
+.contact h2{color:#fff}
+.contact .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 56px}
+.contact p,.contact dd{color:#cdd3ce}
+.contact dl{margin:20px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
+.contact dt{font-weight:500}.contact dd{margin:0}
+.contact a{color:#fff}
+form{display:grid;gap:12px;background:#fff;color:var(--ink);padding:24px;border-radius:10px}
+.prog{height:6px;background:#eee;border-radius:99px;overflow:hidden}.prog i{display:block;height:100%;width:25%;background:var(--g);transition:width .3s}
+.stepno{margin:0;font-size:14px;color:var(--soft)}
+fieldset{border:0;padding:0;margin:0;display:none;gap:12px}fieldset.on{display:grid}
+legend{font:400 26px "Ubuntu Condensed",sans-serif;text-transform:uppercase;color:var(--g2);margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tiles button{font:500 15px Ubuntu,sans-serif;text-align:left;padding:14px;border:1.5px solid #ddd;border-radius:6px;background:#fff;color:var(--ink);cursor:pointer;min-height:48px}
+.tiles button[aria-pressed=true]{border-color:var(--g);background:#eef6e9}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.back{background:#eee;color:var(--ink)}
+form label{display:grid;gap:4px;font-size:14px;font-weight:500}
+input{font:16px Ubuntu,sans-serif;padding:10px 12px;border:1px solid #ccc;border-radius:6px;width:100%}
+#sent{grid-column:1/-1;margin:0;font-weight:500;color:var(--g2)}
+footer{background:#1a1d1b;color:#9aa19b;font-size:14px;padding:18px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:800px){.contact .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.tiles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="kontakt"><div class="wrap cols">
+  <div>
+    <h2>Kontakt</h2>
+    <p style="margin-top:14px">Zögern Sie auch bei Klein- und Kleinstanfragen nicht, uns zu kontaktieren. Wir melden uns schnellstmöglich bei Ihnen.</p>
+    <dl>
+      <dt>Telefon / Fax</dt><dd><a href="tel:+493514764306">0351 476 43 06</a></dd>
+      <dt>Mobil</dt><dd><a href="tel:+491727914229">0172 791 42 29</a></dd>
+      <dt>E-Mail</dt><dd>dachdeckermeister-schaefer@gmx.de</dd>
+      <dt>Adresse</dt><dd>Neuostra 5, 01219 Dresden</dd>
+      <dt>Inhaber</dt><dd>Dachdeckermeister Klaus Schäfer</dd>
+    </dl>
+  </div>
+  <form id="form" novalidate>
+    <div class="prog"><i id="bar"></i></div>
+    <p class="stepno" id="stepno">Schritt 1 von 4</p>
+    <fieldset class="st on" data-s="1"><legend>Was steht an?</legend><div class="tiles">
+      <button type="button">Dachziegel ersetzen</button><button type="button">Dachrinne reinigen</button><button type="button">Reparatur</button><button type="button">Dachfenster</button><button type="button">Neudeckung</button><button type="button">Wartung</button></div></fieldset>
+    <fieldset class="st" data-s="2"><legend>Um welches Gebäude geht es?</legend><div class="tiles">
+      <button type="button">Einfamilienhaus</button><button type="button">Doppel- oder Reihenhaus</button><button type="button">Mehrfamilienhaus</button><button type="button">Garage oder Anbau</button></div>
+      <label>Was ist passiert? (optional)<input id="f-was" placeholder="z. B. Ziegel nach Sturm verrutscht"></label></fieldset>
+    <fieldset class="st" data-s="3"><legend>Wo und wann?</legend>
+      <label>Postleitzahl oder Ort<input id="f-ort" placeholder="z. B. 01219 Dresden"></label>
+      <div class="tiles"><button type="button">So schnell wie möglich</button><button type="button">In den nächsten Wochen</button><button type="button">Nur Beratung</button></div></fieldset>
+    <fieldset class="st" data-s="4"><legend>Wie erreichen wir Sie?</legend>
+      <label>Name<input id="f-name" autocomplete="name"></label>
+      <label>Telefon<input id="f-tel" type="tel" autocomplete="tel"></label>
+      <label>E-Mail<input id="f-mail" type="email" autocomplete="email"></label>
+      <label>Foto vom Dach (optional)<input id="f-foto" type="file" accept="image/*"></label></fieldset>
+    <div class="nav"><button type="button" class="btn back" id="back" hidden>Zurück</button><button type="button" class="btn grn" id="fwd">Weiter</button></div>
+    <p id="sent" hidden>Demo-Entwurf: In dieser Vorschau wird keine Anfrage verschickt. In der fertigen Website landet sie direkt bei Ihnen im Postfach.</p>
+  </form>
+</div></section>
+<footer><div class="wrap"><span>© Dachdeckermeister Klaus Schäfer · Neuostra 5 · 01219 Dresden</span><span>Impressum · Datenschutz</span><span>Demo-Entwurf von Klass &amp; Fischer</span></div></footer>
+</main>
+<aside class="float" id="float" aria-label="Hinweis"><button type="button" id="fx" aria-label="Schließen">×</button><div class="fhd"><img src="../assets/img/soeren-portrait.webp" alt=""><span><b>Sören Fischer</b><small>Klass &amp; Fischer</small></span></div><p>Hallo Herr Schäfer, ich habe Ihnen ein Angebot und einen kurzen Sichtbarkeits-Check vorbereitet: Bei Google stehen Sie auf Platz 38, ChatGPT, Perplexity und Claude empfehlen Sie noch nicht.</p><a href="check/">Check und Angebot ansehen →</a></aside>
+
+<script>
+{
+const svc=[['Wartung','Wir säubern Ihre Dachrinne und schauen mit einem Wartungsvertrag regelmäßig nach dem Dach und allem, was dazugehört.'],['Reparatur','Lose oder kaputte Dachziegel, Dachrinnen, Abdichtungen an Dach und Schornstein: Reparaturarbeiten aller Art.'],['Dachdeckung','Tonziegel, Schiefer, Betondachsteine, Metall, Flachdach und begrünte Dächer. Wir beraten, welches Dach zu Ihnen passt.'],['Dachfenster','Wechsel und Neueinbau von Dachfenstern, passend zum Dach.'],['Blechanschlüsse','Installation von Blechan- und -abschlüssen rund ums Dach.'],['Kleinstreparaturen','Auch der Wechsel eines einzelnen Dachziegels ist bei uns kein zu kleiner Auftrag.']];
+document.getElementById('svc').innerHTML=svc.map(([t,d])=>`<article><h3>${t}</h3><p>${d}</p></article>`).join('');
+const faq=[
+ ['Kommen Sie auch für einen einzelnen Dachziegel?','Ja. Viele unserer Kunden machen wir auch mit dem Wechsel eines Dachziegels glücklich. Zögern Sie bei Kleinstanfragen nicht.'],
+ ['Was bringt ein Wartungsvertrag?','Mit einem Wartungsvertrag schaue ich regelmäßig nach dem Dach und allem, was dazugehört. Je regelmäßiger, umso kleiner fallen notwendige Arbeiten aus.'],
+ ['Wann sollte das Dach geprüft werden?','Am besten jedes Frühjahr, von innen und von außen. So werden undichte Stellen gefunden, bevor Feuchtigkeit und Schimmel entstehen.'],
+ ['Wie erreiche ich Sie?','Telefon und Fax 0351 476 43 06, mobil 0172 791 42 29, oder per E-Mail an dachdeckermeister-schaefer@gmx.de.']];
+document.getElementById('faq').innerHTML=faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+let step=1;const N=4;
+const upd=()=>{document.querySelectorAll('fieldset.st').forEach(f=>f.classList.toggle('on',+f.dataset.s===step));document.getElementById('bar').style.width=(step/N*100)+'%';document.getElementById('stepno').textContent='Schritt '+step+' von '+N;document.getElementById('back').hidden=step===1;document.getElementById('fwd').textContent=step===N?'Anfrage senden':'Weiter'};
+document.querySelectorAll('.tiles').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(step<3&&t.closest('fieldset').dataset.s<3)setTimeout(()=>{step++;upd()},250)}));
+document.getElementById('fwd').addEventListener('click',()=>{if(step<N){step++;upd()}else{document.getElementById('sent').hidden=false;document.getElementById('fwd').disabled=true}});
+document.getElementById('back').addEventListener('click',()=>{if(step>1){step--;upd()}});
+upd();
+const fl=document.getElementById('float');let flOk=false,inKontakt=false;const flSet=()=>fl.classList.toggle('show',flOk&&!inKontakt);setTimeout(()=>{flOk=true;flSet()},4000);
+new IntersectionObserver(es=>{inKontakt=es[0].isIntersecting;flSet()},{threshold:.15}).observe(document.getElementById('kontakt'));
+document.getElementById('fx').addEventListener('click',()=>fl.remove());
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.go)?.scrollIntoView({behavior:'smooth'})));
+document.getElementById('form').addEventListener('submit',e=>e.preventDefault());
+}
+</script>
+</body>
+</html>

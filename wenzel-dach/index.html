@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dachdecker Meisterbetrieb Wenzel · Entwurf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@500;600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE a master roofer from Dresden-Schönfeld/Weißig: direct, practical, "ob steil, ob flach"
+   IDEA the slanted red stripes of the wenzel logo as a recurring cut
+   PICTURE his own reference photos, unedited
+   COLOUR logo red #d7141e, anthracite #26282b, slogan blue #1e6db5, white
+   TYPE Saira Semi Condensed (slanted, technical like the logo) + Source Sans 3
+   LAYOUT white header with logo + Jubiläum seal, split hero, stripe dividers; stacks on phone */
+:root{--red:#d7141e;--an:#26282b;--blue:#1e6db5;--ink:#1e2124;--soft:#5d6369;--line:#e3e5e8;--panel:#f3f4f6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Semi Condensed",system-ui,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance;hyphens:auto;overflow-wrap:break-word}
+h2{font-size:clamp(30px,3.8vw,46px)}h3{font-size:22px;font-weight:700}
+p{margin:0 0 12px}
+img{max-width:100%;display:block}
+.band{padding:clamp(40px,5.5vw,88px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{font:700 16px "Saira Semi Condensed",sans-serif;letter-spacing:.02em;border:0;padding:12px 24px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.red{background:var(--red);color:#fff}
+.dark{background:var(--an);color:#fff}
+.stripes{display:inline-flex;gap:5px}.stripes i{width:16px;height:22px;background:var(--red);transform:skewX(-28deg)}
+.kick{display:flex;align-items:center;gap:12px;font:700 14px "Saira Semi Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.agency{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;font-size:14px}
+.agency p{margin:0;color:var(--soft)}.agency b{color:var(--ink)}
+.kfcta{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;background:#80d0f3;color:#082b41;text-decoration:none;border-radius:10px;padding:8px 16px;font:700 15px "Source Sans 3",sans-serif}
+.kfcta b{font-weight:400;font-size:14px}
+.float{position:fixed;right:18px;bottom:18px;z-index:40;width:min(340px,calc(100vw - 36px));background:#17232d;color:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .5s ease}
+.float.show{transform:none}
+.float p{margin:10px 0 12px;color:#cfd3d8;font-size:15px}
+.fhd{display:flex;align-items:center;gap:12px}
+.fhd img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid #80d0f3}
+.fhd b{display:block;font-size:16px}.fhd small{color:#9fb3c2}
+.float a{display:inline-flex;background:#80d0f3;color:#082b41;font-weight:700;border-radius:10px;padding:10px 16px;text-decoration:none}
+.float button{position:absolute;top:6px;right:8px;background:none;border:0;color:#999;font-size:22px;cursor:pointer;min-height:36px;min-width:36px}
+
+.hdr{background:#fff;padding:12px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.hdr .lg{display:flex;align-items:center;gap:18px}
+.hdr .lg img.logo{height:56px;width:auto}
+.hdr .lg img.seal{height:58px;width:auto}
+.hdr nav{display:flex;flex-wrap:wrap;gap:4px 24px}
+.hdr nav button{background:none;border:0;color:var(--an);font:600 17px "Saira Semi Condensed",sans-serif;padding:6px 0;cursor:pointer;min-height:36px}
+.hdr nav button:hover{color:var(--red)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--an);color:#fff;min-height:clamp(420px,58vh,600px)}
+.hero .txt{padding:clamp(32px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(38px,5.4vw,68px);margin-top:6px}
+.hero h1 em{font-style:normal;color:#ff5a61}
+.hero .slogan{background:#fff;display:inline-block;padding:8px 14px;margin:20px 0 4px;transform:rotate(-2deg);align-self:flex-start}
+.hero .slogan img{height:46px;width:auto}
+.hero p{font-size:19px;max-width:46ch;margin:16px 0 24px;color:#d8dbe0}
+.hero .pic{background:#444 center/cover no-repeat;min-height:300px;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ctas .ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+.facts{background:var(--red);color:#fff}
+.facts ul{max-width:1180px;margin:0 auto;padding:20px max(5vw,16px);list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 28px}
+.facts b{display:block;font:800 24px/1.15 "Saira Semi Condensed",sans-serif}
+.facts span{color:#ffe1e2;font-size:15px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero .pic{order:-1;min-height:240px;clip-path:none}}
+@media(max-width:700px){.hdr nav{display:none}.hdr .lg img.logo{height:42px}.hdr .lg img.seal{height:46px}}
+</style>
+</head>
+<body>
+
+<div class="agency">
+  <p><b>Entwurf für den Dachdecker Meisterbetrieb Wenzel</b> · von Klass &amp; Fischer · nicht öffentlich</p>
+  <a class="kfcta" href="check/"><span>Ihr Sichtbarkeits-Check &amp; Angebot</span> <b>Platz 41 bei Google · 0 von 3 KI-Empfehlungen</b> →</a>
+</div>
+
+<main>
+<header class="hdr">
+  <div class="lg"><img class="logo" id="logo" alt="wenzel Dachdecker Meisterbetrieb"><img class="seal" id="seal" alt="Jubiläum 10 Jahre"></div>
+  <nav><button data-go="leistungen">Leistungen</button><button data-go="referenzen">Referenzen</button><button data-go="stimmen">Bewertungen</button><button data-go="kontakt">Kontakt</button></nav>
+  <a class="btn red" href="tel:+491739859977">0173 9859977</a>
+</header>
+<section class="hero">
+  <div class="txt">
+    <div class="kick" style="color:#ff8a8f"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Qualität aus Meisterhand</div>
+    <h1>Ihr Dachdecker in Dresden. <em>Steil- und Flachdach.</em></h1>
+    <span class="slogan"><img id="slogan" alt="…ob steil, ob flach, wir sind vom Fach!"></span>
+    <p>Bei Neubau, Sanierung oder kleineren Veränderungen verbinden wir den umfassenden Blick auf das Dach mit Ihren Vorstellungen zu Gestaltung, Energieeffizienz und Budget.</p>
+    <div class="ctas"><button class="btn red" data-go="kontakt">Kostenfreie Erstberatung</button><a class="btn ghost" href="tel:+491739859977">Direkt anrufen</a></div>
+  </div>
+  <div class="pic" id="heroPic" role="img" aria-label="Referenzobjekt von Dachdecker Wenzel"></div>
+</section>
+<div class="facts"><ul>
+  <li><b>Meisterbetrieb</b><span>Dachdeckermeister Marek Wenzel</span></li>
+  <li><b>Kostenfreie Erstberatung</b><span>gründlich und vor Ort</span></li>
+  <li><b>Auch im Notfall</b><span>schnelle Reparatur von Sturmschäden</span></li>
+  <li><b>4,4 ★ Google</b><span>„Top Mann vom Fach!“</span></li>
+</ul></div>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 48px;align-items:end;margin-bottom:28px}
+.head p{color:var(--soft);margin:0}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.svc article{background:var(--panel);display:flex;flex-direction:column;position:relative}
+.svc article::before{content:"";position:absolute;left:0;top:0;width:64px;height:6px;background:var(--red);transform:skewX(-28deg);transform-origin:0 0}
+.svc img{aspect-ratio:16/10;object-fit:cover;width:100%;background:#dcdfe3}
+.svc div{padding:16px 18px 22px}
+.svc p{color:var(--soft);margin:6px 0 0;font-size:16px}
+.extra{margin-top:26px;background:var(--an);color:#fff;padding:24px 26px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:14px 32px}
+.extra ul{margin:0;padding:0;list-style:none;columns:2;column-gap:28px;color:#d8dbe0;font-size:16px}
+.extra li{padding-left:18px;position:relative;break-inside:avoid;margin:3px 0}
+.extra li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;background:var(--red)}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.extra{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}.extra ul{columns:1}}
+</style>
+<section class="band" id="leistungen"><div class="wrap">
+  <div class="head"><div><div class="kick"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Leistungen</div><h2>Tradition und Innovation, rund ums Dach</h2></div><p>Wir bieten Ihnen die Komplettlösung: Beratung, Planung und Umsetzung.</p></div>
+  <div class="svc" id="svc"></div>
+  <div class="extra"><h3>…und, und, und</h3><ul id="extra"></ul></div>
+</div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:190px;grid-auto-flow:dense;gap:10px}
+.gal figure{margin:0;overflow:hidden;background:#dcdfe3}
+.gal figure.w{grid-column:span 2}.gal figure.t{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover}
+@media(max-width:800px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}}
+</style>
+<section class="band" id="referenzen" style="background:var(--panel)"><div class="wrap">
+  <div class="head"><div><div class="kick"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Referenzen</div><h2>Aus unserer Arbeit im Großraum Dresden</h2></div><p>Im Großraum Dresden und Umgebung haben wir unser handwerkliches Können und unser fachliches Wissen umgesetzt. Lassen Sie sich inspirieren.</p></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<style>
+.rvs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.8fr);gap:18px}
+.rv{background:#fff;border:1px solid var(--line);padding:24px;position:relative}
+.rv .st,.gbox .st{color:#f5b301;letter-spacing:3px}
+.rv p{font:600 21px/1.35 "Saira Semi Condensed",sans-serif;margin:10px 0 14px}
+.rv small{color:var(--soft)}
+.gbox{background:var(--an);color:#fff;padding:24px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.gbox b{font:800 54px/1 "Saira Semi Condensed",sans-serif}
+.gbox p{color:#c9cdd2;margin:4px 0 0}
+@media(max-width:860px){.rvs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="stimmen"><div class="wrap">
+  <div class="kick"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Bewertungen</div><h2 style="margin-bottom:26px">Das sagen unsere Kunden</h2>
+  <div class="rvs">
+    <figure class="rv" style="margin:0"><div class="st" aria-label="5 von 5 Sternen">★★★★★</div><p>„Top Mann vom Fach!“</p><small>Paul Baier · Google · vor 2 Monaten</small></figure>
+    <figure class="rv" style="margin:0"><div class="st" aria-label="5 von 5 Sternen">★★★★★</div><p>„Top Qualität. Habe letztes Jahr mein Haus neu eindecken lassen und alles lief prima.“</p><small>TaekwondoCenterDD · Google</small></figure>
+    <div class="gbox"><b>4,4</b><span class="st" aria-label="4,4 von 5 Sternen">★★★★☆</span><p>7 Bewertungen auf Google</p></div>
+  </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0;margin:0;counter-reset:s}
+.steps li{list-style:none;position:relative;padding:22px 20px 22px 74px;background:#fff;border:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:40px;height:36px;background:var(--red);color:#fff;font:800 20px/36px "Saira Semi Condensed",sans-serif;text-align:center;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.steps p{color:var(--soft);margin:4px 0 0}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:600;cursor:pointer;font-size:18px}
+.faq details p{color:var(--soft);margin:8px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 48px;margin-top:56px}
+@media(max-width:800px){.steps,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--panel)"><div class="wrap">
+  <div class="kick"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Ablauf</div><h2 style="margin-bottom:24px">So läuft es ab</h2>
+  <ol class="steps">
+    <li><h3>Anruf</h3><p>Rufen Sie uns einfach an und vereinbaren Sie einen persönlichen Termin.</p></li>
+    <li><h3>Beratung vor Ort</h3><p>Die Erstberatung ist kostenfrei. Danach erstellen wir Ihnen ein individuelles Angebot.</p></li>
+    <li><h3>Umsetzung</h3><p>Planung und Ausführung aus einer Hand, bis zur Gerüststellung.</p></li>
+  </ol>
+  <div class="two faq"><h2>Häufige Fragen</h2><div id="faq"></div></div>
+</div></section>
+
+<style>
+.contact{background:var(--an);color:#fff}
+.contact .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 56px}
+.contact p,.contact dd{color:#c9cdd2}
+.contact dl{margin:20px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
+.contact dt{font-weight:600}.contact dd{margin:0}
+.contact a{color:#fff}
+form{display:grid;gap:12px;background:#fff;color:var(--ink);padding:24px}
+.prog{height:6px;background:#eee;overflow:hidden}.prog i{display:block;height:100%;width:25%;background:var(--red);transition:width .3s}
+.stepno{margin:0;font-size:14px;color:var(--soft)}
+fieldset{border:0;padding:0;margin:0;display:none;gap:12px}fieldset.on{display:grid}
+legend{font:800 24px "Saira Semi Condensed",sans-serif;margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tiles button{font:600 15px "Source Sans 3",sans-serif;text-align:left;padding:14px;border:1.5px solid #d9dce0;background:#fff;color:var(--ink);cursor:pointer;min-height:48px}
+.tiles button[aria-pressed=true]{border-color:var(--red);background:#fdecec}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.back{background:#eee;color:var(--ink)}
+form label{display:grid;gap:4px;font-size:14px;font-weight:600}
+input{font:16px "Source Sans 3",sans-serif;padding:10px 12px;border:1px solid #ccc;width:100%}
+#sent{grid-column:1/-1;margin:0;font-weight:600;color:var(--red)}
+footer{background:#17191b;color:#9aa0a6;font-size:14px;padding:18px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:800px){.contact .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.tiles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="kontakt"><div class="wrap cols">
+  <div>
+    <div class="kick" style="color:#ff8a8f"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>Kontakt</div>
+    <h2>Wir beraten Sie gern!</h2>
+    <p style="margin-top:14px">Eine gründliche Beratung vor Ort ist sinnvoll. Gern erstellen wir Ihnen danach ein individuelles Angebot.</p>
+    <dl>
+      <dt>Handy</dt><dd><a href="tel:+491739859977">0173 9859977</a></dd>
+      <dt>E-Mail</dt><dd>info@dachdeckermeister-wenzel.de</dd>
+      <dt>Adresse</dt><dd>Mittelstr. 41, 01328 Dresden</dd>
+      <dt>Inhaber</dt><dd>Dachdeckermeister Marek Wenzel</dd>
+    </dl>
+  </div>
+  <form id="form" novalidate>
+    <div class="prog"><i id="bar"></i></div>
+    <p class="stepno" id="stepno">Schritt 1 von 4</p>
+    <fieldset class="st on" data-s="1"><legend>Was steht an?</legend><div class="tiles">
+      <button type="button">Dacheindeckung</button><button type="button">Flachdach / Abdichtung</button><button type="button">Dachfenster</button><button type="button">Wärmedämmung</button><button type="button">Balkon / Terrasse</button><button type="button">Reparatur</button></div></fieldset>
+    <fieldset class="st" data-s="2"><legend>Um welches Gebäude geht es?</legend><div class="tiles">
+      <button type="button">Einfamilienhaus</button><button type="button">Mehrfamilienhaus</button><button type="button">Garage oder Carport</button><button type="button">Gewerbe</button></div>
+      <label>Ungefähre Dachfläche<input id="f-qm" inputmode="numeric" placeholder="z. B. 120 m²"></label></fieldset>
+    <fieldset class="st" data-s="3"><legend>Wo und wann?</legend>
+      <label>Postleitzahl oder Ort<input id="f-ort" placeholder="z. B. 01328 Dresden"></label>
+      <div class="tiles"><button type="button">So schnell wie möglich</button><button type="button">In 1 bis 3 Monaten</button><button type="button">Später, nur Angebot</button></div></fieldset>
+    <fieldset class="st" data-s="4"><legend>Wie erreichen wir Sie?</legend>
+      <label>Name<input id="f-name" autocomplete="name"></label>
+      <label>Telefon<input id="f-tel" type="tel" autocomplete="tel"></label>
+      <label>E-Mail<input id="f-mail" type="email" autocomplete="email"></label>
+      <label>Foto vom Dach (optional)<input id="f-foto" type="file" accept="image/*"></label></fieldset>
+    <div class="nav"><button type="button" class="btn back" id="back" hidden>Zurück</button><button type="button" class="btn red" id="fwd">Weiter</button></div>
+    <p id="sent" hidden>Demo-Entwurf: In dieser Vorschau wird keine Anfrage verschickt. In der fertigen Website landet sie direkt bei Ihnen im Postfach.</p>
+  </form>
+</div></section>
+<footer><div class="wrap"><span>© Marek Wenzel · Dachdecker Meisterbetrieb · Mittelstr. 41 · 01328 Dresden</span><span>Impressum · Datenschutz</span><span>Demo-Entwurf von Klass &amp; Fischer</span></div></footer>
+</main>
+<aside class="float" id="float" aria-label="Hinweis"><button type="button" id="fx" aria-label="Schließen">×</button><div class="fhd"><img src="../assets/img/soeren-portrait.webp" alt=""><span><b>Sören Fischer</b><small>Klass &amp; Fischer</small></span></div><p>Hallo Herr Wenzel, ich habe Ihnen ein Angebot und einen kurzen Sichtbarkeits-Check vorbereitet: Bei Google stehen Sie für „Dachdecker Dresden“ auf Platz 41, ChatGPT, Perplexity und Claude empfehlen Sie noch nicht.</p><a href="check/">Check und Angebot ansehen →</a></aside>
+
+<script>
+{
+const B='https://www.dachdeckermeister-wenzel.de/rc_images/';
+const R=n=>B+'rwb_'+n+'.jpg';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('logo').src=B+'ddw_logo_3.png';
+document.getElementById('seal').src=B+'logo_jubilaeum.png';
+document.getElementById('slogan').src=B+'ddw_slogan.png';
+document.getElementById('heroPic').style.backgroundImage=`url("${R(15)}")`;
+
+const svc=[
+ ['Dacheindeckung',13,'Ob Sattel-, Walm-, Zelt- oder Pultdach: Wir decken Dächer jeder Art, mit jedem gewünschten Material und jeder Art von Wärmedämmung.'],
+ ['Dachabdichtungstechnik',3,'Flachdach, Gründach, Garagendächer, Balkone und Terrassen. Wir sorgen für eine hohe Lebenserwartung Ihres Flachdachs.'],
+ ['Dachklempnerarbeiten',9,'Die komplette Dachentwässerung sowie Verblechungen aller Art.'],
+ ['Dachflächenfenster',7,'Zeit für mehr Tageslicht und Sonne in Ihrem Leben.'],
+ ['Wärmedämmung',14,'Effizientes und nachhaltiges Dämmen für den sommerlichen und winterlichen Wärmeschutz Ihrer Immobilie.'],
+ ['Gauben, Carport, Vordach',5,'Mit Gauben und Dachterrassen gewinnen Sie zusätzlich Raum. Auch Carports und Vordächer errichten wir.']];
+document.getElementById('svc').innerHTML=svc.map(([t,n,d])=>`<article><img loading="lazy" src="${R(n)}" alt="${esc(t)}, Referenz von Dachdecker Wenzel"><div><h3>${t}</h3><p>${d}</p></div></article>`).join('');
+document.getElementById('extra').innerHTML=['Dachbegrünung','Fassaden und Isolierungen','Wartungen und Reparaturen','Balkon- und Terrassensanierung inkl. neuer Beläge','Schornsteinabdeckungen und -verkleidungen','Blitzschutz','Schneefangsysteme','Verbreiterung von Dachüberständen','Laufroste für den Schornsteinfeger','Gerüststellung'].map(x=>`<li>${x}</li>`).join('');
+
+const gal=[[1,'t'],[11,'w'],[8,''],[6,''],[4,'t'],[2,'w'],[10,''],[12,'']];
+document.getElementById('gal').innerHTML=gal.map(([n,k])=>`<figure class="${k}"><img loading="lazy" src="${R(n)}" alt="Referenzobjekt von Dachdecker Wenzel"></figure>`).join('');
+
+const faq=[
+ ['Kostet die Erstberatung etwas?','Nein. Die Erstberatung ist kostenfrei. Eine gründliche Beratung vor Ort ist sinnvoll, danach erstellen wir Ihnen ein individuelles Angebot.'],
+ ['Helfen Sie auch im Notfall?','Ja. Beauftragen Sie uns mit der dringenden Reparatur von Sturmschäden an Ihrem Dach, wir sind schnell und tatkräftig im Einsatz.'],
+ ['Machen Sie auch Flachdächer und Balkone?','Ja. Flachdach, Gründach, Garagendächer sowie Abdichtungen von Balkonen und Terrassen gehören zu unserer Dachabdichtungstechnik.'],
+ ['Kümmern Sie sich auch um das Gerüst?','Ja. Gerüststellung gehört zu unseren Leistungen, Sie bekommen Beratung, Planung und Umsetzung aus einer Hand.']];
+document.getElementById('faq').innerHTML=faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+
+let step=1;const N=4;
+const upd=()=>{document.querySelectorAll('fieldset.st').forEach(f=>f.classList.toggle('on',+f.dataset.s===step));document.getElementById('bar').style.width=(step/N*100)+'%';document.getElementById('stepno').textContent='Schritt '+step+' von '+N;document.getElementById('back').hidden=step===1;document.getElementById('fwd').textContent=step===N?'Anfrage senden':'Weiter'};
+document.querySelectorAll('.tiles').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(step<3&&t.closest('fieldset').dataset.s<3)setTimeout(()=>{step++;upd()},250)}));
+document.getElementById('fwd').addEventListener('click',()=>{if(step<N){step++;upd()}else{document.getElementById('sent').hidden=false;document.getElementById('fwd').disabled=true}});
+document.getElementById('back').addEventListener('click',()=>{if(step>1){step--;upd()}});
+upd();
+const fl=document.getElementById('float');let flOk=false,inKontakt=false;const flSet=()=>fl.classList.toggle('show',flOk&&!inKontakt);setTimeout(()=>{flOk=true;flSet()},4000);
+new IntersectionObserver(es=>{inKontakt=es[0].isIntersecting;flSet()},{threshold:.15}).observe(document.getElementById('kontakt'));
+document.getElementById('fx').addEventListener('click',()=>fl.remove());
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.go)?.scrollIntoView({behavior:'smooth'})));
+document.getElementById('form').addEventListener('submit',e=>e.preventDefault());
+}
+</script>
+</body>
+</html>
