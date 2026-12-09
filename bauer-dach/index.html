@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dachdeckerei Bauer · Entwurf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@500;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE a one-man master roofer who speaks in the first person: proud, plain, personal
+   IDEA his round red guild seal and his own story: 2002, 2008, 2012, the slate facade in Zittauer Land
+   PICTURE his own portrait and seal; no stock rooftops
+   COLOUR seal red #a8141b, night navy #13293a, charcoal #25282b, warm paper #f6f3ee
+   TYPE Roboto Slab (craft, sturdy) + Lato (as on his current site)
+   LAYOUT navy hero with portrait card, timeline as the centrepiece; stacks on phone */
+:root{--red:#a8141b;--nv:#13293a;--ch:#25282b;--pa:#f6f3ee;--ink:#1f2326;--soft:#5d636a;--line:#e3ded6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.65 Lato,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Roboto Slab",Georgia,serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance;hyphens:auto;overflow-wrap:break-word}
+h2{font-size:clamp(30px,3.6vw,42px)}h3{font-size:21px}
+p{margin:0 0 12px}
+img{max-width:100%;display:block}
+.band{padding:clamp(40px,5.5vw,88px) max(5vw,16px)}
+.wrap{max-width:1160px;margin:0 auto}
+.btn{font:700 16px Lato,sans-serif;border:0;border-radius:4px;padding:12px 22px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.red{background:var(--red);color:#fff}
+.out{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.agency{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;font-size:14px}
+.agency p{margin:0;color:var(--soft)}.agency b{color:var(--ink)}
+.kfcta{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;background:#80d0f3;color:#082b41;text-decoration:none;border-radius:10px;padding:8px 16px;font:700 15px Lato,sans-serif}
+.kfcta b{font-weight:400;font-size:14px}
+.float{position:fixed;right:18px;bottom:18px;z-index:40;width:min(340px,calc(100vw - 36px));background:#17232d;color:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .5s ease}
+.float.show{transform:none}
+.float p{margin:10px 0 12px;color:#cfd3d8;font-size:15px}
+.fhd{display:flex;align-items:center;gap:12px}
+.fhd img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid #80d0f3}
+.fhd b{display:block;font-size:16px}.fhd small{color:#9fb3c2}
+.float a{display:inline-flex;background:#80d0f3;color:#082b41;font-weight:700;border-radius:10px;padding:10px 16px;text-decoration:none}
+.float button{position:absolute;top:6px;right:8px;background:none;border:0;color:#999;font-size:22px;cursor:pointer;min-height:36px;min-width:36px}
+
+.hdr{background:#fff;padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{width:62px;height:62px;object-fit:contain}
+.brand b{display:block;font:800 21px/1.1 "Roboto Slab",serif}.brand small{color:var(--soft);font-size:14px}
+.hdr nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.hdr nav button{background:none;border:0;color:var(--ink);font:700 15px Lato,sans-serif;padding:6px 0;cursor:pointer;min-height:36px}
+.hdr nav button:hover{color:var(--red)}
+.hero{background:var(--nv);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-12%;top:-30%;width:60%;aspect-ratio:1;border-radius:50%;border:2px solid rgba(255,255,255,.07)}
+.hero .in{max-width:1160px;margin:0 auto;padding:clamp(40px,6vw,96px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.8fr);gap:36px 64px;align-items:center;position:relative;z-index:1}
+.eyebrow{font:700 14px Lato,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#f0a4a7}
+.hero h1{font-size:clamp(36px,5.2vw,66px);margin-top:12px}
+.hero h1 span{color:#f0a4a7}
+.hero p{font-size:19px;max-width:50ch;margin:18px 0 26px;color:#d4dce3}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.me{background:#fff;color:var(--ink);border-radius:6px;padding:14px;box-shadow:0 24px 50px -20px rgba(0,0,0,.6);transform:rotate(1.5deg);max-width:340px;justify-self:center}
+.me img{width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:50% 20%;border-radius:3px;background:#ddd}
+.me figcaption{padding:12px 4px 2px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.me b{font:700 19px "Roboto Slab",serif;display:block}.me small{color:var(--soft)}
+.me .seal{width:46px;height:46px;flex:none}
+.facts{background:var(--ch);color:#fff}
+.facts ul{max-width:1160px;margin:0 auto;padding:22px max(5vw,16px);list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px 28px}
+.facts b{display:block;font:700 25px/1.15 "Roboto Slab",serif}
+.facts b i{font-style:normal;color:#f0a4a7}
+.facts span{color:#b7bdc3;font-size:15px}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.me{max-width:280px}}
+@media(max-width:700px){.hdr nav{display:none}}
+</style>
+</head>
+<body>
+
+<div class="agency">
+  <p><b>Entwurf für die Dachdeckerei Bauer</b> · von Klass &amp; Fischer · nicht öffentlich</p>
+  <a class="kfcta" href="check/"><span>Ihr Sichtbarkeits-Check &amp; Angebot</span> <b>Nicht in den Top 50 bei Google · 0 von 3 KI-Empfehlungen</b> →</a>
+</div>
+
+<main>
+<header class="hdr">
+  <a class="brand" href="#"><img id="logo" alt=""><span><b>Dachdeckerei Bauer</b><small>Meisterbetrieb in Dresden</small></span></a>
+  <nav><button data-go="leistungen">Leistungen</button><button data-go="vita">Über mich</button><button data-go="stimmen">Bewertungen</button><button data-go="kontakt">Kontakt</button></nav>
+  <a class="btn red" href="tel:+491731991175">0173 199 11 75</a>
+</header>
+<section class="hero">
+  <div class="in">
+    <div>
+      <div class="eyebrow">Dachdeckermeister Torsten Bauer</div>
+      <h1>Ihr Dachdecker in Dresden. <span>Bei Regen und bei Sonnenschein.</span></h1>
+      <p>Schiefer, Ziegel, Blech und Flachdach: Seit 2002 arbeite ich ausschließlich mit ausgebildeten Dachdeckern und Dachdeckermeistern, vom Schieferdach bis zum Industriedach.</p>
+      <div class="ctas"><button class="btn red" data-go="kontakt">Unverbindlich anfragen</button><a class="btn out" href="tel:+491731991175">Direkt anrufen</a></div>
+    </div>
+    <figure class="me" style="margin:0"><img id="portrait" alt="Dachdeckermeister Torsten Bauer"><figcaption><span><b>Torsten Bauer</b><small>Dachdeckermeister, Inhaber</small></span><img class="seal" id="seal" alt=""></figcaption></figure>
+  </div>
+</section>
+<div class="facts"><ul>
+  <li><b>seit <i>2002</i></b><span>Meisterbetrieb in Dresden</span></li>
+  <li><b><i>2008</i> Vorreiter</b><span>als erster Betrieb in Sachsen mit Gummibahnen auf dem Flachdach</span></li>
+  <li><b>Schiefer</b><span>Mitarbeit an der denkmalgeschützten Schieferfassade im Zittauer Land</span></li>
+  <li><b>5,0 <i>★</i> Google</b><span>„Preis- Leistung sind top.“</span></li>
+</ul></div>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 48px;align-items:end;margin-bottom:30px}
+.head p{color:var(--soft);margin:0}
+.kick{font:700 13px Lato,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--line);border:2px solid var(--line)}
+.svc article{background:#fff;padding:26px 24px 28px;position:relative}
+.svc article::before{content:attr(data-n);font:800 15px "Roboto Slab",serif;color:var(--red);display:block;margin-bottom:14px}
+.svc p{color:var(--soft);margin:8px 0 0;font-size:16px}
+.svc article.dark{background:var(--nv);color:#fff}.svc article.dark p{color:#c7d1da}.svc article.dark::before{color:#f0a4a7}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="leistungen"><div class="wrap">
+  <div class="head"><div><div class="kick">Leistungen</div><h2>Was ich für Ihr Dach tue</h2></div><p>Ich freue mich auf jede einzelne Arbeit, ganz gleich, ob Schiefer-, Ziegel-, Blechdeckung, Flachdachabdichtung oder dekorative Fassadengestaltung.</p></div>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<style>
+.vita{background:var(--pa)}
+.vita .cols{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:32px 64px;align-items:start}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--red)}
+.tl li{position:relative;padding:0 0 26px 28px}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--red)}
+.tl b{font:800 24px "Roboto Slab",serif;color:var(--red);display:block}
+.tl p{margin:4px 0 0;color:var(--ink)}
+.vals{display:grid;gap:14px;margin-top:26px}
+.vals div{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 18px}
+.vals p{margin:4px 0 0;color:var(--soft);font-size:16px}
+@media(max-width:820px){.vita .cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band vita" id="vita"><div class="wrap cols">
+  <div>
+    <div class="kick">Über mich</div>
+    <h2>Ein traditioneller Handwerksbetrieb, offen für Neues</h2>
+    <p style="margin-top:16px;color:var(--soft)">Mit meinem Team nutze ich alle Möglichkeiten der Weiterbildung, um mit neuen Materialien und Techniken vertraut zu sein.</p>
+    <div class="vals">
+      <div><h3>Konzentration</h3><p>Wir konzentrieren uns darauf, mit Ihnen gemeinsam Lösungen zu finden.</p></div>
+      <div><h3>Erfahrung</h3><p>Sie arbeiten mit einem Handwerker zusammen, der über langjährige Erfahrung verfügt.</p></div>
+      <div><h3>Flexibilität</h3><p>Auf dringliche Schäden reagieren wir schnell.</p></div>
+    </div>
+  </div>
+  <ol class="tl">
+    <li><b>2002</b><p>Gründung des Meisterbetriebs „Dachdeckerei Bauer“ als traditioneller Handwerksbetrieb, ausschließlich mit ausgebildeten Dachdeckern und Dachdeckermeistern.</p></li>
+    <li><b>2008</b><p>Als erstes Unternehmen in Sachsen führen wir die Verarbeitung hochwertiger Gummibahnen im Flachdachbereich ein.</p></li>
+    <li><b>2012</b><p>Damit stellen wir eines der größten Bauvorhaben als Partner der Industrie im Bereich Hallenbau fertig.</p></li>
+    <li><b>Zittauer Land</b><p>Mitarbeit an der Sanierung der denkmalgeschützten Schieferfassade. Sie stieß auf großes öffentliches Interesse und erschien später in einem Bildband der „Graphischen Werkstätten GmbH“ Zittau.</p></li>
+  </ol>
+</div></section>
+
+<style>
+.rvs{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.quote{background:var(--nv);color:#fff;border-radius:8px;padding:clamp(24px,4vw,44px);position:relative}
+.quote::before{content:"“";position:absolute;right:24px;top:-10px;font:800 120px/1 "Roboto Slab",serif;color:rgba(255,255,255,.12)}
+.quote p{font:500 clamp(20px,2.2vw,26px)/1.4 "Roboto Slab",serif;margin:12px 0 18px}
+.quote .st,.gbox .st{color:#f5b301;letter-spacing:3px}
+.quote small{color:#c7d1da}
+.gbox{border:1px solid var(--line);border-radius:8px;padding:28px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.gbox b{font:800 56px/1 "Roboto Slab",serif}
+.gbox p{color:var(--soft);margin:6px 0 0}
+@media(max-width:760px){.rvs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="stimmen"><div class="wrap">
+  <div class="kick">Bewertungen</div><h2 style="margin-bottom:26px">Das sagen meine Kunden</h2>
+  <div class="rvs">
+    <figure class="quote" style="margin:0"><div class="st" aria-label="5 von 5 Sternen">★★★★★</div><p>Wer einen kompetenten Dachdecker Betrieb sucht, der findet hier einen sehr guten Ansprechpartner. Preis- Leistung sind top. Kann ihn nur empfehlen.</p><small>Robert Causemann · Google-Bewertung</small></figure>
+    <div class="gbox"><b>5,0</b><span class="st" aria-label="5 von 5 Sternen">★★★★★</span><p>3 Bewertungen auf Google, alle mit fünf Sternen.</p></div>
+  </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0;margin:0;counter-reset:s}
+.steps li{list-style:none;position:relative;padding:22px 20px 22px 70px;background:#fff;border-radius:6px;border:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;font:700 18px/36px "Roboto Slab",serif;text-align:center}
+.steps p{color:var(--soft);margin:4px 0 0}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{font-weight:700;cursor:pointer;font-size:18px}
+.faq details p{color:var(--soft);margin:8px 0 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 48px;margin-top:56px}
+@media(max-width:800px){.steps,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="background:var(--pa)"><div class="wrap">
+  <div class="kick">Ablauf</div><h2 style="margin-bottom:24px">So läuft es ab</h2>
+  <ol class="steps">
+    <li><h3>Anfrage</h3><p>Sie rufen an oder schreiben kurz, worum es geht. Gern mit einem Foto vom Dach.</p></li>
+    <li><h3>Termin und Angebot</h3><p>Wir sehen uns das Dach gemeinsam an. Sie bekommen ein unverbindliches Angebot.</p></li>
+    <li><h3>Ausführung</h3><p>Durch ausgebildete Dachdecker und Dachdeckermeister, sauber und zuverlässig.</p></li>
+  </ol>
+  <div class="two faq"><h2>Häufige Fragen</h2><div id="faq"></div></div>
+</div></section>
+
+<style>
+.contact{background:var(--ch);color:#fff}
+.contact .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 56px}
+.contact p,.contact dd{color:#c9ced3}
+.contact dl{margin:20px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
+.contact dt{font-weight:700}.contact dd{margin:0}
+.contact a{color:#fff}
+form{display:grid;gap:12px;background:#fff;color:var(--ink);padding:24px;border-radius:6px}
+.prog{height:6px;background:#eee;border-radius:99px;overflow:hidden}.prog i{display:block;height:100%;width:25%;background:var(--red);transition:width .3s}
+.stepno{margin:0;font-size:14px;color:var(--soft)}
+fieldset{border:0;padding:0;margin:0;display:none;gap:12px}fieldset.on{display:grid}
+legend{font:700 23px "Roboto Slab",serif;margin-bottom:6px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tiles button{font:700 15px Lato,sans-serif;text-align:left;padding:14px;border:1.5px solid #ddd;border-radius:6px;background:#fff;color:var(--ink);cursor:pointer;min-height:48px}
+.tiles button[aria-pressed=true]{border-color:var(--red);background:#fbeaea}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.back{background:#eee;color:var(--ink)}
+form label{display:grid;gap:4px;font-size:14px;font-weight:700}
+input{font:16px Lato,sans-serif;padding:10px 12px;border:1px solid #ccc;border-radius:4px;width:100%}
+#sent{grid-column:1/-1;margin:0;font-weight:700;color:var(--red)}
+footer{background:#1a1c1e;color:#9aa0a6;font-size:14px;padding:18px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:800px){.contact .cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.tiles{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="kontakt"><div class="wrap cols">
+  <div>
+    <div class="kick" style="color:#f0a4a7">Kontakt</div>
+    <h2>Sie möchten ein Angebot oder einen Termin?</h2>
+    <p style="margin-top:14px">Rufen Sie mich an oder schreiben Sie mir. Ich melde mich schnell zurück.</p>
+    <dl>
+      <dt>Telefon</dt><dd><a href="tel:+491731991175">+49 173 199 11 75</a></dd>
+      <dt>E-Mail</dt><dd>info@bauer-dachdeckerei.de</dd>
+      <dt>Adresse</dt><dd>Waltherstraße 31, 01067 Dresden</dd>
+      <dt>Inhaber</dt><dd>Dachdeckermeister Torsten Bauer</dd>
+    </dl>
+  </div>
+  <form id="form" novalidate>
+    <div class="prog"><i id="bar"></i></div>
+    <p class="stepno" id="stepno">Schritt 1 von 4</p>
+    <fieldset class="st on" data-s="1"><legend>Was steht an?</legend><div class="tiles">
+      <button type="button">Schieferdach</button><button type="button">Ziegeldach</button><button type="button">Flachdach abdichten</button><button type="button">Industriedach</button><button type="button">Wärmedämmung</button><button type="button">Fassade</button></div></fieldset>
+    <fieldset class="st" data-s="2"><legend>Um welches Gebäude geht es?</legend><div class="tiles">
+      <button type="button">Einfamilienhaus</button><button type="button">Mehrfamilienhaus</button><button type="button">Denkmalgeschütztes Gebäude</button><button type="button">Halle oder Gewerbe</button></div>
+      <label>Ungefähre Dachfläche<input id="f-qm" inputmode="numeric" placeholder="z. B. 120 m²"></label></fieldset>
+    <fieldset class="st" data-s="3"><legend>Wo und wann?</legend>
+      <label>Postleitzahl oder Ort<input id="f-ort" placeholder="z. B. 01067 Dresden"></label>
+      <div class="tiles"><button type="button">So schnell wie möglich</button><button type="button">In 1 bis 3 Monaten</button><button type="button">Später, nur Angebot</button></div></fieldset>
+    <fieldset class="st" data-s="4"><legend>Wie erreiche ich Sie?</legend>
+      <label>Name<input id="f-name" autocomplete="name"></label>
+      <label>Telefon<input id="f-tel" type="tel" autocomplete="tel"></label>
+      <label>E-Mail<input id="f-mail" type="email" autocomplete="email"></label>
+      <label>Foto vom Dach (optional)<input id="f-foto" type="file" accept="image/*"></label></fieldset>
+    <div class="nav"><button type="button" class="btn back" id="back" hidden>Zurück</button><button type="button" class="btn red" id="fwd">Weiter</button></div>
+    <p id="sent" hidden>Demo-Entwurf: In dieser Vorschau wird keine Anfrage verschickt. In der fertigen Website landet sie direkt bei Ihnen im Postfach.</p>
+  </form>
+</div></section>
+<footer><div class="wrap"><span>© Dachdeckerei Bauer · Waltherstraße 31 · 01067 Dresden</span><span>Impressum · Datenschutz</span><span>Demo-Entwurf von Klass &amp; Fischer</span></div></footer>
+</main>
+<aside class="float" id="float" aria-label="Hinweis"><button type="button" id="fx" aria-label="Schließen">×</button><div class="fhd"><img src="../assets/img/soeren-portrait.webp" alt=""><span><b>Sören Fischer</b><small>Klass &amp; Fischer</small></span></div><p>Hallo Herr Bauer, ich habe Ihnen ein Angebot und einen kurzen Sichtbarkeits-Check vorbereitet: Bei Google tauchen Sie für „Dachdecker Dresden“ nicht in den Top 50 auf, ChatGPT, Perplexity und Claude empfehlen Sie noch nicht.</p><a href="check/">Check und Angebot ansehen →</a></aside>
+
+<script>
+{
+const U='https://bauer-dachdeckerei.de/wp-content/uploads/';
+document.getElementById('logo').src=U+'2019/05/Logo-Farbe_dunkelrot_200.png';
+document.getElementById('seal').src=U+'2019/05/Logo-Farbe_dunkelrot_200.png';
+document.getElementById('portrait').src=U+'2019/04/bauer-350px.jpg';
+const svc=[['Schieferarbeiten aller Art','Schieferdeckung und Schieferfassaden, mit Erfahrung im Denkmalschutz.','dark'],['Ziegeleindeckung aller Art','Ziegeldächer jeder Art, zum Beispiel mit Hohlfalzziegeln.',''],['Komplizierte Abdichtungen nach Maß','Flachdachabdichtung, seit 2008 auch mit hochwertigen Gummibahnen.',''],['Industriedächer','Als Partner der Industrie haben wir 2012 eines der größten Bauvorhaben im Hallenbau fertiggestellt.',''],['Wärmedämmung','Wärmedämmung am Dach. Wir beraten Sie gern.',''],['Fassadenbau','Dekorative Fassadengestaltung, bis zur Nachbildung der originalen Fassade.','dark']];
+document.getElementById('svc').innerHTML=svc.map(([t,d,k],i)=>`<article class="${k}" data-n="0${i+1}"><h3>${t}</h3><p>${d}</p></article>`).join('');
+const faq=[
+ ['Welche Dächer decken Sie?','Schiefer-, Ziegel- und Blechdeckungen, Flachdachabdichtungen und dekorative Fassaden. Ich freue mich auf jede einzelne Arbeit.'],
+ ['Arbeiten Sie auch an denkmalgeschützten Gebäuden?','Ja. Dank langjähriger Erfahrung mit Schiefer durften wir an der Sanierung der denkmalgeschützten Schieferfassade im Zittauer Land mitarbeiten.'],
+ ['Übernehmen Sie auch große Dächer und Hallen?','Ja. 2012 haben wir eines der größten Bauvorhaben als Partner der Industrie im Bereich Hallenbau fertiggestellt.'],
+ ['Wie schnell sind Sie bei einem Schaden da?','Auf dringliche Schäden reagieren wir schnell. Rufen Sie am besten direkt an: 0173 199 11 75.']];
+document.getElementById('faq').innerHTML=faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
+let step=1;const N=4;
+const upd=()=>{document.querySelectorAll('fieldset.st').forEach(f=>f.classList.toggle('on',+f.dataset.s===step));document.getElementById('bar').style.width=(step/N*100)+'%';document.getElementById('stepno').textContent='Schritt '+step+' von '+N;document.getElementById('back').hidden=step===1;document.getElementById('fwd').textContent=step===N?'Anfrage senden':'Weiter'};
+document.querySelectorAll('.tiles').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(step<3&&t.closest('fieldset').dataset.s<3)setTimeout(()=>{step++;upd()},250)}));
+document.getElementById('fwd').addEventListener('click',()=>{if(step<N){step++;upd()}else{document.getElementById('sent').hidden=false;document.getElementById('fwd').disabled=true}});
+document.getElementById('back').addEventListener('click',()=>{if(step>1){step--;upd()}});
+upd();
+const fl=document.getElementById('float');let flOk=false,inKontakt=false;const flSet=()=>fl.classList.toggle('show',flOk&&!inKontakt);setTimeout(()=>{flOk=true;flSet()},4000);
+new IntersectionObserver(es=>{inKontakt=es[0].isIntersecting;flSet()},{threshold:.15}).observe(document.getElementById('kontakt'));
+document.getElementById('fx').addEventListener('click',()=>fl.remove());
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.go)?.scrollIntoView({behavior:'smooth'})));
+document.getElementById('form').addEventListener('submit',e=>e.preventDefault());
+}
+</script>
+</body>
+</html>
