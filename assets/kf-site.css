@@ -192,10 +192,10 @@ button{font:inherit}
 .mapgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px 56px;align-items:start}
 .map{position:relative;background:var(--bg2);border-radius:6px;padding:10px}
 .map svg{width:100%;height:auto;display:block;overflow:hidden}
-.map .st{fill:#e7eaf0;stroke:#fff;stroke-width:.6}
-.map .st.on{fill:color-mix(in srgb,var(--b) 10%,#eef1f6);stroke:color-mix(in srgb,var(--b) 55%,#fff);stroke-width:.8}
+.map .st{fill:#e7eaf0;stroke:#fff;stroke-width:1.2px;vector-effect:non-scaling-stroke}
+.map .st.on{fill:color-mix(in srgb,var(--b) 10%,#eef1f6);stroke:color-mix(in srgb,var(--b) 55%,#fff);stroke-width:1.6px;vector-effect:non-scaling-stroke}
 .map .cx circle{fill:#9aa3b2}.map .cx text{font:600 5px var(--bf);fill:#8a93a3}
-.map .arc{fill:none;stroke:color-mix(in srgb,var(--b) 55%,transparent);stroke-width:.7;stroke-dasharray:2 2}
+.map .arc{fill:none;stroke:color-mix(in srgb,var(--b) 55%,transparent);stroke-width:1.4px;stroke-dasharray:4 4;vector-effect:non-scaling-stroke}
 .map .pin{cursor:pointer}
 .map .pin rect{fill:var(--dk);transition:transform .2s}
 .map .pin.hit rect,.map .pin:hover rect{fill:var(--b)}
@@ -272,5 +272,6 @@ legend{font:800 22px/1.2 var(--hf);margin-bottom:4px;padding:0}
 .foot a{color:#b7becb;text-decoration:none;display:block;margin:4px 0}
 .foot .brand{color:#fff;font:800 22px/1.1 var(--hf);margin-bottom:10px}
 .foot .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:20px;font-size:13px}
+@media(max-width:860px){.head{grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}}
 @media(max-width:860px){.foot .cols{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.foot .cols{grid-template-columns:minmax(0,1fr)}}

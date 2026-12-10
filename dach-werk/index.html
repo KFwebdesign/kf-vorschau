@@ -6,311 +6,78 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Dach-Werk Dresden GmbH · Entwurf</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-/* VOICE a solid Dresden roofing company, practical, quick to call
-   IDEA the firm's own sign: three green bars and the slate gable from their header banner
-   PICTURE their real reference photos: Neudeckung, Schiefer, Flachdach, Hubsteiger
-   COLOUR deep green #1c3d22, logo green #4c9a3f, slate grey #2b2f2d, white
-   TYPE Archivo (sturdy, like the logo lettering) + Source Sans 3
-   LAYOUT white header with their logo, split hero with photo, stacks on phone */
-:root{--g1:#1c3d22;--g2:#4c9a3f;--g3:#e9f2e6;--sl:#2b2f2d;--ink:#1d211f;--soft:#5b625d;--line:#e2e6e2;--panel:#f4f6f3}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:120px}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0;text-wrap:balance;hyphens:auto;overflow-wrap:break-word;letter-spacing:-.01em}
-h2{font-size:clamp(30px,3.8vw,44px)}h3{font-size:21px;font-weight:700}
-p{margin:0 0 12px}
-img{max-width:100%;display:block}
-.band{padding:clamp(40px,5.5vw,88px) max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-.btn{font:700 16px Archivo,sans-serif;border:0;border-radius:3px;padding:12px 22px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
-.grn{background:var(--g2);color:#fff}
-.dark{background:var(--g1);color:#fff}
-.out{background:transparent;color:var(--g1);border:2px solid var(--g1)}
-:focus-visible{outline:3px solid var(--g2);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-
-.agency{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);padding:6px max(5vw,16px);display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;justify-content:space-between;font-size:14px}
-.agency p{margin:0;color:var(--soft)}.agency b{color:var(--ink)}
-.kfcta{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;background:#80d0f3;color:#082b41;text-decoration:none;border-radius:10px;padding:8px 16px;font:700 15px "Source Sans 3",sans-serif}
-.kfcta b{font-weight:500;font-size:14px}
-.float{position:fixed;right:18px;bottom:18px;z-index:40;width:min(340px,calc(100vw - 36px));background:#17232d;color:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .5s ease}
-.float.show{transform:none}
-.float p{margin:10px 0 12px;color:#cfd3d8;font-size:15px}
-.fhd{display:flex;align-items:center;gap:12px}
-.fhd img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid #80d0f3}
-.fhd b{display:block;font-size:16px}.fhd small{color:#9fb3c2}
-.float a{display:inline-flex;background:#80d0f3;color:#082b41;font-weight:700;border-radius:10px;padding:10px 16px;text-decoration:none}
-.float button{position:absolute;top:6px;right:8px;background:none;border:0;color:#999;font-size:22px;cursor:pointer;min-height:36px;min-width:36px}
-
-.hdr{background:#fff;padding:12px max(5vw,16px);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;border-bottom:4px solid var(--g1)}
-.logo{display:block;height:72px;aspect-ratio:374/190;background:#fff right center/auto 100% no-repeat}
-.hdr nav{display:flex;flex-wrap:wrap;gap:4px 22px}
-.hdr nav button{background:none;border:0;color:var(--sl);font:600 16px "Source Sans 3",sans-serif;padding:6px 0;cursor:pointer;min-height:36px}
-.hdr nav button:hover{color:var(--g2)}
-.hdr .tel{display:flex;flex-direction:column;align-items:flex-end;line-height:1.2}
-.hdr .tel small{color:var(--soft);font-size:13px}
-.hdr .tel a{font:800 20px Archivo,sans-serif;color:var(--g1);text-decoration:none}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:clamp(440px,60vh,620px);background:var(--g1);color:#fff}
-.hero .txt{padding:clamp(32px,5vw,72px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
-.bars{display:flex;gap:6px;margin-bottom:22px}.bars i{width:12px;height:38px;background:#2f6b33}.bars i:last-child{background:var(--g2)}
-.hero h1{font-size:clamp(36px,5vw,64px)}
-.hero h1 span{color:#9fd18f}
-.hero p{font-size:19px;max-width:46ch;margin:16px 0 24px;color:#dbe7d8}
-.hero .pic{background:#3a4a3c center/cover no-repeat;position:relative;min-height:300px}
-.hero .pic figcaption{position:absolute;left:0;bottom:0;background:rgba(0,0,0,.55);color:#fff;font-size:14px;padding:6px 12px}
-.ctas{display:flex;flex-wrap:wrap;gap:10px}
-.hero .out{color:#fff;border-color:rgba(255,255,255,.7)}
-.facts{background:var(--sl);color:#fff}
-.facts ul{max-width:1180px;margin:0 auto;padding:22px max(5vw,16px);list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px 28px}
-.facts b{display:block;font:800 26px/1.15 Archivo,sans-serif}
-.facts b i{font-style:normal;color:#9fd18f}
-.facts span{color:#b9c2bb;font-size:15px}
-@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.hero .pic{order:-1;min-height:260px}}
-@media(max-width:700px){.logo{height:56px}.hdr nav{display:none}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/kf-site.css?v=20261210d">
 </head>
 <body>
-
-<div class="agency">
-  <p><b>Entwurf für die Dach-Werk Dresden GmbH</b> · von Klass &amp; Fischer · nicht öffentlich</p>
-  <a class="kfcta" href="check/"><span>Ihr Sichtbarkeits-Check &amp; Angebot</span> <b>Platz 13 bei Google · 0 von 3 KI-Empfehlungen</b> →</a>
-</div>
-
-<main>
-<header class="hdr">
-  <span class="logo" id="logo" role="img" aria-label="DACH-WERK Dresden GmbH"></span>
-  <nav><button data-go="leistungen">Leistungen</button><button data-go="hubsteiger">Hubsteiger</button><button data-go="referenzen">Referenzen</button><button data-go="stimmen">Bewertungen</button><button data-go="kontakt">Kontakt</button></nav>
-  <div class="tel"><small>24-Stunden-Notdienst</small><a href="tel:+4915222874953">01522 2874953</a></div>
-</header>
-<section class="hero">
-  <div class="txt">
-    <div class="bars" aria-hidden="true"><i></i><i></i><i></i></div>
-    <h1>Ihr Dachdecker in Dresden. <span>Vom Schiefer bis zum Flachdach.</span></h1>
-    <p>Steildach, Flachdach, Fassade, Klempnerei und Reparaturen aus einer Hand. Mit eigenem Hubsteiger bis 24 Meter und 24-Stunden-Notdienst.</p>
-    <div class="ctas"><button class="btn grn" data-go="kontakt">Angebot anfragen</button><a class="btn out" href="tel:+4935188961081">0351 88961081</a></div>
-  </div>
-  <figure class="pic" id="heroPic" style="margin:0"><figcaption>Neudeckung Goetheallee, Dresden</figcaption></figure>
-</section>
-<div class="facts"><ul>
-  <li><b><i>24 h</i> Notdienst</b><span>Sturmschaden, Wassereinbruch, undichte Stelle</span></li>
-  <li><b>Hubsteiger <i>24 m</i></b><span>oft ganz ohne teures Gerüst</span></li>
-  <li><b>Meisterbetrieb</b><span>Dachdeckermeister Jörg Schröder, Handwerkskammer Dresden</span></li>
-  <li><b>4,3 <i>★</i> Google</b><span>„Sehr freundlich, lösungsorientiert, angemessene Preise“</span></li>
-</ul></div>
-
-<style>
-.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 48px;align-items:end;margin-bottom:28px}
-.head p{color:var(--soft);margin:0}
-.kick{font:700 13px Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--g2);margin-bottom:10px}
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.svc article{background:#fff;border:1px solid var(--line);border-top:4px solid var(--g2);display:flex;flex-direction:column}
-.svc img{aspect-ratio:4/3;object-fit:cover;width:100%;background:#dfe5de}
-.svc div{padding:16px 18px 20px}
-.svc ul{margin:8px 0 0;padding-left:18px;color:var(--soft);font-size:16px}
-.svc li{margin:2px 0}
-@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}.head{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="leistungen"><div class="wrap">
-  <div class="head"><div><div class="kick">Leistungen</div><h2>Alles rund ums Dach, aus einer Hand</h2></div><p>Für Einfamilienhäuser, Wohnanlagen, Gewerbe- und Industriebau. Vom Neubau über die Sanierung bis zur Wartung.</p></div>
-  <div class="svc" id="svc"></div>
-</div></section>
-
-<style>
-.lift{background:var(--g1);color:#fff}
-.lift .cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 56px;align-items:center}
-.lift p{color:#d3e0cf;font-size:18px}
-.lift h2 span{color:#9fd18f}
-.lift .pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.lift .pics img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#2e4a33}
-.lift ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
-.lift li{padding-left:28px;position:relative}
-.lift li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;background:var(--g2)}
-@media(max-width:820px){.lift .cols{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band lift" id="hubsteiger"><div class="wrap cols">
-  <div>
-    <div class="kick" style="color:#9fd18f">Eigener Hubsteiger</div>
-    <h2>Bis 24 Meter hoch. <span>Ohne teures Gerüst.</span></h2>
-    <p style="margin-top:16px">Mit unserem firmeneigenen Hubsteiger arbeiten wir zielgerichtet, ohne Arbeitsgerüst, Gerüstturm oder Leitertechnik. Das spart Ihnen Zeit und Geld.</p>
-    <ul><li>Reparaturen und Dachrinnenreinigung</li><li>Fachgerechtes Entfernen von Eiszapfen im Gefährdungsbereich</li><li>Hebebühne auch zum Verleih, bis 24 m Arbeitshöhe</li></ul>
-  </div>
-  <div class="pics" id="liftPics"></div>
-</div></section>
-
-<style>
-.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:210px;grid-auto-flow:dense;gap:10px}
-.gal figure{margin:0;position:relative;overflow:hidden;background:#dfe5de}
-.gal figure.w{grid-column:span 2}.gal figure.t{grid-row:span 2}
-.gal img{width:100%;height:100%;object-fit:cover}
-.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 8px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;font-size:14px;font-weight:600}
-@media(max-width:800px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}}
-</style>
-<section class="band" id="referenzen" style="background:var(--panel)"><div class="wrap">
-  <div class="head"><div><div class="kick">Referenzen</div><h2>Aus unserer Arbeit in Dresden und Umgebung</h2></div><p>Schiefer, Neudeckung, Flachdach, Gauben und Klempnerarbeiten: eine Auswahl unserer Projekte.</p></div>
-  <div class="gal" id="gal"></div>
-</div></section>
-
-<style>
-.revhead{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:end;justify-content:space-between;margin-bottom:24px}
-.gscore{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px}
-.gscore b{font:800 28px/1 Archivo,sans-serif}
-.gscore .st{color:#f5b301;letter-spacing:2px}
-.marq{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.track{display:flex;gap:16px;width:max-content;animation:run 42s linear infinite}
-.marq:hover .track{animation-play-state:paused}
-@keyframes run{to{transform:translateX(calc(-50% - 8px))}}
-.rv{width:350px;flex:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px}
-.rv .who{display:flex;align-items:center;gap:10px}
-.rv .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;flex:none}
-.rv .who b{display:block;line-height:1.2}.rv .who small{color:var(--soft)}
-.rv .st{color:#f5b301;letter-spacing:2px;margin:10px 0 6px}
-.rv p{margin:0;font-size:15px;display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden}
-@media(prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto}}
-</style>
-<section class="band" id="stimmen"><div class="wrap">
-  <div class="revhead"><div><div class="kick">Bewertungen</div><h2>Das sagen unsere Kunden</h2><p style="color:var(--soft);margin:8px 0 0">Echte Bewertungen von Google</p></div><div class="gscore"><b>4,3</b><span class="st">★★★★☆</span><span style="color:var(--soft);font-size:14px">6 Bewertungen<br>auf Google</span></div></div>
-</div>
-<div class="marq"><div class="track" id="revs"></div></div>
-</section>
-
-<style>
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:0;margin:0;counter-reset:s}
-.steps li{list-style:none;position:relative;padding:22px 20px 22px 70px;background:#fff;border:1px solid var(--line)}
-.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:36px;height:36px;background:var(--g2);color:#fff;font:800 19px/36px Archivo,sans-serif;text-align:center}
-.steps p{color:var(--soft);margin:4px 0 0}
-.faq details{border-bottom:1px solid var(--line);padding:14px 0}
-.faq summary{font-weight:600;cursor:pointer;font-size:18px}
-.faq details p{color:var(--soft);margin:8px 0 0}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 48px;margin-top:56px}
-@media(max-width:800px){.steps,.two{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" style="background:var(--panel)"><div class="wrap">
-  <div class="kick">Ablauf</div><h2 style="margin-bottom:24px">So läuft es ab</h2>
-  <ol class="steps">
-    <li><h3>Anruf oder Anfrage</h3><p>Sie schildern kurz, worum es geht. Im Notfall erreichen Sie uns rund um die Uhr.</p></li>
-    <li><h3>Besichtigung und Angebot</h3><p>Wir sehen uns das Dach vor Ort an und erstellen ein klares Angebot.</p></li>
-    <li><h3>Ausführung</h3><p>Fachgerecht und termintreu, wo es passt mit dem eigenen Hubsteiger statt Gerüst.</p></li>
-  </ol>
-  <div class="two faq"><h2>Häufige Fragen</h2><div id="faq"></div></div>
-</div></section>
-
-<style>
-.contact{background:var(--sl);color:#fff}
-.contact .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 56px}
-.contact p,.contact dd{color:#cbd2cc}
-.contact dl{margin:20px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
-.contact dt{font-weight:600}.contact dd{margin:0}
-.contact a{color:#fff}
-form{display:grid;gap:12px;background:#fff;color:var(--ink);padding:24px}
-.prog{height:6px;background:#eee;overflow:hidden}.prog i{display:block;height:100%;width:25%;background:var(--g2);transition:width .3s}
-.stepno{margin:0;font-size:14px;color:var(--soft)}
-fieldset{border:0;padding:0;margin:0;display:none;gap:12px}fieldset.on{display:grid}
-legend{font:800 23px Archivo,sans-serif;margin-bottom:6px}
-.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.tiles button{font:600 15px "Source Sans 3",sans-serif;text-align:left;padding:14px;border:1.5px solid #d6dbd6;background:#fff;color:var(--ink);cursor:pointer;min-height:48px}
-.tiles button[aria-pressed=true]{border-color:var(--g2);background:var(--g3)}
-.nav{display:flex;justify-content:space-between;gap:10px}
-.back{background:#eee;color:var(--ink)}
-form label{display:grid;gap:4px;font-size:14px;font-weight:600}
-input,textarea{font:16px "Source Sans 3",sans-serif;padding:10px 12px;border:1px solid #ccc;border-radius:3px;width:100%}
-#sent{grid-column:1/-1;margin:0;font-weight:600;color:var(--g1)}
-footer{background:#161917;color:#9aa39c;font-size:14px;padding:18px max(5vw,16px)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-@media(max-width:800px){.contact .cols{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:420px){.tiles{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band contact" id="kontakt"><div class="wrap cols">
-  <div>
-    <div class="kick" style="color:#9fd18f">Kontakt</div>
-    <h2>Sprechen wir über Ihr Dach</h2>
-    <p style="margin-top:14px">Rufen Sie an oder schreiben Sie uns. Wir melden uns schnell zurück und vereinbaren einen Termin vor Ort.</p>
-    <dl>
-      <dt>Büro</dt><dd><a href="tel:+4935188961081">0351 88961081</a></dd>
-      <dt>Notdienst</dt><dd><a href="tel:+4915222874953">01522 2874953</a> (24 Std.)</dd>
-      <dt>E-Mail</dt><dd>info@dachwerk-dresden.com</dd>
-      <dt>Adresse</dt><dd>Zeiss-Abbe-Str. 8, 01108 Dresden</dd>
-      <dt>Geschäftsführer</dt><dd>Dachdeckermeister Jörg Schröder</dd>
-    </dl>
-  </div>
-  <form id="form" novalidate>
-    <div class="prog"><i id="bar"></i></div>
-    <p class="stepno" id="stepno">Schritt 1 von 4</p>
-    <fieldset class="st on" data-s="1"><legend>Was steht an?</legend><div class="tiles">
-      <button type="button">Steildach</button><button type="button">Flachdach</button><button type="button">Fassade</button><button type="button">Klempnerei</button><button type="button">Reparatur</button><button type="button">Velux-Fenster</button></div></fieldset>
-    <fieldset class="st" data-s="2"><legend>Um welches Gebäude geht es?</legend><div class="tiles">
-      <button type="button">Einfamilienhaus</button><button type="button">Mehrfamilienhaus</button><button type="button">Wohnanlage oder Hausverwaltung</button><button type="button">Gewerbe oder Industrie</button></div>
-      <label>Ungefähre Dachfläche<input id="f-qm" inputmode="numeric" placeholder="z. B. 120 m²"></label></fieldset>
-    <fieldset class="st" data-s="3"><legend>Wo und wann?</legend>
-      <label>Postleitzahl oder Ort<input id="f-ort" placeholder="z. B. 01108 Dresden"></label>
-      <div class="tiles"><button type="button">So schnell wie möglich</button><button type="button">In 1 bis 3 Monaten</button><button type="button">Später, nur Angebot</button></div></fieldset>
-    <fieldset class="st" data-s="4"><legend>Wie erreichen wir Sie?</legend>
-      <label>Name<input id="f-name" autocomplete="name"></label>
-      <label>Telefon<input id="f-tel" type="tel" autocomplete="tel"></label>
-      <label>E-Mail<input id="f-mail" type="email" autocomplete="email"></label>
-      <label>Foto vom Dach (optional)<input id="f-foto" type="file" accept="image/*"></label></fieldset>
-    <div class="nav"><button type="button" class="btn back" id="back" hidden>Zurück</button><button type="button" class="btn grn" id="fwd">Weiter</button></div>
-    <p id="sent" hidden>Demo-Entwurf: In dieser Vorschau wird keine Anfrage verschickt. In der fertigen Website landet sie direkt bei Ihnen im Postfach.</p>
-  </form>
-</div></section>
-<footer><div class="wrap"><span>© Dach-Werk Dresden GmbH · Zeiss-Abbe-Str. 8 · 01108 Dresden</span><span>Impressum · Datenschutz</span><span>Demo-Entwurf von Klass &amp; Fischer</span></div></footer>
-</main>
-<aside class="float" id="float" aria-label="Hinweis"><button type="button" id="fx" aria-label="Schließen">×</button><div class="fhd"><img src="../assets/img/soeren-portrait.webp" alt=""><span><b>Sören Fischer</b><small>Klass &amp; Fischer</small></span></div><p>Hallo Herr Schröder, ich habe Ihnen ein Angebot und einen kurzen Sichtbarkeits-Check vorbereitet: Bei Google stehen Sie auf Platz 13, ChatGPT, Perplexity und Claude empfehlen Sie noch nicht.</p><a href="check/">Check und Angebot ansehen →</a></aside>
-
+<noscript>Bitte JavaScript aktivieren, um den Entwurf zu sehen.</noscript>
+<script src="../assets/kf-stock.js?v=20261210d"></script>
+<script src="../assets/kf-map.js?v=20261210d"></script>
 <script>
-{
-const B='https://www.dachwerk-dresden.com/s/';
-const I=n=>B+'cc_images/cache_'+n+'.jpg?t=1550648531';
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-document.getElementById('logo').style.backgroundImage=`url("${B}img/emotionheader.jpg")`;
-document.getElementById('heroPic').style.backgroundImage=`url("${I(72700203)}")`;
-
-const svc=[
- ['Steildach','72700210',['Sanierung und Neubau','Biberschwanz, Schiefer, Faserzement, Falzziegel','Schindeln, Betondachsteine, Schornsteinbau','Dachfenstereinbau und RWA-Anlagen']],
- ['Flachdach','72700205',['Abbruch und Neudichtung','Kunststoff-, Bitumen- und Flüssigabdichtung','Dachbelichtung, Absturzsicherung','Lecksuche mit visuellem Ortungssystem']],
- ['Fassade','72700197',['Fassadenverkleidungen in Schiefer','Faserzement, Holz und Ziegel','Schiefergiebel am Einfamilienhaus']],
- ['Klempnerei','72700215',['Verblechungen in Titanzink, Kupfer, Aluminium','Dachrinnen und Fallrohre','Ornamentverkleidungen im Denkmalschutz']],
- ['Reparatur und Wartung','72700208',['24-Stunden-Notdienst','Kleinstreparaturen und Dachreinigung','Wartungsverträge für Steil- und Flachdach','Gutachten für Hausverwaltungen und Versicherungen']],
- ['Holz und Gauben','72700200',['Nachträglicher Einbau von Dachgauben','Abbund und Montage von Vordächern','Carports in Holz']]];
-document.getElementById('svc').innerHTML=svc.map(([t,im,l])=>`<article><img loading="lazy" src="${I(im)}" alt="${esc(t)}"><div><h3>${t}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></article>`).join('');
-
-document.getElementById('liftPics').innerHTML=[['72700206','Dachrinnenreinigung mit dem Hubsteiger'],['72700207','Reparaturarbeiten mit dem Hubsteiger']].map(([n,a])=>`<img loading="lazy" src="${I(n)}" alt="${a}">`).join('');
-
-const gal=[['72700209','Schiefergiebel, Einfamilienhaus Dresden','t'],['72700198','Einfamilienhaus, Dresden Weißer Hirsch','w'],['72700212','Neudeckung MFH Meißen',''],['72700201','Vordach Dresden',''],['72700202','Dachdecker- und Zimmererarbeiten, Dresden','t'],['72700214','Neudeckung EFH und Gaststätte, Dresden','w'],['72700204','Carport, Dresden Bannewitz',''],['72700211','Neudeckung EFH Dresden','']];
-document.getElementById('gal').innerHTML=gal.map(([n,c,k])=>`<figure class="${k}"><img loading="lazy" src="${I(n)}" alt="${esc(c)}"><figcaption>${esc(c)}</figcaption></figure>`).join('');
-
-const revs=[
- ['Familie Demuth','vor 2 Monaten','Absolut empfehlenswert! Ein professionelles Team aus erfahrenen Handwerkern und motivierten Lehrlingen, das kurzfristig für einen plötzlich ausgefallenen Vertragspartner eingesprungen ist und trotzdem schnell vor Ort war. Die sehr umfangreiche und anspruchsvolle Dachsanierung (…) wurde hervorragend ausgeführt.'],
- ['Bratislav Metulski','vor 2 Monaten','Ich hatte nicht immer gute Erfahrungen mit regionalen Handwerker, aber DACH-WERK hat mich überzeugt. (…) sehr freundlich, lösungsorientiert, angemessene Preise für eine sehr gute Arbeit. Gerne wieder!'],
- ['Tino Priebe','vor 2 Monaten','Super Service, ich hatte einen Wassereinbruch im Dach und mir wurde sofort geholfen. Die Arbeiten wurden zuverlässig, schnell und zu meiner vollsten Zufriedenheit erledigt. Jederzeit wieder'],
- ['Tom Schoebe','vor 2 Jahren','Wir sind mit der Dienstleistung rund ums Dach sehr zufrieden. Sturmschäden und Dachrinnenreparatur am Mietshaus wurden sehr schnell eingeplant und durchgeführt. (…) Ich kann die Firma nur empfehlen. Gute Handwerker und Ausbilder.'],
- ['philipp','vor 2 Jahren','Eine wirklich gute Arbeit was ihr da geleistet habt, ich bin sehr zufrieden die Mitarbeiter der Firma sind auch alle super (…) und round about ist der Service TOP ! Nur weiter zu Empfehlen']];
-const cols=['#1c3d22','#4c9a3f','#2b2f2d','#6f8f63'];
-const card=([n,w,t],i)=>`<article class="rv"><div class="who"><span class="av" style="background:${cols[i%4]}">${esc(n[0].toUpperCase())}</span><span><b>${esc(n)}</b><small>${w} · Google</small></span></div><div class="st" aria-label="5 von 5 Sternen">★★★★★</div><p>${esc(t)}</p></article>`;
-const once=revs.map(card).join('');
-document.getElementById('revs').innerHTML=once+once.replace(/<article class="rv"/g,'<article class="rv" aria-hidden="true"');
-
-const faq=[
- ['Haben Sie einen Notdienst?','Ja. Unser 24-Stunden-Notdienst ist unter 01522 2874953 erreichbar, zum Beispiel bei Sturmschaden oder Wassereinbruch.'],
- ['Brauche ich für die Reparatur ein Gerüst?','Oft nicht. Mit unserem firmeneigenen Hubsteiger erreichen wir bis 24 Meter Arbeitshöhe, ohne teure Arbeitsgerüste, Gerüsttürme oder Leitertechnik.'],
- ['Kümmern Sie sich auch um Velux-Fenster?','Ja. Wir wechseln Dichtungs- und Lüftungsbänder, Scheibendichtungen und Verglasung und reinigen und stellen Fenster und Eindeckrahmen ein.'],
- ['Arbeiten Sie auch für Hausverwaltungen und Gewerbe?','Ja. Wir arbeiten für Wohnanlagen, Gewerbe- und Industriebau, bieten Wartungsverträge an und erstellen Gutachten für Hausverwaltungen und Versicherungen.']];
-document.getElementById('faq').innerHTML=faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
-
-let step=1;const N=4;
-const upd=()=>{document.querySelectorAll('fieldset.st').forEach(f=>f.classList.toggle('on',+f.dataset.s===step));document.getElementById('bar').style.width=(step/N*100)+'%';document.getElementById('stepno').textContent='Schritt '+step+' von '+N;document.getElementById('back').hidden=step===1;document.getElementById('fwd').textContent=step===N?'Anfrage senden':'Weiter'};
-document.querySelectorAll('.tiles').forEach(t=>t.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;t.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(step<3&&t.closest('fieldset').dataset.s<3)setTimeout(()=>{step++;upd()},250)}));
-document.getElementById('fwd').addEventListener('click',()=>{if(step<N){step++;upd()}else{document.getElementById('sent').hidden=false;document.getElementById('fwd').disabled=true}});
-document.getElementById('back').addEventListener('click',()=>{if(step>1){step--;upd()}});
-upd();
-const fl=document.getElementById('float');let flOk=false,inKontakt=false;const flSet=()=>fl.classList.toggle('show',flOk&&!inKontakt);setTimeout(()=>{flOk=true;flSet()},4000);
-new IntersectionObserver(es=>{inKontakt=es[0].isIntersecting;flSet()},{threshold:.15}).observe(document.getElementById('kontakt'));
-document.getElementById('fx').addEventListener('click',()=>fl.remove());
-document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.go)?.scrollIntoView({behavior:'smooth'})));
-document.getElementById('form').addEventListener('submit',e=>e.preventDefault());
-}
+(()=>{
+const I=n=>'https://www.dachwerk-dresden.com/s/cc_images/cache_'+n+'.jpg?t=1550648531';
+window.SITE={
+ firma:"Dach-Werk Dresden GmbH",
+ theme:{brand:"#4c9a3f",accent:"#9fd18f",onBrand:"#fff",onAccent:"#1c3d22",dark:"#1c3d22",dark2:"#2b2f2d",light:"#f4f6f3",headFont:"Archivo",bodyFont:"Source Sans 3"},
+ logo:{text:"DACH-WERK",sub:"Dresden GmbH"},
+ contact:{tel:"01522 2874953",telHref:"+4915222874953",mobil:"0351 88961081",email:"info@dachwerk-dresden.com",adresse:"Zeiss-Abbe-Str. 8, 01108 Dresden",inhaber:"Geschäftsführer: Dachdeckermeister Jörg Schröder"},
+ kf:{bar:"Platz 13 bei Google · 0 von 3 KI-Empfehlungen",float:"Hallo Herr Schröder, ich habe Ihnen ein Angebot und einen kurzen Sichtbarkeits-Check vorbereitet: Bei Google stehen Sie auf Platz 13, ChatGPT, Perplexity und Claude empfehlen Sie noch nicht."},
+ nav:[["Leistungen","leistungen"],["Hubsteiger","ueber"],["Referenzen","referenzen"],["Bewertungen","stimmen"],["Einsatzgebiet","gebiet"]],
+ hero:{img:I(72700203),kicker:"Meisterbetrieb in Dresden · 24-Stunden-Notdienst",h1:["Ihr Dachdecker in Dresden.","Vom Schiefer bis zum Flachdach."],text:"Steildach, Flachdach, Fassade, Klempnerei und Reparaturen aus einer Hand. Mit eigenem Hubsteiger bis 24 Meter und 24-Stunden-Notdienst.",cta:"Angebot anfragen"},
+ stats:[["<em>24 h</em> Notdienst","Sturmschaden, Wassereinbruch, undichte Stelle"],["Hubsteiger <em>24 m</em>","oft ganz ohne teures Gerüst"],["Meisterbetrieb","Dachdeckermeister Jörg Schröder, Handwerkskammer Dresden"],["<em>4,3</em> ★ Google","6 Bewertungen auf Google"]],
+ ticker:["Steildach","Flachdach","Schiefer","Fassade","Klempnerei","Dachrinnen","Gauben","Velux-Fenster","Hubsteiger","Notdienst"],
+ leistungen:{kick:"Leistungen",title:["Alles rund ums Dach,","aus einer Hand","."],text:"Für Einfamilienhäuser, Wohnanlagen, Gewerbe- und Industriebau. Vom Neubau über die Sanierung bis zur Wartung. Tippen Sie auf eine Kachel, dann geht es direkt zur Anfrage.",
+  items:[
+   {t:"Steildach",d:"Sanierung und Neubau, Schornsteinbau, Dachfenstereinbau und RWA-Anlagen.",img:I(72700210),tags:["Biberschwanz","Schiefer","Faserzement","Falzziegel","Schindeln","Betondachsteine"]},
+   {t:"Flachdach",d:"Abbruch und Neudichtung mit Kunststoff-, Bitumen- und Flüssigabdichtung. Dachbelichtung, Absturzsicherung, Lecksuche mit visuellem Ortungssystem.",img:I(72700205)},
+   {t:"Fassade",d:"Fassadenverkleidungen in Schiefer, Faserzement, Holz und Ziegel.",img:I(72700197)},
+   {t:"Klempnerei",d:"Verblechungen in Titanzink, Kupfer und Aluminium, Dachrinnen und Fallrohre, Ornamentverkleidungen im Denkmalschutz.",img:I(72700215)},
+   {t:"Reparatur und Wartung",d:"24-Stunden-Notdienst, Kleinstreparaturen und Dachreinigung, Wartungsverträge, Gutachten für Hausverwaltungen und Versicherungen.",img:I(72700208),form:"Reparatur"},
+   {t:"Holz und Gauben",d:"Nachträglicher Einbau von Dachgauben, Abbund und Montage von Vordächern, Carports in Holz.",img:I(72700200),form:"Steildach"}]},
+ about:{kick:"Eigener Hubsteiger",title:["Bis 24 Meter hoch.","Ohne teures Gerüst","."],img:I(72700206),alt:"Dachrinnenreinigung mit dem Hubsteiger",caption:"Dachrinnenreinigung mit dem Hubsteiger",badge:["24 m","Arbeitshöhe"],
+  text:"Mit unserem firmeneigenen Hubsteiger arbeiten wir zielgerichtet, ohne Arbeitsgerüst, Gerüstturm oder Leitertechnik. Das spart Ihnen Zeit und Geld.",
+  points:[["Reparaturen und Dachrinnenreinigung","Direkt von der Hebebühne aus, ohne Gerüst.","tool"],["Eiszapfen entfernen","Fachgerecht im Gefährdungsbereich.","shield"],["Hebebühne zum Verleih","Bis 24 m Arbeitshöhe.","crane"]]},
+ steps:[{t:"Anruf oder Anfrage",d:"Sie schildern kurz, worum es geht. Im Notfall erreichen Sie uns rund um die Uhr.",img:"stock:ZzZouwiQWV0"},{t:"Besichtigung und Angebot",d:"Wir sehen uns das Dach vor Ort an und erstellen ein klares Angebot.",img:"stock:6uNBAv7_7Qc"},{t:"Ausführung",d:"Fachgerecht und termintreu, wo es passt mit dem eigenen Hubsteiger statt Gerüst.",img:I(72700207)}],
+ stepsTitle:["So läuft","es ab","."],
+ gallery:{kick:"Referenzen",title:["Aus unserer Arbeit in","Dresden und Umgebung","."],text:"Schiefer, Neudeckung, Flachdach, Gauben und Klempnerarbeiten: eine Auswahl unserer Projekte.",
+  items:[
+   {img:I(72700209),cap:"Schiefergiebel, Einfamilienhaus Dresden",k:"t"},
+   {img:I(72700198),cap:"Einfamilienhaus, Dresden Weißer Hirsch",k:"w"},
+   {img:I(72700212),cap:"Neudeckung MFH Meißen"},
+   {img:I(72700201),cap:"Vordach Dresden"},
+   {img:I(72700202),cap:"Dachdecker- und Zimmererarbeiten, Dresden",k:"t"},
+   {img:I(72700214),cap:"Neudeckung EFH und Gaststätte, Dresden",k:"w"},
+   {img:I(72700204),cap:"Carport, Dresden Bannewitz"},
+   {img:I(72700211),cap:"Neudeckung EFH Dresden"},
+   {img:I(72700203),cap:"Neudeckung Goetheallee, Dresden",k:"w"}]},
+ band:{t:"24-Stunden-Notdienst",d:"Sturmschaden, Wassereinbruch, undichte Stelle: Wir sind rund um die Uhr erreichbar.",tel:true},
+ reviews:{score:"4,3",count:6,title:["Das sagen","unsere Kunden","."],items:[
+  {n:"Familie Demuth",w:"vor 2 Monaten",t:"Absolut empfehlenswert! Ein professionelles Team aus erfahrenen Handwerkern und motivierten Lehrlingen, das kurzfristig für einen plötzlich ausgefallenen Vertragspartner eingesprungen ist und trotzdem schnell vor Ort war. Die sehr umfangreiche und anspruchsvolle Dachsanierung (…) wurde hervorragend ausgeführt."},
+  {n:"Bratislav Metulski",w:"vor 2 Monaten",t:"Ich hatte nicht immer gute Erfahrungen mit regionalen Handwerker, aber DACH-WERK hat mich überzeugt. (…) sehr freundlich, lösungsorientiert, angemessene Preise für eine sehr gute Arbeit. Gerne wieder!"},
+  {n:"Tino Priebe",w:"vor 2 Monaten",t:"Super Service, ich hatte einen Wassereinbruch im Dach und mir wurde sofort geholfen. Die Arbeiten wurden zuverlässig, schnell und zu meiner vollsten Zufriedenheit erledigt. Jederzeit wieder"},
+  {n:"Tom Schoebe",w:"vor 2 Jahren",t:"Wir sind mit der Dienstleistung rund ums Dach sehr zufrieden. Sturmschäden und Dachrinnenreparatur am Mietshaus wurden sehr schnell eingeplant und durchgeführt. (…) Ich kann die Firma nur empfehlen. Gute Handwerker und Ausbilder."},
+  {n:"philipp",w:"vor 2 Jahren",t:"Eine wirklich gute Arbeit was ihr da geleistet habt, ich bin sehr zufrieden die Mitarbeiter der Firma sind auch alle super (…) und round about ist der Service TOP ! Nur weiter zu Empfehlen"}]},
+ map:{title:["Ihr Dachdecker in","Dresden und Umgebung","."],text:"Unser Betrieb sitzt in der Zeiss-Abbe-Straße im Dresdner Norden. Auf der Karte: eine Auswahl unserer Projekte.",focus:"DE-SN",
+  hq:{name:"Dresden",label:"Dach-Werk, Dresden",addr:"Zeiss-Abbe-Str. 8, 01108 Dresden",lon:13.80,lat:51.15,img:I(72700210)},
+  pins:[
+   {name:"Weißer Hirsch",sub:"Einfamilienhaus, Dresden",lon:13.832,lat:51.062},
+   {name:"Meißen",sub:"Neudeckung Mehrfamilienhaus",lon:13.473,lat:51.163},
+   {name:"Bannewitz",sub:"Carport, Dresden Bannewitz",lon:13.717,lat:50.996}],
+  context:[["Leipzig",12.374,51.34],["Chemnitz",12.92,50.83],["Zwickau",12.49,50.72],["Görlitz",14.99,51.15]],placeholder:"z. B. Meißen"},
+ faq:[
+  ["Haben Sie einen Notdienst?","Ja. Unser 24-Stunden-Notdienst ist unter 01522 2874953 erreichbar, zum Beispiel bei Sturmschaden oder Wassereinbruch."],
+  ["Brauche ich für die Reparatur ein Gerüst?","Oft nicht. Mit unserem firmeneigenen Hubsteiger erreichen wir bis 24 Meter Arbeitshöhe, ohne teure Arbeitsgerüste, Gerüsttürme oder Leitertechnik."],
+  ["Kann ich den Hubsteiger mieten?","Ja, die Hebebühne gibt es auch zum Verleih, bis 24 m Arbeitshöhe."],
+  ["Kümmern Sie sich auch um Velux-Fenster?","Ja. Wir wechseln Dichtungs- und Lüftungsbänder, Scheibendichtungen und Verglasung und reinigen und stellen Fenster und Eindeckrahmen ein."],
+  ["Arbeiten Sie auch für Hausverwaltungen und Gewerbe?","Ja. Wir arbeiten für Wohnanlagen, Gewerbe- und Industriebau, bieten Wartungsverträge an und erstellen Gutachten für Hausverwaltungen und Versicherungen."],
+  ["Wie erreiche ich Sie?","Büro 0351 88961081, Notdienst 01522 2874953 (24 Std.), E-Mail info@dachwerk-dresden.com. Adresse: Zeiss-Abbe-Str. 8, 01108 Dresden."]],
+ form:{heroTitle:"Was steht an?",title:["Sprechen wir","über Ihr Dach."],text:"Rufen Sie an oder schreiben Sie uns. Wir melden uns schnell zurück und vereinbaren einen Termin vor Ort.",note:"Unverbindlich anfragen. Wir melden uns schnell zurück.",checks:["24-Stunden-Notdienst","Besichtigung vor Ort","Hubsteiger statt Gerüst, wo es passt"],plz:"z. B. 01108 Dresden",
+  items:[{t:"Steildach",img:I(72700210)},{t:"Flachdach",img:I(72700205)},{t:"Reparatur",img:I(72700208)},{t:"Klempnerei",img:I(72700215)},{t:"Fassade",img:I(72700197)},{t:"Velux-Fenster",img:"stock:Xax5c84vb0U"}],
+  building:["Einfamilienhaus","Mehrfamilienhaus","Wohnanlage oder Hausverwaltung","Gewerbe oder Industrie"]},
+ stockNote:true
+};
+})();
 </script>
+<script src="../assets/kf-site.js?v=20261210d"></script>
 </body>
 </html>

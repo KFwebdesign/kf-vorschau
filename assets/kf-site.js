@@ -52,8 +52,8 @@ out.push(`<main id="start"><section class="hero" style="${bg(H.img,2000)}"><div 
 ${H.kicker?`<div class="pill"><i></i>${esc(H.kicker)}</div>`:''}
 <h1>${esc(H.h1[0])}<em>${esc(H.h1[1])}</em></h1>
 <p class="lead">${esc(H.text)}</p>
-<div class="ctas"><a class="btn pri" href="#anfrage">${esc(H.cta||'Kostenloses Angebot anfragen')} ${I.arrow}</a>${telBtn()}</div>${rate}</div>
-${formItems.length?`<div class="qcard"><h2>${esc((S.form&&S.form.heroTitle)||'Was steht an?')}</h2><p>Tippen Sie an, in einer Minute zur unverbindlichen Anfrage.</p><div class="qtiles">${formItems.slice(0,4).map((f,i)=>`<button class="qt" type="button" data-pick="${i}" style="${bg(f.img,500)}"><span>${esc(f.t)}</span></button>`).join('')}</div><p class="qnote"><i></i>${esc((S.form&&S.form.note)||'Kostenlos und unverbindlich. Wir melden uns schnellstmöglich.')}</p></div>`:''}
+<div class="ctas"><a class="btn pri" href="#anfrage">${esc(H.cta||'Angebot anfragen')} ${I.arrow}</a>${telBtn()}</div>${rate}</div>
+${formItems.length?`<div class="qcard"><h2>${esc((S.form&&S.form.heroTitle)||'Was steht an?')}</h2><p>Tippen Sie an, in einer Minute zur unverbindlichen Anfrage.</p><div class="qtiles">${formItems.slice(0,4).map((f,i)=>`<button class="qt" type="button" data-pick="${i}" style="${bg(f.img,500)}"><span>${esc(f.t)}</span></button>`).join('')}</div><p class="qnote"><i></i>${esc((S.form&&S.form.note)||'Unverbindlich anfragen. Wir melden uns schnell zurück.')}</p></div>`:''}
 </div></section>`);
 
 /* Kennzahlen + Laufband */
@@ -92,7 +92,7 @@ const R=S.reviews;
 if(R&&R.items&&R.items.length){const cols=['var(--b)','var(--dk)','#6b7280','color-mix(in srgb,var(--b) 70%,#000)'];
 const card=(v,i)=>`<article class="rv"><div class="st" aria-label="${v.s||5} von 5 Sternen">${'★'.repeat(v.s||5)}</div><p>„${esc(v.t)}“</p><div class="who"><span class="av" style="background:${cols[i%4]}">${esc((v.n||'?')[0].toUpperCase())}</span><span><b>${esc(v.n)}</b><small>${esc(v.w||'')}${v.w?' · ':''}${esc(v.src||'Google')}</small></span></div></article>`;
 const many=R.items.length>=4;const once=R.items.map(card).join('');
-out.push(`<section class="sec alt" id="stimmen"><div class="wrap"><div class="revtop"><div><div class="kick">Bewertungen</div><h2>${h2(R.title||['Das sagen','unsere Kunden','.'])}</h2></div>${R.score?`<div class="gbox"><img src="../assets/img/google.webp" alt="Google"><b>${esc(R.score)}</b><span><span class="st">★★★★★</span><small>${esc(R.count)} Bewertungen auf Google</small></span></div>`:''}</div>
+out.push(`<section class="sec alt" id="stimmen"><div class="wrap"><div class="revtop"><div><div class="kick">Bewertungen</div><h2>${h2(R.title||['Das sagen','unsere Kunden','.'])}</h2></div>${R.score?`<div class="gbox"><img src="../assets/img/google.webp" alt="Google"><b>${esc(R.score)}</b><span><span class="st">${'★'.repeat(Math.round(parseFloat(String(R.score).replace(',','.'))))}</span><small>${esc(R.count)} Bewertungen auf Google</small></span></div>`:''}</div>
 ${many?'':`<div class="rvgrid">${once}</div>`}</div>${many?`<div class="marq"><div class="track">${once}${once.replace(/<article class="rv"/g,'<article class="rv" aria-hidden="true"')}</div></div>`:''}</section>`)}
 
 /* Einsatzgebiet */
@@ -106,8 +106,8 @@ if(S.faq)out.push(`<section class="sec alt" id="fragen"><div class="wrap"><div c
 
 /* Anfrage */
 const F=S.form||{};
-out.push(`<section class="sec req" id="anfrage" style="${bg(F.bg||H.img,1800)}"><div class="wrap"><div><div class="kick">Anfrage</div><h2>${esc((F.title||['Ihr Angebot.','Kostenlos und unverbindlich.'])[0])}<em>${esc((F.title||['','Kostenlos und unverbindlich.'])[1])}</em></h2><p class="lead" style="margin-top:18px">${esc(F.text||'Ein paar Angaben reichen. Wir melden uns, schauen uns das Dach an und schicken Ihnen ein Angebot.')}</p>
-<ul class="checks">${(F.checks||['Kostenlose Beratung vor Ort','Schnelle Rückmeldung','Ein Ansprechpartner von Anfang bis Ende']).map(c=>`<li>${esc(c)}</li>`).join('')}</ul>
+out.push(`<section class="sec req" id="anfrage" style="${bg(F.bg||H.img,1800)}"><div class="wrap"><div><div class="kick">Anfrage</div><h2>${esc((F.title||['Ihr Angebot.','Unverbindlich anfragen.'])[0])}<em>${esc((F.title||['','Unverbindlich anfragen.'])[1])}</em></h2><p class="lead" style="margin-top:18px">${esc(F.text||'Ein paar Angaben reichen. Wir melden uns, schauen uns das Dach an und schicken Ihnen ein Angebot.')}</p>
+<ul class="checks">${(F.checks||['Unverbindliche Anfrage','Schnelle Rückmeldung','Ein Ansprechpartner von Anfang bis Ende']).map(c=>`<li>${esc(c)}</li>`).join('')}</ul>
 <div class="ctas">${telBtn()}${C.email?`<a class="btn ghost" href="mailto:${esc(C.email)}">${I.mail}${esc(C.email)}</a>`:''}</div></div>
 <form class="fcard" id="form" novalidate><div class="prog"><i class="on"></i><i></i><i></i><i></i></div>
 <fieldset class="on" data-s="1"><legend>1. Was steht an?</legend><p class="hint">Mehrfachauswahl möglich.</p><div class="ftiles">${formItems.map((f,i)=>`<button type="button" class="ft" data-i="${i}" aria-pressed="false"><span style="${bg(f.img,400)}"></span><b>${esc(f.t)}</b></button>`).join('')}</div></fieldset>
@@ -154,22 +154,22 @@ addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==
 /* Karte */
 if(M&&window.KF_MAP){const K=window.KF_MAP,xy=K.xy,focus=M.focus||'DE-SN';
 const pts=[M.hq,...(M.pins||[])].map(p=>xy(p.lon,p.lat));
-let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;for(const m of K.states.find(s=>s.id===focus).d.matchAll(/(-?[\d.]+),(-?[\d.]+)/g)){const x=+m[1],y=+m[2];x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}
+let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;if(M.zoom==='pins'){pts.forEach(([x,y])=>{x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)});const cx=(x0+x1)/2,cy=(y0+y1)/2,w=Math.max(x1-x0,M.minSpan||28)*1.5,h=Math.max(y1-y0,(M.minSpan||28)*.7)*1.5;x0=cx-w/2;x1=cx+w/2;y0=cy-h/2;y1=cy+h/2}else for(const m of K.states.find(s=>s.id===focus).d.matchAll(/(-?[\d.]+),(-?[\d.]+)/g)){const x=+m[1],y=+m[2];x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}
 pts.forEach(([x,y])=>{x0=Math.min(x0,x-8);x1=Math.max(x1,x+34);y0=Math.min(y0,y-8);y1=Math.max(y1,y+8)});
 x1+=(x1-x0)*.12;
-const pad=6;x0-=pad;y0-=pad;x1+=pad;y1+=pad;
+let ks=Math.min(1,(x1-x0)/185);const pad=6*ks;x0-=pad;y0-=pad;x1+=pad;y1+=pad;
 const [hx,hy]=xy(M.hq.lon,M.hq.lat);
-const ctx=(M.context||[['Leipzig',12.374,51.34],['Chemnitz',12.92,50.83],['Zwickau',12.49,50.72],['Bautzen',14.42,51.18],['Görlitz',14.99,51.15]]).map(([n,lo,la])=>{const[x,y]=xy(lo,la);return`<g class="cx" transform="translate(${x.toFixed(1)},${y.toFixed(1)})"><circle r="1.3"/><text x="3" y="1.8">${esc(n)}</text></g>`}).join('');
-const pinSvg=(p,i)=>{const[x,y]=xy(p.lon,p.lat);return`<g class="pin" data-pin="${i}" transform="translate(${x.toFixed(1)},${y.toFixed(1)})"><rect x="-2.2" y="-2.2" width="4.4" height="4.4" transform="rotate(45)"/><text x="4.5" y="2.2">${esc(p.name)}</text></g>`};
+const ctx=()=>(M.context||[['Leipzig',12.374,51.34],['Chemnitz',12.92,50.83],['Zwickau',12.49,50.72],['Bautzen',14.42,51.18],['Görlitz',14.99,51.15]]).map(([n,lo,la])=>{const[x,y]=xy(lo,la);return`<g class="cx" transform="translate(${x.toFixed(1)},${y.toFixed(1)}) scale(${ks.toFixed(3)})"><circle r="1.3"/><text x="3" y="1.8">${esc(n)}</text></g>`}).join('');
+const pinSvg=(p,i)=>{const[x,y]=xy(p.lon,p.lat);return`<g class="pin" data-pin="${i}" transform="translate(${x.toFixed(1)},${y.toFixed(1)}) scale(${ks.toFixed(3)})"><rect x="-2.2" y="-2.2" width="4.4" height="4.4" transform="rotate(45)"/><text x="4.5" y="2.2">${esc(p.name)}</text></g>`};
 const arcs=(M.pins||[]).map(p=>{const[x,y]=xy(p.lon,p.lat);const mx=(x+hx)/2,my=(y+hy)/2-Math.hypot(x-hx,y-hy)*.22;return`<path class="arc" d="M${hx.toFixed(1)},${hy.toFixed(1)}Q${mx.toFixed(1)},${my.toFixed(1)} ${x.toFixed(1)},${y.toFixed(1)}"/>`}).join('');
-document.getElementById('map').innerHTML=`<svg viewBox="${x0.toFixed(1)} ${y0.toFixed(1)} ${(x1-x0).toFixed(1)} ${(y1-y0).toFixed(1)}" role="img" aria-label="Karte des Einsatzgebiets">${K.states.map(s=>`<path class="st${s.id===focus?' on':''}" d="${s.d}"/>`).join('')}${ctx}${arcs}${(M.pins||[]).map(pinSvg).join('')}<g class="pin hq" transform="translate(${hx.toFixed(1)},${hy.toFixed(1)})"><circle class="ring" r="9"/><rect x="-3.4" y="-3.4" width="6.8" height="6.8" transform="rotate(45)"/><text x="6" y="-4">${esc(M.hq.label||M.hq.name)}</text></g></svg>
+document.getElementById('map').innerHTML=`<svg viewBox="${x0.toFixed(1)} ${y0.toFixed(1)} ${(x1-x0).toFixed(1)} ${(y1-y0).toFixed(1)}" role="img" aria-label="Karte des Einsatzgebiets">${K.states.map(s=>`<path class="st${s.id===focus?' on':''}" d="${s.d}"/>`).join('')}${ctx()}${arcs}${(M.pins||[]).map(pinSvg).join('')}<g class="pin hq" transform="translate(${hx.toFixed(1)},${hy.toFixed(1)}) scale(${ks.toFixed(3)})"><circle class="ring" r="9"/><rect x="-3.4" y="-3.4" width="6.8" height="6.8" transform="rotate(45)"/><text x="6" y="-4">${esc(M.hq.label||M.hq.name)}</text></g></svg>
 <svg class="inset" viewBox="0 0 580 784" aria-hidden="true">${K.states.map(s=>`<path class="st${s.id===focus?' on':''}" d="${s.d}"/>`).join('')}</svg>`;
 const hit=i=>{document.querySelectorAll('.map .pin[data-pin],.place[data-pin]').forEach(e=>e.classList.toggle('hit',+e.dataset.pin===i))};
 document.querySelectorAll('.place[data-pin]').forEach(b=>b.addEventListener('click',()=>hit(+b.dataset.pin)));
 document.querySelectorAll('.map .pin[data-pin]').forEach(b=>b.addEventListener('mouseenter',()=>hit(+b.dataset.pin)));
 document.getElementById('finder').addEventListener('submit',e=>{e.preventDefault();const q=document.getElementById('fq').value.trim().toLowerCase();const res=document.getElementById('fres');if(!q){res.textContent='';return}
 const all=[M.hq,...(M.pins||[])];const i=all.findIndex(p=>(p.name+' '+(p.plz||'')).toLowerCase().includes(q));
-if(i===0){hit(-1);res.textContent=`Da sitzen wir. ${M.hq.name} ist unser Firmensitz.`}else if(i>0){hit(i-1);res.textContent=`Ja, in ${all[i].name} waren wir schon im Einsatz.`}else{hit(-1);res.textContent=M.noHit||'Rufen Sie kurz an, wir sagen Ihnen sofort, ob wir zu Ihnen kommen.'}})}
+if(i===0){hit(-1);res.textContent=`Da sitzen wir. ${M.hq.name} ist unser Firmensitz.`}else if(i>0){hit(i-1);res.textContent=`Ja, dort waren wir schon im Einsatz: ${all[i].name}.`}else{hit(-1);res.textContent=M.noHit||'Rufen Sie kurz an, wir sagen Ihnen sofort, ob wir zu Ihnen kommen.'}})}
 
 /* Karte von Sören ein-/ausblenden */
 const fl=document.getElementById('float');let ok=false,inReq=false;const set=()=>fl.classList.toggle('show',ok&&!inReq);setTimeout(()=>{ok=true;set()},4000);
