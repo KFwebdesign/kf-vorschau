@@ -58,7 +58,7 @@ button{font:inherit}
 .top nav a:hover{border-color:var(--b)}
 .top .tel{display:flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;white-space:nowrap}
 .top .tel svg{width:18px;color:var(--b)}
-.top .btn{min-height:46px;padding:12px 20px;font-size:15px}
+.top .btn{min-height:46px;padding:12px 20px;font-size:15px;white-space:nowrap}
 @media(max-width:1020px){.top nav{display:none}.top .tel{margin-left:auto}}
 @media(max-width:620px){.top .tel span{display:none}.top .btn{display:none}.logo img{height:42px}}
 
@@ -190,10 +190,11 @@ button{font:inherit}
 
 /* Karte Einsatzgebiet */
 .mapgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px 56px;align-items:start}
-.map{position:relative}
+.map{position:relative;background:var(--bg2);border-radius:6px;padding:10px}
 .map svg{width:100%;height:auto;display:block;overflow:hidden}
 .map .st{fill:#e7eaf0;stroke:#fff;stroke-width:.6}
 .map .st.on{fill:color-mix(in srgb,var(--b) 10%,#eef1f6);stroke:color-mix(in srgb,var(--b) 55%,#fff);stroke-width:.8}
+.map .cx circle{fill:#9aa3b2}.map .cx text{font:600 5px var(--bf);fill:#8a93a3}
 .map .arc{fill:none;stroke:color-mix(in srgb,var(--b) 55%,transparent);stroke-width:.7;stroke-dasharray:2 2}
 .map .pin{cursor:pointer}
 .map .pin rect{fill:var(--dk);transition:transform .2s}
@@ -203,7 +204,7 @@ button{font:inherit}
 .map .hq text{font-size:7px}
 .map .ring{fill:color-mix(in srgb,var(--b2) 20%,transparent);animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes pulse{from{transform:scale(.4);opacity:.9}to{transform:scale(1.6);opacity:0}}
-.inset{position:absolute;right:0;top:0;width:22%;max-width:120px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px}
+.inset{position:absolute;right:10px;bottom:10px;width:22%;max-width:120px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px}
 .inset .st{fill:#e3e6ec;stroke:#fff;stroke-width:2}
 .inset .st.on{fill:var(--b)}
 .finder{background:var(--dk);color:#fff;padding:30px;border-radius:4px;clip-path:var(--clipL)}

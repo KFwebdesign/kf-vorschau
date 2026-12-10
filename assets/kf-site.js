@@ -154,13 +154,15 @@ addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==
 /* Karte */
 if(M&&window.KF_MAP){const K=window.KF_MAP,xy=K.xy,focus=M.focus||'DE-SN';
 const pts=[M.hq,...(M.pins||[])].map(p=>xy(p.lon,p.lat));
-const tmp=document.createElementNS('http://www.w3.org/2000/svg','svg');tmp.innerHTML=`<path d="${K.states.find(s=>s.id===focus).d}"/>`;tmp.style.cssText='position:absolute;visibility:hidden';document.body.appendChild(tmp);const bb=tmp.firstChild.getBBox();tmp.remove();
-let x0=bb.x,y0=bb.y,x1=bb.x+bb.width,y1=bb.y+bb.height;pts.forEach(([x,y])=>{x0=Math.min(x0,x-8);x1=Math.max(x1,x+30);y0=Math.min(y0,y-8);y1=Math.max(y1,y+8)});
+let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;for(const m of K.states.find(s=>s.id===focus).d.matchAll(/(-?[\d.]+),(-?[\d.]+)/g)){const x=+m[1],y=+m[2];x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)}
+pts.forEach(([x,y])=>{x0=Math.min(x0,x-8);x1=Math.max(x1,x+34);y0=Math.min(y0,y-8);y1=Math.max(y1,y+8)});
+x1+=(x1-x0)*.12;
 const pad=6;x0-=pad;y0-=pad;x1+=pad;y1+=pad;
 const [hx,hy]=xy(M.hq.lon,M.hq.lat);
+const ctx=(M.context||[['Leipzig',12.374,51.34],['Chemnitz',12.92,50.83],['Zwickau',12.49,50.72],['Bautzen',14.42,51.18],['Görlitz',14.99,51.15]]).map(([n,lo,la])=>{const[x,y]=xy(lo,la);return`<g class="cx" transform="translate(${x.toFixed(1)},${y.toFixed(1)})"><circle r="1.3"/><text x="3" y="1.8">${esc(n)}</text></g>`}).join('');
 const pinSvg=(p,i)=>{const[x,y]=xy(p.lon,p.lat);return`<g class="pin" data-pin="${i}" transform="translate(${x.toFixed(1)},${y.toFixed(1)})"><rect x="-2.2" y="-2.2" width="4.4" height="4.4" transform="rotate(45)"/><text x="4.5" y="2.2">${esc(p.name)}</text></g>`};
 const arcs=(M.pins||[]).map(p=>{const[x,y]=xy(p.lon,p.lat);const mx=(x+hx)/2,my=(y+hy)/2-Math.hypot(x-hx,y-hy)*.22;return`<path class="arc" d="M${hx.toFixed(1)},${hy.toFixed(1)}Q${mx.toFixed(1)},${my.toFixed(1)} ${x.toFixed(1)},${y.toFixed(1)}"/>`}).join('');
-document.getElementById('map').innerHTML=`<svg viewBox="${x0.toFixed(1)} ${y0.toFixed(1)} ${(x1-x0).toFixed(1)} ${(y1-y0).toFixed(1)}" role="img" aria-label="Karte des Einsatzgebiets">${K.states.map(s=>`<path class="st${s.id===focus?' on':''}" d="${s.d}"/>`).join('')}${arcs}${(M.pins||[]).map(pinSvg).join('')}<g class="pin hq" transform="translate(${hx.toFixed(1)},${hy.toFixed(1)})"><circle class="ring" r="9"/><rect x="-3.4" y="-3.4" width="6.8" height="6.8" transform="rotate(45)"/><text x="6" y="-4">${esc(M.hq.label||M.hq.name)}</text></g></svg>
+document.getElementById('map').innerHTML=`<svg viewBox="${x0.toFixed(1)} ${y0.toFixed(1)} ${(x1-x0).toFixed(1)} ${(y1-y0).toFixed(1)}" role="img" aria-label="Karte des Einsatzgebiets">${K.states.map(s=>`<path class="st${s.id===focus?' on':''}" d="${s.d}"/>`).join('')}${ctx}${arcs}${(M.pins||[]).map(pinSvg).join('')}<g class="pin hq" transform="translate(${hx.toFixed(1)},${hy.toFixed(1)})"><circle class="ring" r="9"/><rect x="-3.4" y="-3.4" width="6.8" height="6.8" transform="rotate(45)"/><text x="6" y="-4">${esc(M.hq.label||M.hq.name)}</text></g></svg>
 <svg class="inset" viewBox="0 0 580 784" aria-hidden="true">${K.states.map(s=>`<path class="st${s.id===focus?' on':''}" d="${s.d}"/>`).join('')}</svg>`;
 const hit=i=>{document.querySelectorAll('.map .pin[data-pin],.place[data-pin]').forEach(e=>e.classList.toggle('hit',+e.dataset.pin===i))};
 document.querySelectorAll('.place[data-pin]').forEach(b=>b.addEventListener('click',()=>hit(+b.dataset.pin)));
