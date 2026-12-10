@@ -191,7 +191,7 @@ button{font:inherit}
 /* Karte Einsatzgebiet */
 .mapgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px 56px;align-items:start}
 .map{position:relative}
-.map svg{width:100%;height:auto;display:block;overflow:visible}
+.map svg{width:100%;height:auto;display:block;overflow:hidden}
 .map .st{fill:#e7eaf0;stroke:#fff;stroke-width:.6}
 .map .st.on{fill:color-mix(in srgb,var(--b) 10%,#eef1f6);stroke:color-mix(in srgb,var(--b) 55%,#fff);stroke-width:.8}
 .map .arc{fill:none;stroke:color-mix(in srgb,var(--b) 55%,transparent);stroke-width:.7;stroke-dasharray:2 2}
