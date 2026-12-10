@@ -30,7 +30,7 @@ for(const k in V)if(T[k])r.setProperty(V[k],T[k]);
 if(T.headFont)r.setProperty('--hf',`"${T.headFont}",system-ui,sans-serif`);
 if(T.bodyFont)r.setProperty('--bf',`"${T.bodyFont}",system-ui,sans-serif`);
 if(T.cut!==false){r.setProperty('--clip','polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)');r.setProperty('--clipL','polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%)')}
-const h2=a=>Array.isArray(a)?`${esc(a[0])} <span class="hl">${esc(a[1])}</span>${esc(a[2]||'')}`:esc(a);
+const h2=a=>Array.isArray(a)?`${esc(a[0])} <span class="hl">${esc(a[1])}</span>${a[2]&&/^[\wÄÖÜäöüß]/.test(a[2])?' ':''}${esc(a[2]||'')}`:esc(a);
 const C=S.contact||{};
 const telBtn=(cls='btn ghost')=>C.tel?`<a class="${cls}" href="tel:${esc(C.telHref||C.tel.replace(/[^+\d]/g,''))}">${I.phone}${esc(C.tel)}</a>`:'';
 const formItems=(S.form&&S.form.items)||[];
