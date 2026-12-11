@@ -41,9 +41,9 @@ document.body.innerHTML=`
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:22px"><a class="btn blue" href="#angebot">Zum Angebot</a><a class="btn ghost" href="${esc(R.websiteUrl)}">Website-Entwurf ansehen</a></div>
   </div>
   <div class="cards">
-    <div class="card"><div class="hd"><span>Google-Suche</span>${lg('google.webp','ic2')}</div><div class="big">Platz ${k.google.pos}</div><div class="sub">„${esc(k.google.keyword)}“</div>${pill(k.google.pos<=3?'gut':k.google.pos<=10?'ausbaufähig':'kritisch',k.google.pos<=3?'g':k.google.pos<=10?'a':'r')}</div>
-    <div class="card"><div class="hd"><span>Google Maps</span>${lg('google.webp','ic2')}</div><div class="big">Platz ${k.maps.pos}</div><div class="sub">von ${k.maps.of} Betrieben</div>${pill(k.maps.pos<=3?'gut':'nicht in den Top 3','r')}</div>
-    <div class="card"><div class="hd"><span>KI-Assistenten</span><span class="pair">${lg('chatgpt.webp','r')}${lg('claude.webp','r')}</span></div><div class="big">${k.ai.hits} von ${k.ai.of}</div><div class="sub">empfehlen Ihren Betrieb</div>${pill(k.ai.hits?'teilweise':'unsichtbar',k.ai.hits?'a':'r')}</div>
+    <div class="card"><div class="hd"><span>Google-Suche</span>${lg('google.webp','ic2')}</div><div class="big">${k.google.pos?'Platz '+k.google.pos:'Nicht in Top 50'}</div><div class="sub">„${esc(k.google.keyword)}“</div>${!k.google.pos?pill('kritisch','r'):pill(k.google.pos<=3?'gut':k.google.pos<=10?'ausbaufähig':'kritisch',k.google.pos<=3?'g':k.google.pos<=10?'a':'r')}</div>
+    <div class="card"><div class="hd"><span>Google Maps</span>${lg('google.webp','ic2')}</div><div class="big">${k.maps.pos?'Platz '+k.maps.pos:'Nicht gelistet'}</div><div class="sub">${k.maps.pos?'von '+k.maps.of+' Betrieben':'unter '+k.maps.of+' Treffern'}</div>${k.maps.pos&&k.maps.pos<=3?pill('gut','g'):pill('nicht in den Top 3','r')}</div>
+    <div class="card"><div class="hd"><span>KI-Assistenten</span><span class="pair">${lg('chatgpt.webp','r')}${lg('claude.webp','r')}</span></div><div class="big">${k.ai.hits} von ${k.ai.of}</div><div class="sub">empfehlen Ihren Betrieb</div>${pill(k.ai.hits>=k.ai.of?'gut':k.ai.hits?'teilweise':'unsichtbar',k.ai.hits>=k.ai.of?'g':k.ai.hits?'a':'r')}</div>
     <div class="card"><div class="hd"><span>Google-Keywords</span><img class="lg wide" src="${IMG}semrush.webp" alt="Semrush"></div><div class="big">${S.keywords}</div><div class="sub">Authority Score ${S.as} von 100</div>${pill('kritisch','r')}</div>
   </div>
 </div></section>
@@ -100,7 +100,7 @@ document.body.innerHTML=`
   <h2>${esc(R.ai.title)}</h2>
   <p class="muted" style="margin-top:12px;max-width:72ch">${esc(R.ai.text)}</p>
   <div class="q qbig"><small>Unsere Frage an alle drei Assistenten, mit Websuche:</small>„${esc(R.ai.prompt)}“</div>
-  <div class="ai">${R.ai.models.map(m=>`<div class="bot"><div class="who">${botIc(m)}${esc(m.name)}</div><ul>${m.recommended.map(n=>`<li>${esc(n)}</li>`).join('')}</ul><div class="miss">${esc(R.firma)}: nicht genannt</div></div>`).join('')}</div>
+  <div class="ai">${R.ai.models.map(m=>`<div class="bot"><div class="who">${botIc(m)}${esc(m.name)}</div><ul>${m.recommended.map(n=>`<li>${esc(n)}</li>`).join('')}</ul>${m.named?`<div class="miss" style="background:#e3f4e8;color:#1d7a3a">${esc(R.firma)}: genannt${m.named===true?'':' ('+esc(m.named)+')'}</div>`:`<div class="miss">${esc(R.firma)}: nicht genannt</div>`}</div>`).join('')}</div>
 </div></section>
 
 <section class="sec alt"><div class="wrap">
