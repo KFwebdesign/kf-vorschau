@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kreativdach Tino Börner · Entwurf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@500;600;700&family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/kf-site.css?v=20261210e">
+<style>.req .lead{color:#dcdfe4}.req .kick{color:var(--b2)}</style>
+</head>
+<body>
+<noscript>Bitte JavaScript aktivieren, um den Entwurf zu sehen.</noscript>
+<script src="../assets/kf-stock.js?v=20261210e"></script>
+<script src="../assets/kf-map.js?v=20261210e"></script>
+<script>
+(()=>{
+const B='https://www.kreativdach-rabenau.de/around4/';
+const R=n=>B+'media/images/referenzen/'+n+'.jpg';
+/* große Originale über den Bildverkleinerer der Website laden */
+const G=(n,w)=>B+'thumbnail.php?href='+B+'media/images/'+encodeURIComponent(n)+'&w='+w;
+const RADEBEUL='Schieferdach in Radebeul.JPG',SCHULE='Schule Obercarsdorf Denkmalschutz in Schiefer.JPG',VATTENFALL='Flachdachabdichtung bei Vattenfall.JPG',WILSDRUFF='MFH Wilsdruff Glattziegel schwarz engobiert.JPG',OELSA='MFH Oelsa rot engobiert.JPG';
+const GRUEN=R('Gruen-glasiert-mit-Schiefergiebel-und-Ornament-in-Spechtritz'),HECHT=R('Hechtgaube-mit-Biberschwanziegel-in-Dresden'),KUPFER=R('Kupferschareindeckung-in-Dresden'),BRUNNEN=R('Brunnehaus-mit-Schiefereindeckung-auf-Usedom'),HOLZ=R('Zimmererarbeiten-in-Spechtritz'),RINNE=R('Dachklempnerarbeiten-in-Possendorf'),TERRASSE=R('Terrassenabdichtung-mit-Evalon-und-Laerchenholzbelag'),SOLAR=R('Aufstaenderung-f%C3%BCr-Solaranlagen-in-Nenntmannsdorf'),SCHIEFER=R('Rathscheck-Schieferdach-in-Spechtritz'),HAHN=R('Dachschmuck-in-Spechtritz'),CREATON=R('Reformpfanne-von-Creaton-in-Rabenau');
+window.SITE={
+ firma:"Kreativdach Tino Börner",
+ theme:{brand:"#003f7d",accent:"#ed7f00",onBrand:"#fff",onAccent:"#14202e",dark:"#0a2038",dark2:"#10304f",light:"#f5f2ec",headFont:"Fira Sans Condensed",bodyFont:"Fira Sans"},
+ logo:{src:B+'templates/kreativdach2012/files/media/menubg.png',alt:"Logo Kreativdach",style:"width:280px;height:208px;max-width:none;object-fit:none;object-position:-467px -10px;border-radius:50%;zoom:.28",text:"Kreativdach",sub:"Tino Börner"},
+ contact:{tel:"0351 646 91 03",telHref:"+493516469103",mobil:"0172 798 58 23",email:"info@kreativdach-rabenau.de",adresse:"Bahnhofstraße 30, 01734 Rabenau",inhaber:"Inhaber: Dachdeckermeister Tino Börner"},
+ kf:{bar:"Platz 3 bei Google · 3 von 3 KI-Empfehlungen",float:"Hallo Herr Börner, ich habe Ihnen ein Angebot und einen kurzen Sichtbarkeits-Check vorbereitet: In Rabenau stehen Sie bei Google Maps auf Platz 1. Für „Dachdecker Freital“ sind Sie noch nicht unter den ersten 30."},
+ nav:[["Leistungen","leistungen"],["Unternehmen","ueber"],["Referenzen","referenzen"],["Einsatzgebiet","gebiet"],["Fragen","fragen"]],
+ hero:{img:G(RADEBEUL,1800),kicker:"Innungsbetrieb in Rabenau",h1:["Rund ums Dach.","Kreativ für Sie gemacht."],text:"Dachdecker, Zimmerer und Dachklempner aus einer Hand. Von Rabenau aus planen wir Ihr Traumdach und setzen es bei Ihnen in die Tat um.",cta:"Beratung vor Ort anfragen"},
+ stats:[["seit <em>2010</em>","Dachdeckermeister Tino Börner"],["Innungs&shy;betrieb","Mitglied der Dachdeckerinnung Dresden"],["<em>3</em> Gewerke","Dachdecker, Zimmerer und Dachklempner"],["<em>5,0</em> ★ Google","bei einer Bewertung"]],
+ ticker:["Dachziegel","Naturschiefer","Flachdach","Metalldach","Dachklempner","Gauben","Carport","Fassade","Wärmedämmung","Dachfenster"],
+ leistungen:{kick:"Leistungen",title:["Drei Gewerke,","ein Betrieb","."],text:"Dachdecker, Zimmermann und Dachklempner kommen bei uns aus einer Hand. Tippen Sie auf eine Kachel, dann geht es direkt zur Anfrage.",
+  items:[
+   {t:"Dacheindeckung",d:"Mit Dachziegeln, Dachsteinen, Naturschiefer, Faserzement, Metall oder Bitumenschindeln.",img:GRUEN,tags:["Ziegel","Schiefer","Metall"],form:"Dach neu decken"},
+   {t:"Flachdach und Terrasse",d:"Abdichtung mit Bitumenbahnen, Kunststoffbahnen oder Flüssigkunststoff, auf Wunsch mit Holzbelag.",img:TERRASSE,form:"Flachdach und Terrasse"},
+   {t:"Zimmererarbeiten",d:"Gauben, Carports und Holzbau rund ums Haus.",img:HOLZ,form:"Gaube oder Carport"},
+   {t:"Dachklempner",d:"Dachrinnen, Fallrohre und Metalldächer, zum Beispiel in Kupfer.",img:RINNE,form:"Dachklempner"},
+   {t:"Fassade und Schornstein",d:"Verkleidungen mit Schiefer, Metall, Holz oder Faserzement.",img:R('Schleppdachgaube-in-Dresden'),form:"Fassade und Schornstein"},
+   {t:"Wärmedämmung",d:"Für Steildach, Flachdach und Fassade, auch mit nachwachsenden Rohstoffen.",img:"stock:gyrKtgqMChY",form:"Dämmung"}]},
+ about:{kick:"Unternehmen",title:["Traumdächer aus der","Stuhlbauerstadt","."],img:G(SCHULE,1100),alt:"Schieferdach der Schule in Obercarsdorf",caption:"Referenz: Naturschiefer in Obercarsdorf",badge:["2010","Meisterprüfung"],
+  text:"Im August 2010 hat Tino Börner die Meisterprüfung im Dachdeckerhandwerk abgelegt. Seitdem bieten wir Dachdecker, Zimmermann und Dachklempner aus einer Hand.",
+  text2:"Zu unseren Kunden zählen private Bauherren, öffentliche Auftraggeber, Industrie und Ingenieurbüros.",
+  points:[["Innungsbetrieb","Mitglied der Dachdeckerinnung Dresden und eingetragen in die Handwerksrolle.","award"],["Beratung vor Ort","Umfassend und fachkompetent, direkt bei Ihnen.","users"],["Geprüfte Produkte","Bauaufsichtlich zugelassen, zum Beispiel von Creaton, Braas, Rathscheck, Prefa und Rheinzink.","shield"]]},
+ steps:[{t:"Anfrage",d:"Sie rufen an oder schreiben uns kurz, was Sie vorhaben.",img:"stock:iwz5tmhjl7o"},{t:"Beratung vor Ort",d:"Wir kommen zu Ihnen, schauen uns das Dach an und beraten Sie zu Material und Aufbau.",img:CREATON},{t:"Umsetzung",d:"Dach, Holz und Blech kommen aus einer Hand.",img:G(WILSDRUFF,800)}],
+ stepsTitle:["Vom Wunsch","zum Traumdach","."],
+ gallery:{kick:"Referenzen",title:["Aus unserer","Arbeit","."],text:"Vom Schiefergiebel mit Ornament bis zum Flachdach bei Vattenfall: ein Auszug aus unseren Projekten in Rabenau, Dresden und Umgebung.",
+  items:[
+   {img:GRUEN,cap:"Grün glasiertes Dach mit Schiefergiebel und Ornament, Spechtritz",cat:"Steildach",k:"w"},
+   {img:HECHT,cap:"Hechtgaube mit Biberschwanzziegeln, Dresden",cat:"Steildach",k:"w"},
+   {img:G(RADEBEUL,1200),cap:"Naturschiefer, Radebeul",cat:"Schiefer",k:"w"},
+   {img:HAHN,cap:"Dachschmuck, Spechtritz",cat:"Steildach"},
+   {img:SCHIEFER,cap:"Rathscheck-Schieferdach, Spechtritz",cat:"Schiefer"},
+   {img:G(OELSA,900),cap:"Tonziegel, Mehrfamilienhaus in Oelsa",cat:"Steildach"},
+   {img:KUPFER,cap:"Kupferschareindeckung, Dresden",cat:"Flachdach und Metall"},
+   {img:G(SCHULE,1200),cap:"Naturschiefer, Obercarsdorf",cat:"Schiefer",k:"w"},
+   {img:G(VATTENFALL,900),cap:"Flachdach bei Vattenfall",cat:"Flachdach und Metall"},
+   {img:SOLAR,cap:"Aufständerung für Solaranlagen",cat:"Flachdach und Metall"},
+   {img:BRUNNEN,cap:"Brunnenhaus mit Schiefer, Usedom",cat:"Holz"},
+   {img:HOLZ,cap:"Zimmererarbeiten, Spechtritz",cat:"Holz"}]},
+ band:{t:"Sie haben eine Idee für Ihr Dach?",d:"Wir beraten Sie vor Ort. Telefon 0351 646 91 03, mobil 0172 798 58 23.",tel:true},
+ reviews:{title:["Das sagt","eine Kundin","."],items:[
+  {n:"Claudia J.",w:"vor einem Jahr",t:"Ich bin absolut begeistert von der Arbeit dieses Dachdeckerbetriebs! Vom ersten Kontakt bis zur Fertigstellung lief alles professionell, zuverlässig und freundlich ab. Die Beratung war kompetent und transparent (…) Nach Abschluss der Arbeiten wurde die Baustelle gründlich aufgeräumt – man merkte, dass hier mit Herz und Leidenschaft gearbeitet wird."}]},
+ map:{title:["Ihr Dachdecker","für Rabenau und Umgebung","."],text:"Unser Betrieb sitzt in der Bahnhofstraße in Rabenau. Die Punkte zeigen einige Orte aus unseren Referenzen. Auch in Freital, Wilsdruff und Possendorf haben wir gearbeitet.",focus:"DE-SN",zoom:"pins",context:[],hq:{name:"Rabenau",label:"Rabenau",addr:"Bahnhofstraße 30, 01734 Rabenau",lon:13.639,lat:50.962,img:CREATON},
+  pins:[{name:"Dresden",sub:"Hechtgaube mit Biberschwanz, Kupferdach",lon:13.738,lat:51.05},{name:"Radebeul",sub:"Naturschiefer",lon:13.66,lat:51.105},{name:"Obercarsdorf",sub:"Naturschiefer",lon:13.655,lat:50.865},{name:"Mohorn",sub:"Reformpfanne",lon:13.47,lat:50.998},{name:"Spechtritz",sub:"Schiefer, Biberschwanz, Holzbau",lon:13.617,lat:50.932}],placeholder:"z. B. Radebeul",finderText:"Ort eingeben. Wir sagen Ihnen, ob wir dort schon gearbeitet haben."},
+ faq:[
+  ["Welche Arbeiten übernehmen Sie?","Dacharbeiten aller Art: Ziegel, Schiefer und Bitumenschindeln, Flachdach und Terrasse, Fassade und Schornstein, Wärmedämmung, Zimmerer- und Dachklempnerarbeiten."],
+  ["Brauche ich für Holz- und Blecharbeiten eine extra Firma?","Nein. Dachdecker, Zimmermann und Dachklempner kommen bei uns aus einer Hand."],
+  ["Bauen Sie auch Gauben und Carports?","Ja, beides gehört zu unseren Zimmererarbeiten."],
+  ["Montieren Sie Dachfenster und Solaranlagen?","Ja. Wir montieren Dachfenster, Dachbalkone, Solarthermie und Photovoltaik."],
+  ["Dichten Sie auch Keller ab?","Ja. Wir dichten Fundamente, Bodenplatten und Kellerwände ab."],
+  ["Suchen Sie Mitarbeiter?","Ja. Auf unserer Website suchen wir Dachdecker, Dachklempner und Auszubildende. Rufen Sie gern an."],
+  ["Wie erreiche ich Sie?","Telefon 0351 646 91 03, mobil 0172 798 58 23 oder per E-Mail an info@kreativdach-rabenau.de. Unser Betrieb: Bahnhofstraße 30, 01734 Rabenau."]],
+ form:{heroTitle:"Was steht an?",title:["Sprechen wir","über Ihr Traumdach."],text:"Rufen Sie an oder schreiben Sie uns kurz, worum es geht. Wir beraten Sie vor Ort.",note:"Unverbindlich anfragen. Wir beraten Sie vor Ort.",checks:["Beratung vor Ort","Dachdecker, Zimmerer und Dachklempner aus einer Hand","Mitglied der Dachdeckerinnung Dresden"],plz:"z. B. 01734 Rabenau",
+  items:[{t:"Dach neu decken",img:HECHT},{t:"Flachdach und Terrasse",img:TERRASSE},{t:"Gaube oder Carport",img:HOLZ},{t:"Dachklempner",img:KUPFER},{t:"Fassade und Schornstein",img:GRUEN},{t:"Dämmung",img:"stock:gyrKtgqMChY"}],
+  building:["Einfamilienhaus","Mehrfamilienhaus","Garage oder Carport","Gewerbe oder öffentlich"]},
+ stockNote:true
+};
+})();
+</script>
+<script src="../assets/kf-site.js?v=20261210e"></script>
+</body>
+</html>

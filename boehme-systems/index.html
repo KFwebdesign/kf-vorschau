@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Böhme Systems OHG · Entwurf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/kf-site.css?v=20261210e">
+<style>/* Deutschlandkarte statt Sachsen: Beschriftung größer, kleine Übersichtskarte aus */.map .pin text{font-size:16px;stroke-width:4px}.map .hq text{font-size:18px}.map .cx text{font-size:12px}.map .inset{display:none}</style>
+<style>.req .lead{color:#dcdfe4}.req .kick{color:var(--b2)}</style>
+</head>
+<body>
+<noscript>Bitte JavaScript aktivieren, um den Entwurf zu sehen.</noscript>
+<script src="../assets/kf-stock.js?v=20261210e"></script>
+<script src="../assets/kf-map.js?v=20261210e"></script>
+<script>
+(()=>{
+const U=n=>'https://www.boehme-systeme.de/uploads/imagemanager/'+n;
+const M=n=>'https://www.schindelshop.de/media/image/'+n;
+const DACH=M('ce/06/d0/P1010074_1920x1920.jpg'),STRUKTUR=M('21/8c/ff/P1010027_1920x1920.jpg');
+const KLOTZSCHE=U('Gesundheitszentrum-Dresden-Klotzsche/img_157885b2a4aad74b51.jpg'),JARITZ=U('Jaritz/img_13640545a4193cd1f0.jpg'),ARENA=U('baku/img_19964544e05bb03fdb.jpg'),BAKU=U('Towers/img_2444754d0b178daa60.jpg'),BAKU_DETAIL=U('Towers/img_3034554d0b167a24b1.jpg');
+const BURG=U('Drachenburg/img_434154a66db7dc420.jpg'),BURG_DETAIL=U('Drachenburg/img_31886544f757d5a5a8.jpg'),KWG=U('Gedaechtniskirche/img_13650545f235611aba.jpg'),AEGI=U('Theater%20Aegi/img_1231154de2851e3c8c.jpg'),PRIESENDORF=U('Priesendorf/img_2606545f3848dfabe.jpg'),OSCHATZER=U('Oschatzer/img_2568554aa70355bb27.jpg');
+const FK=U('Frauenkirche/img_1889254a66a72b346b.jpg'),FK_KUPFER=U('Frauenkirche/img_2317054a66a84c4d0f.jpg'),FFM=U('R%C3%B6mer%20Frankfurt/img_3261356d88ca7739e3.jpg'),FFM_HOCH=U('R%C3%B6mer%20Frankfurt/img_1650056d88cd6dcea8.jpg');
+window.SITE={
+ firma:"Böhme Systems OHG",
+ theme:{brand:"#2a8a5c",accent:"#66cc99",onBrand:"#fff",onAccent:"#0c1f16",dark:"#101b17",dark2:"#182823",light:"#eff5f2",headFont:"Oswald",bodyFont:"Inter"},
+ logo:{text:"Böhme Systems",sub:"Dach und Fassade aus Metall"},
+ contact:{tel:"0351 838 26 03",telHref:"+493518382603",email:"info@boehme-systeme.de",adresse:"An der Triebe 12/14, 01468 Moritzburg OT Boxdorf",inhaber:"Geschäftsführer: Holm Böhme"},
+ kf:{bar:"Platz 1 für „Rautenschindel“ · 1 von 3 KI",float:"Hallo Herr Böhme, ich habe Ihnen ein Angebot und einen kurzen Sichtbarkeits-Check vorbereitet: Für „Rautenschindel“ stehen Sie bei Google auf Platz 1, für „Metallschindeln Hersteller“ erscheint nur Ihr Shop, nicht Ihre Website. ChatGPT und Perplexity nennen Sie noch nicht."},
+ nav:[["Schindeln","leistungen"],["Geschichte","ueber"],["Referenzen","referenzen"],["Standorte","gebiet"],["Fragen","fragen"]],
+ hero:{img:DACH,kicker:"Hersteller in Moritzburg bei Dresden",h1:["Metall­schindeln für Dach und Fassade.","Gefertigt in Boxdorf."],text:"Raute, Quadrat, Rechteck oder Sonderform, in Aluminium, Stahl, Zink, Kupfer und Edelstahl. Standardmaße oder ganz nach Ihrer Vorgabe, für Handwerk, Architekten und Bauherren.",cta:"Projekt anfragen"},
+ stats:[["seit <em>1984</em>","gegründet von Holm Böhme"],["über <em>30.000</em>","Zinkschindeln für Schloss Drachenburg"],["<em>11.000</em> m²","Kassettenfassade für die Flame Towers in Baku"],["<em>5</em> Metalle","Aluminium, Stahl, Zink, Kupfer, Edelstahl"],["<em>4,7</em> ★ Google","17 Bewertungen auf Google"]],
+ ticker:["Rautenschindel","Quadratschindel","Rechteckschindel","Architectureschindel","Sonderschindel","Schieferoptik","Ornamente","Verlegeschulung","Ausschreibungstexte"],
+ leistungen:{kick:"Produkte",title:["Eine Schindel","für jede Hülle","."],text:"Metallschindeln mit umlaufendem Falz decken die gesamte Gebäudehülle. Maß und Form bestimmen, wie die Fläche wirkt. Tippen Sie auf eine Kachel, dann geht es direkt zur Anfrage.",
+  items:[
+   {t:"Quadratschindel",d:"Für eine diagonale Gliederung. Im Bild: Gesundheitszentrum Dresden-Klotzsche.",img:KLOTZSCHE,tags:["266 bis 510 mm","oder nach Maß"],form:"Quadratschindel"},
+   {t:"Rautenschindel",d:"Typ Diamond in S, M, L und Vario. Im Bild: eine rautenförmige Sonderschindel in Frankfurt.",img:FFM,form:"Rautenschindel"},
+   {t:"Rechteckschindel",d:"Im Drittel- oder Halbverband, auch mit geprägter Schieferoptik.",img:PRIESENDORF,form:"Rechteckschindel"},
+   {t:"Sonderschindel",d:"Unsere Dragon-Skin-Schindel nach historischem Vorbild, auch für denkmalgeschützte Gebäude.",img:BURG_DETAIL,form:"Sonderanfertigung"},
+   {t:"Klempnerbauteile und Ornamente",d:"Dachdecker und Klempner lassen Bauteile und Metallornamente bei uns fertigen.",img:FK_KUPFER,form:"Bauteile und Ornamente"},
+   {t:"Schulung und Montagehilfe",d:"Verlegeschulungen und Unterstützung bei der Montage, bei uns oder vor Ort.",img:BAKU_DETAIL,form:"Verlegeschulung"}]},
+ about:{kick:"Seit 1984",title:["Vom Einmannbetrieb","zum Schindelhersteller","."],img:FK,alt:"Kupferhaube der Frauenkirche Dresden am Kran",caption:"Frauenkirche Dresden: Klempnerarbeiten in Arbeitsgemeinschaft mit der Firma Döschner",badge:["1984","gegründet"],
+  text:"1984 hat Holm Böhme den Betrieb gegründet, damals als Ein-Mann-Klempnerei im Dresdner Norden. Seit 1995 fertigen wir in Boxdorf. Für die Frauenkirche haben wir mit der Firma Döschner 24,7 Tonnen Kupfer und 51 Tonnen Walzblei verarbeitet.",
+  text2:"Auf Schloss Drachenburg haben wir von 2002 bis 2008 über 30.000 Zinkschindeln verlegt. Dort entstand die Idee für eine eigene Maschine, die Schindeln in verschiedenen Maßen aus allen gängigen Baumetallen herstellt.",
+  points:[["Geht nicht, gibt es nicht","Wir suchen sinnvolle und wirtschaftliche Lösungen für Ihr Bauvorhaben.","tool"],["Auch nach der Lieferung da","Von der Planung bis zur Fertigstellung Ihres Projekts.","users"],["1. Preis","Ausgezeichnet für die Entwicklung einer Photovoltaikschindel.","award"]]},
+ steps:[{t:"Idee",d:"Sie schicken uns Ihre Pläne oder eine kurze Beschreibung. Ausschreibungstexte und Datenblätter gibt es als PDF.",img:JARITZ},{t:"Planung und Fertigung",d:"Wir klären Form, Maß, Metall und Oberfläche und fertigen Ihre Schindeln.",img:STRUKTUR},{t:"Verlegung",d:"Ihr Fachbetrieb verlegt. Auf Wunsch schulen wir vorab oder unterstützen auf der Baustelle.",img:BAKU_DETAIL}],
+ stepsTitle:["Von der Idee","zur Gebäudehülle","."],stepsText:"Ihre architektonische Idee inspiriert uns. Wir begleiten Ihr Projekt von der Planung bis zur Fertigstellung.",
+ gallery:{kick:"Referenzen",title:["Von Dresden","bis Baku","."],text:"Schindeln und Sonderfertigungen für Kirchen, Schlösser, Stadien und Firmengebäude: ein Auszug aus unseren Projekten.",
+  items:[
+   {img:KLOTZSCHE,cap:"Gesundheitszentrum Dresden-Klotzsche, 2.700 m² Aluminium",cat:"Fassade",k:"w"},
+   {img:FFM_HOCH,cap:"Stadthaus, Dom-Römer-Projekt Frankfurt, Sonderschindel in TECU Gold",cat:"Fassade",k:"t"},
+   {img:JARITZ,cap:"Firmenzentrale Jaritz, Graz, 250 m² Edelstahl",cat:"Fassade"},
+   {img:ARENA,cap:"Arena BATE Borisov, 8.000 m² Aluminium",cat:"Dach",k:"w"},
+   {img:FK,cap:"Frauenkirche Dresden, 24,7 Tonnen Kupfer (ARGE)",cat:"Denkmal",k:"w"},
+   {img:BURG,cap:"Schloss Drachenburg, Königswinter, 2.600 m² Titanzink",cat:"Denkmal",k:"t"},
+   {img:BAKU,cap:"Flame Towers, Baku, 11.000 m² Kassettenfassade",cat:"Fassade"},
+   {img:PRIESENDORF,cap:"Innovationszentrum Priesendorf, ca. 450 m² Titanzink",cat:"Fassade"},
+   {img:KWG,cap:"Kaiser-Wilhelm-Gedächtnis-Kirche, Berlin, Kupfer und Walzblei",cat:"Denkmal"},
+   {img:AEGI,cap:"Theater am Aegi, Hannover, ca. 1.300 m² Zink",cat:"Dach"},
+   {img:OSCHATZER,cap:"Wohnhaus Oschatzer Straße, Dresden, 510 m² Steckfalzpaneele",cat:"Fassade"}]},
+ band:{t:"Schindeln direkt bestellen?",d:"In unserem Schindelshop finden Sie Aluminiumschindeln, Musterschindeln und Zubehör: www.schindelshop.de",btn:"Projekt anfragen"},
+ reviews:{score:"4,7",count:17,title:["Das sagen","unsere Kunden","."],items:[
+  {n:"Heiko Z.",w:"vor 10 Monaten",t:"Freundliche, nette und sehr kompetente Beratung."},
+  {n:"Christian S.",w:"vor einem Jahr",t:"Kompetenz und freundliche Unterstützung bei meinem Vorhaben."},
+  {n:"Jörg M.",w:"vor einem Jahr",t:"Herzlichen Dank für einen sehr guten Service und ein Spitzenprodukt."},
+  {n:"M. G.",w:"vor 4 Jahren",t:"Sehr gutes System, welches für einen DIY-Handwerker mit Fachunterstützung sehr geeignet ist."},
+  {n:"Etienne",w:"vor 5 Jahren",t:"Sehr fairer und korrekter Händler. Ware hat eine sehr gute Qualität! Klare Empfehlung!"}]},
+ map:{title:["Unsere Schindeln","in Deutschland","."],text:"Dazu kommen Projekte in Graz, Baku, Borisov, Odessa, Brunei und Singapur.",focus:"DE-SN",zoom:"pins",hq:{name:"Moritzburg-Boxdorf",label:"Boxdorf",addr:"An der Triebe 12/14, 01468 Moritzburg",lon:13.7,lat:51.123,img:STRUKTUR},
+  pins:[{name:"Berlin",sub:"Kaiser-Wilhelm-Gedächtnis-Kirche",lon:13.335,lat:52.505},{name:"Königswinter",sub:"Schloss Drachenburg",lon:7.206,lat:50.669},{name:"Frankfurt",sub:"Stadthaus, Dom-Römer-Projekt",lon:8.684,lat:50.111},{name:"Wuppertal",sub:"Lesesaal der Universität",lon:7.149,lat:51.245},{name:"Hannover",sub:"Theater am Aegi",lon:9.743,lat:52.369},{name:"Priesendorf",sub:"Innovationszentrum",lon:10.71,lat:49.907}],
+  context:[["Hamburg",10.0,53.55],["Leipzig",12.374,51.34],["München",11.58,48.14]],finderTitle:"Gibt es ein Projekt in Ihrer Nähe?",finderText:"Ort eingeben, zum Beispiel Hannover oder Berlin.",placeholder:"z. B. Hannover",noHit:"Hier ist noch kein Projekt eingetragen. Rufen Sie uns an, wir beraten Sie gern."},
+ faq:[
+  ["Aus welchen Metallen gibt es die Schindeln?","Standard ist Aluminium. Dazu kommen Stahl, Zink, Kupfer und Edelstahl."],
+  ["Eignen sich die Schindeln für Dach und Fassade?","Ja, für beides. Die vollständig geschlossene Oberseite verhindert Wassereintrag auch bei hohem Winddruck."],
+  ["Wie schwer ist eine Fläche aus Metallschindeln?","Unsere Classic-Schindeln aus Aluminium wiegen je nach Typ etwa 3,3 bis 3,5 kg pro Quadratmeter."],
+  ["Fertigen Sie auch Sondermaße?","Ja. Raute, Quadrat und Rechteck gibt es jeweils als Vario-Schindel mit Maßen nach Ihrer Vorgabe."],
+  ["Was passt für ein denkmalgeschütztes Gebäude?","Zum Beispiel unsere Dragon-Skin-Schindel. Sie ist der historischen Schindel von Schloss Drachenburg nachempfunden."],
+  ["Gibt es Ausschreibungstexte?","Ja, als PDF für Raute, Quadrat und Rechteck. Datenblätter zu den einzelnen Typen gibt es ebenfalls."],
+  ["Wo kann ich Schindeln direkt kaufen?","In unserem Shop www.schindelshop.de, auch Musterschindeln und Zubehör."],
+  ["Gehören Sie zur Boehme-Systems Vertriebs GmbH in München?","Nein. Seit Anfang 2014 gehen wir getrennte Wege."]],
+ form:{heroTitle:"Worum geht es?",title:["Sprechen wir","über Ihr Projekt."],text:"Ob Architekturbüro, Handwerksbetrieb oder Bauherr: Schreiben Sie uns kurz, was Sie planen. Wir suchen eine sinnvolle und wirtschaftliche Lösung.",note:"Unverbindlich anfragen.",checks:["Standardmaße oder nach Ihrer Vorgabe","Ausschreibungstexte und Datenblätter als PDF","Verlegeschulung bei uns oder vor Ort"],plz:"z. B. 01067 Dresden",bg:DACH,
+  items:[{t:"Rautenschindel",img:FFM},{t:"Quadratschindel",img:KLOTZSCHE},{t:"Rechteckschindel",img:PRIESENDORF},{t:"Sonderanfertigung",img:BURG_DETAIL},{t:"Bauteile und Ornamente",img:FK_KUPFER},{t:"Verlegeschulung",img:BAKU_DETAIL}],
+  building:["Wohnhaus, Dach","Wohnhaus, Fassade","Gewerbe oder öffentlich","Denkmal"]}
+};
+})();
+</script>
+<script src="../assets/kf-site.js?v=20261210e"></script>
+</body>
+</html>
